@@ -1,0 +1,16 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	A071	Article per Site
+	MANDT	A	Client	VKON	SAP	24.08.1995	TRANSP	     1		MANDT	MANDT	X	T000						CLNT	     3	      3				Cl.	Client	Client	Client
+	KAPPL	A	Application	VKON	SAP	30.11.1998	TRANSP	     2		KAPPL	KAPPL	X	T681A		X	KAP			CHAR	     2	      2				App	Applicat.	Application	Application
+	KSCHL	A	Condition Type	VKON	SAP	24.01.2023	TRANSP	     3		KSCHA	KSCHL	X	T685		X	VKS			CHAR	     4	      4				CnTy	Cond. Type	Condition Type	Condition Type
+	VKORG	A	Sales Organization	VKON	SAP	19.11.2001	TRANSP	     4		VKORG	VKORG	X	TVKO		X	VKO			CHAR	     4	      4				SOrg.	Sales org.	Sales Org.	Sales Organization
+	VTWEG	A	Distribution Channel	VKON	SAP	19.11.2001	TRANSP	     5		VTWEG	VTWEG	X	TVTW		X	VTW			CHAR	     2	      2				DChl	Distr. Chl	Distr. Channel	Distribution Channel
+	WERKS	A	Site	VKON	SAP	19.11.2001	TRANSP	     6		WERKS_D	WERKS	X	T001W		X	WRK			CHAR	     4	      4				Site	Site	Site	Site
+	MATNR	A	Article Number	VKON	SGREENW	07.04.2008	TRANSP	     7		MATNR	MATNR	X	MARA		X	MAT			CHAR	    18	     18				Article	Article	Article	Article
+	VRKME	A	Sales Unit	VKON	SAP	24.01.2023	TRANSP	     8		VRKME	MEINS	X	T006		X				UNIT	     3	      3	X			SU	Sales Unit	Sales Unit	Sales Unit
+	DATBI	A	Validity end date of the condition record	VKON	SAP	15.03.2004	TRANSP	     9		KODATBI	DATUM	X							DATS	     8	     10				Valid to	Valid to	Valid to	Valid to
+	DATAB	A	Validity start date of the condition record	VKON	SAP	15.03.2004	TRANSP	    10		KODATAB	DATUM								DATS	     8	     10				Valid From	Valid From	Valid From	Valid From
+	KNUMH	A	Condition record number	VKON	SAP	18.11.1998	TRANSP	    11		KNUMH	KNUMB				X				CHAR	    10	     10				CondRecNo.	CondRecNo.	Cond.record no.	Condition record no.

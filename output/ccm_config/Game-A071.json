@@ -1,0 +1,27 @@
+{
+    "Banner": "Game",
+    "SAP_Table_Name": "A071",
+    "columnMapping": {
+        "MANDT": "clnt",
+        "KAPPL": "application",
+        "KSCHL": "cond_type",
+        "VKORG": "sales_org",
+        "VTWEG": "distr_channel",
+        "WERKS": "site",
+        "MATNR": "artcl",
+        "VRKME": "sales_unit",
+        "DATBI": "valid_to",
+        "DATAB": "valid_from",
+        "KNUMH": "cond_rec_no",
+        "SLTTIME": "slt_time",
+        "DS_LOAD_START_TS": "ds_load_ts"
+    },
+    "dataSensitivity": "se",
+    "dlSchemaName": "sa_mdse_dl_secure",
+    "dlTableName": "mdd_site_article_info",
+    "icdsTableName": "game.ecc.A071",
+    "keyPreCombine": "ds_load_ts",
+    "keyPrimaryKey": "clnt,application,cond_type,sales_org,distr_channel,site,artcl,sales_unit,valid_to",
+    "tableLoadType": "incremental",
+    "targetCatalogBucket":"gs://8d4f43871b091705dc766991bc729cab526734dc9643f470b0b2aef96d86cd/mdd_site_article_info"
+}

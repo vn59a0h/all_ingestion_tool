@@ -1,0 +1,16 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data Element	Domain name	Key	Check table	Defaults	Chg	SET/GET Parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	A071	Material per Plant
+	MANDT	A	Client	VKON	SAP	24.08.1995	TRANSP	     1		MANDT	MANDT	X	T000						CLNT	     3	      3				Cl.	Client	Client	Client
+	KAPPL	A	Application	VKON	SAP	05.06.2015	TRANSP	     2		KAPPL	KAPPL	X	T681A		X	KAP			CHAR	     2	      2				App	Applicat.	Application	Application
+	KSCHL	A	Condition Type	VKON	SAP	18.02.1998	TRANSP	     3		KSCHA	KSCHL	X	T685		X	VKS			CHAR	     4	      4				CnTy	Cond. Type	Condition Type	Condition Type
+	VKORG	A	Sales Organization	VKON	SAP	19.11.2001	TRANSP	     4		VKORG	VKORG	X	TVKO		X	VKO			CHAR	     4	      4				SOrg.	Sales org.	Sales Org.	Sales Organization
+	VTWEG	A	Distribution Channel	VKON	SAP	19.11.2001	TRANSP	     5		VTWEG	VTWEG	X	TVTW		X	VTW			CHAR	     2	      2				DChl	Distr. Chl	Distr. Channel	Distribution Channel
+	WERKS	A	Plant	VKON	SAP	19.11.2001	TRANSP	     6		WERKS_D	WERKS	X	T001W		X	WRK			CHAR	     4	      4				Plnt	Plant	Plant	Plant
+	MATNR	A	Material Number	VKON	SAP	16.06.2015	TRANSP	     7		MATNR	MATNR	X	MARA		X	MAT			CHAR	    40	     40				Material	Material	Material	Material
+	VRKME	A	Sales Unit	VKON	SAP	06.07.1998	TRANSP	     8		VRKME	MEINS	X	T006		X				UNIT	     3	      3	X			SU	Sales Unit	Sales Unit	Sales Unit
+	DATBI	A	Validity end date of the condition record	VKON	SAP	24.04.2017	TRANSP	     9		KODATBI	DATUM	X							DATS	     8	     10				Valid To	Valid To	Valid To	Valid To
+	DATAB	A	Validity start date of the condition record	VKON	SAP	05.06.2015	TRANSP	    10		KODATAB	DATUM								DATS	     8	     10				Valid From	Valid From	Valid From	Valid From
+	KNUMH	A	Number of Condition Record	VKON	SAP	30.04.2022	TRANSP	    11		KNUMH	KNUMH				X				CHAR	    10	     10				CondRecNo.	CondRecNo.	Cond.Record No.	Condition Record No.
