@@ -73,8 +73,7 @@ def create_bucket(target_schema_name, target_table_name, banner,
         'wmt.storage_uploader': storage_uploader,
         'wmt.storage_viewer': storage_viewer,
         'isDevBigLake': 'FALSE',
-        'updateSoftDelete': 'DCA Logic',
-        'resourceBucketType': ''
+        'updateSoftDelete': 'DCA Logic'
     }
     
     # Folder name: wmt-intl-dl-sa-{sensitivity}-{environment}
@@ -107,7 +106,13 @@ def create_bucket(target_schema_name, target_table_name, banner,
         if 'isDevBigLake' in df_combined.columns:
             df_combined['isDevBigLake'] = df_combined['isDevBigLake'].astype(str).str.upper().replace({'TRUE': 'True', 'FALSE': 'False'})
 
-        df_combined.to_csv(output_file, index=False)
+        # Write CSV without trailing newline
+        df_combined.to_csv(output_file, index=False, lineterminator='\n')
+        # Remove trailing newline
+        with open(output_file, 'rb') as f:
+            content = f.read()
+        with open(output_file, 'wb') as f:
+            f.write(content.rstrip(b'\n'))
         action = 'appended'
     else:
         # Create new file
@@ -115,7 +120,13 @@ def create_bucket(target_schema_name, target_table_name, banner,
         if 'isDevBigLake' in df_new.columns:
             df_new['isDevBigLake'] = df_new['isDevBigLake'].astype(str).str.upper().replace({'TRUE': 'True', 'FALSE': 'False'})
 
-        df_new.to_csv(output_file, index=False)
+        # Write CSV without trailing newline
+        df_new.to_csv(output_file, index=False, lineterminator='\n')
+        # Remove trailing newline
+        with open(output_file, 'rb') as f:
+            content = f.read()
+        with open(output_file, 'wb') as f:
+            f.write(content.rstrip(b'\n'))
         action = 'created'
 
     return {
