@@ -51,11 +51,96 @@ def run():
         table_data, parse_results = parse_se15_files(str(PATHS.se15_files))
         summary['parsed_tables'] = len(parse_results)
 
+        # Step 2.5: Generate table mappings from parsed SE15 data
+        print("\n" + "="*80)
+        print("GENERATING TABLE MAPPINGS FROM SE15 DATA")
+        print("="*80)
+        
+        from src.utils.abbreviation import initialize_nlp_tools, update_abbreviations_dictionary
+        from src.utils.mapping import generate_table_mappings
+        import json
+        
+        # Initialize NLP tools
+        nlp_context = initialize_nlp_tools(str(PATHS.word_abbreviations))
+        
+        mapping_file_paths = {}
+        PATHS.parsed_se15.mkdir(parents=True, exist_ok=True)
+        
+        for table_name, banner_dict in sorted(table_data.items()):
+            print(f"\nProcessing table: {table_name}")
+            
+            # Generate mapping
+            mapping_result = generate_table_mappings(
+                table_name,
+                banner_dict,
+                nlp_context['abbreviations'],
+                nlp_context['stemmer'],
+                nlp_context['lemmatizer'],
+                nlp_context['combined_stopwords'],
+                nlp_context['missing_words']
+            )
+            
+            # Save mapping file
+            table_dir = PATHS.parsed_se15 / table_name
+            table_dir.mkdir(parents=True, exist_ok=True)
+            mapping_file = table_dir / f"{table_name}_mapping.json"
+            
+            with open(mapping_file, 'w') as f:
+                json.dump(mapping_result, f, indent=4, ensure_ascii=False)
+            
+            # Store path for all banners in this table
+            for banner_name in banner_dict.keys():
+                mapping_file_paths[(table_name, banner_name)] = str(mapping_file)
+            
+            print(f"  ✅ Mapping saved: {mapping_file}")
+        
+        summary['mapping_files'] = len(mapping_file_paths)
+
         # Step 3: Generate CCM configs (existing util)
-        print("\nGENERATING CCM CONFIGURATIONS (using src.utils.ccm_generator)")
+        print("\n" + "="*80)
+        print("GENERATING CCM CONFIGURATIONS (using src.utils.ccm_generator)")
+        print("="*80)
         generate_ccm_configs(mapping_dir=str(PATHS.parsed_se15), output_dir=str(PATHS.ccm_config))
 
         # Load CCM configs into memory and annotate df
+        df = extract_ccm_to_dataframe(df, ccm_base_dir=str(PATHS.ccm_config))
+
+        # Step 3.5: Enrich CCM with load_type from ingestion dataframe
+        print("\n" + "="*80)
+        print("ENRICHING CCM CONFIGURATIONS")
+        print("="*80)
+        
+        from src.utils.ccm_generator import ccm_enrich
+        
+        unique_tables = sorted(df['SAP Table Name'].unique().tolist())
+        user_config_template = {
+            'sensitivity': 'ns',
+            'schema_name': 'sa_mdse_dl_tables',
+            'bucket_id': None
+        }
+        
+        for table in unique_tables:
+            load_types = df.loc[df['SAP Table Name'] == table, 'Load Type'].dropna().unique().tolist()
+            if load_types:
+                raw_lt = str(load_types[0]).strip().lower()
+                if raw_lt.startswith('inc'):
+                    load_type = 'incremental'
+                elif raw_lt.startswith('full'):
+                    load_type = 'full'
+                else:
+                    load_type = raw_lt
+            else:
+                load_type = 'incremental'
+            
+            user_config = user_config_template.copy()
+            user_config['load_type'] = load_type
+            
+            print(f"  Enriching {table} (load_type={load_type})")
+            ccm_enrich(table, str(PATHS.ccm_config), user_config)
+        
+        print("  ✅ CCM enrichment complete")
+
+        # Re-extract CCM data after enrichment
         df = extract_ccm_to_dataframe(df, ccm_base_dir=str(PATHS.ccm_config))
 
         # Step 4: Create bucket entries using existing utility (kept in notebooks previously)
