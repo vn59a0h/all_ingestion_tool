@@ -4575,5 +4575,12 @@
   "zero": "0",
   "zip": "zip",
   "zipcode": "zipcd",
-  "zone": "zone"
+  "zone": "zone",
+  "article": "artcl",
+  "repository": "rpstr",
+  "dd": "dd",
+  "texts": "txts",
+  "objects": "objct",
+  "semantic": "smntc",
+  "liv": "liv"
 }
