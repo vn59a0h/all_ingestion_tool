@@ -19,7 +19,12 @@ def load_ingestion_data(csv_path: str = 'user_input/Table Ingestion.csv') -> pd.
         raise FileNotFoundError(f"Ingestion CSV not found: {csv_path}")
     
     df = pd.read_csv(csv_path)
-    print(f"✅ Loaded ingestion data: {len(df)} records from {csv_path}")
+    df.columns = [str(c).strip() for c in df.columns]
+    
+    # Map CSV column names to internal pipeline names
+    column_mapping = {'Target Schema': 'dlSchemaName'}
+    df = df.rename(columns=column_mapping)
+    
     return df.copy()
 
 
@@ -48,7 +53,6 @@ def check_se15_files(df: pd.DataFrame, se15_base_dir: str = 'user_input/SE15_Fil
         lambda path: 'Present' if os.path.exists(path) else 'Not Present'
     )
     
-    print(f"✅ SE15 file status checked for {len(df)} records")
     return df
 
 
@@ -68,15 +72,11 @@ def filter_missing_se15(df: pd.DataFrame) -> pd.DataFrame:
     not_present_count = len(not_present)
     
     if not_present_count > 0:
-        print(f"\n⚠️  WARNING: {not_present_count} records have SE15 file NOT PRESENT")
-        print("\nRecords to be excluded from further processing:")
-        print(not_present[['SAP Table Name', 'Banner', 'SE_File_Status']])
-        print("\n" + "-" * 110)
+        pass
     
     # Filter to keep only Present records
     df_filtered = df[df['SE_File_Status'] == 'Present'].copy()
     
-    print(f"\n✅ Processing will continue for {len(df_filtered)} records with Present SE15 files")
     return df_filtered
 
 
@@ -96,6 +96,4 @@ def discover_se15_files(se15_dir: str = 'user_input/SE15_Files') -> list:
         raise FileNotFoundError(f"SE15 directory not found: {se15_dir}")
     
     txt_files = sorted(list(se15_path.rglob("*.txt")))
-    print(f"✅ Discovered {len(txt_files)} SE15 files")
-    
     return txt_files

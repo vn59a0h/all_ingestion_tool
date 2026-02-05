@@ -21,10 +21,6 @@ def parse_se15_files(se15_dir: str = 'user_input/SE15_Files') -> tuple:
     # Recursively find all .txt files in subdirectories
     txt_files = sorted(list(input_dir.rglob("*.txt")))
     
-    print(f"\n{'='*80}")
-    print(f"SE15 FILE PARSING")
-    print(f"{'='*80}")
-    print(f"\n📂 Parsing {len(txt_files)} SE15 files...")
     
     # Parse files in-memory and organize by table
     table_data = {}  # {table_name: {banner: parsed_data}}
@@ -46,21 +42,12 @@ def parse_se15_files(se15_dir: str = 'user_input/SE15_Files') -> tuple:
             
             # Mark as successfully parsed
             parse_results[(table_folder, banner_name)] = 'Parsed ✅'
-            print(f"  ✅ {table_folder:20s} - {banner_name:15s} (columns: {len(result)})")
             
         except Exception as e:
             # Mark as failed parsing
             table_folder = txt_file.parent.name
             banner_name = txt_file.stem.split('-')[0]
             parse_results[(table_folder, banner_name)] = f'Failed ❌: {str(e)[:30]}'
-            print(f"  ❌ {table_folder:20s} - {banner_name:15s} Error: {str(e)[:40]}")
     
     # Summary
-    successful = sum(1 for v in parse_results.values() if 'Parsed' in v)
-    failed = len(parse_results) - successful
-    
-    print(f"\n{'='*80}")
-    print(f"SE15 PARSING COMPLETE: {successful} successful, {failed} failed")
-    print(f"{'='*80}")
-    
     return table_data, parse_results

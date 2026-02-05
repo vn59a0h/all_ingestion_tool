@@ -2,7 +2,7 @@
 	Table Name	Short Description
 	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
 
-	MBEW	Article Valuation
+	MEAN	Testing Material Number
 	MANDT	A	Client	MG	SAP	24.08.1995	TRANSP	     1		MANDT	MANDT	X	T000						CLNT	     3	      3				Cl.	Client	Client	Client
 	MATNR	A	Article Number	MG	TMASHABELA	05.03.2010	TRANSP	     2		MATNR	MATNR	X	MARA		X	MAT			CHAR	    18	     18				Article	Article	Article	Article
 	BWKEY	A	Valuation Area	MG	SAP	06.07.1998	TRANSP	     3		BWKEY	BWKEY	X	T001K		X	BWK			CHAR	     4	      4				ValA	Val. Area	Valuation Area	Valuation Area

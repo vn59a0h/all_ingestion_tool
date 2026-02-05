@@ -127,9 +127,8 @@ def generate_sql_files(df: pd.DataFrame, template_path: str = 'data/templates/sq
             biz_section = join_lines(biz_lines)
 
             sql_text = template_text
-            sql_text = sql_text.replace('__DL_SCHEMA__', dl_schema)
-            sql_text = sql_text.replace('__DL_TABLE__', dl_table)
-            sql_text = sql_text.replace('__TARGET_PATH__', location_path)
+            sql_text = sql_text.replace('__TARGET_FULL_NAME__', target_full)
+            sql_text = sql_text.replace('__LOCATION_PATH__', location_path)
             sql_text = sql_text.replace('__PRIMARY_KEY_COLUMNS__', pk_section)
             sql_text = sql_text.replace('__BUSINESS_COLUMNS__', biz_section)
 

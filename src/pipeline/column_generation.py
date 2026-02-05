@@ -62,18 +62,17 @@ def generate_dag_name(row: pd.Series) -> str:
     load_src = row.get('tableLoadType') if pd.notna(row.get('tableLoadType')) else row.get('Load Type')
     load_abbrev = abbreviate_load_type(load_src)
     
-    # Schema: prefer dlSchemaName, then Target Schema
-    if pd.notna(row.get('dlSchemaName')):
+    # Schema: required from dlSchemaName
+    if pd.notna(row.get('dlSchemaName')) and str(row.get('dlSchemaName')).strip() != '':
         schema = str(row.get('dlSchemaName')).upper()
-    elif pd.notna(row.get('Target Schema')):
-        schema = str(row.get('Target Schema')).upper()
     else:
-        schema = 'SA_MDSE_DL_TABLES'
+        raise ValueError("dlSchemaName is required for DAG generation")
     
-    # DL table name: prefer dlTableName, else fallback to op code + sap table name
-    if pd.notna(row.get('dlTableName')):
+    # DL table name: from CCM if available, else derive from op code + SAP name as last resort
+    if pd.notna(row.get('dlTableName')) and str(row.get('dlTableName')).strip() != '':
         dl_table = str(row.get('dlTableName')).upper()
     else:
+        # Fallback only if dlTableName wasn't populated by CCM enrichment
         sap = row.get('SAP Table Name') or 'UNKNOWN'
         dl_table = f"{op_code}_{str(sap).upper()}"
     
@@ -94,9 +93,10 @@ def generate_sql_file_name(row: pd.Series) -> str:
     Returns:
         Generated SQL filename
     """
-    if pd.notna(row.get('dlTableName')):
+    if pd.notna(row.get('dlTableName')) and str(row.get('dlTableName')).strip() != '':
         sql_file = f"{str(row.get('dlTableName')).lower()}.sql"
     else:
+        # Fallback: derive from op code + SAP table name if dlTableName wasn't enriched
         sap = row.get('SAP Table Name') or 'UNKNOWN'
         op_code = get_op_company_code(row.get('Banner'))
         sql_file = f"{op_code}_{str(sap).lower()}.sql"
@@ -118,9 +118,6 @@ def populate_column_names(df: pd.DataFrame) -> pd.DataFrame:
     """
     df = df.copy()
     
-    print(f"\n{'='*80}")
-    print(f"GENERATING OPERATIONAL COLUMNS")
-    print(f"{'='*80}")
     
     # Generate opCompnyCode
     df['opCompnyCode'] = df['Banner'].apply(get_op_company_code)
@@ -130,13 +127,5 @@ def populate_column_names(df: pd.DataFrame) -> pd.DataFrame:
     
     # Generate SQL_FILE
     df['SQL_FILE'] = df.apply(generate_sql_file_name, axis=1)
-    
-    print(f"\n✅ Generated operational columns:")
-    print(f"   - opCompnyCode: {df['opCompnyCode'].nunique()} unique values")
-    print(f"   - DAG_Name: {df['DAG_Name'].nunique()} unique values")
-    print(f"   - SQL_FILE: {df['SQL_FILE'].nunique()} unique values")
-    
-    print(f"\n📋 Sample generated names (first 5 rows):")
-    print(df[['SAP Table Name', 'Banner', 'opCompnyCode', 'DAG_Name', 'SQL_FILE']].head())
     
     return df

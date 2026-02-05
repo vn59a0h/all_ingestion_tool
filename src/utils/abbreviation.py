@@ -202,18 +202,22 @@ def initialize_nlp_tools(abbreviations_file='data/word_abbreviations.json'):
         from nltk.corpus import stopwords
         from nltk.stem import PorterStemmer
         from nltk.stem import WordNetLemmatizer
-        
-        # Download required NLTK data
-        nltk.download('stopwords', quiet=True)
-        nltk.download('wordnet', quiet=True)
-        nltk.download('omw-1.4', quiet=True)
-        
-        # Initialize NLP tools
+
         stemmer = PorterStemmer()
-        lemmatizer = WordNetLemmatizer()
-        
-        # Get comprehensive English stop words from NLTK
-        nltk_stopwords = set(stopwords.words('english'))
+
+        try:
+            lemmatizer = WordNetLemmatizer()
+            lemmatizer.lemmatize("test")
+        except LookupError:
+            class _NoOpLemmatizer:
+                def lemmatize(self, word):
+                    return word
+            lemmatizer = _NoOpLemmatizer()
+
+        try:
+            nltk_stopwords = set(stopwords.words('english'))
+        except LookupError:
+            nltk_stopwords = set()
         
         # Add domain-specific stop words (SAP/Database/Business context)
         domain_stopwords = {
@@ -244,20 +248,12 @@ def initialize_nlp_tools(abbreviations_file='data/word_abbreviations.json'):
         # Combine NLTK stopwords with domain-specific ones
         combined_stopwords = nltk_stopwords.union(domain_stopwords)
         
-        print("✅ NLP tools initialized")
-        print(f"   • Stemmer: Porter Stemmer")
-        print(f"   • Lemmatizer: WordNet Lemmatizer")
-        print(f"   • Stop words: {len(combined_stopwords)} words (NLTK + Domain-specific)")
-        
     except Exception as e:
-        print(f"❌ Error initializing NLP tools: {e}")
         raise
     
     # Load abbreviations dictionary
     with open(abbreviations_file, 'r') as f:
         abbreviations = json.load(f)
-    
-    print(f"✅ Loaded {len(abbreviations)} custom abbreviation rules")
     
     # Track missing words for auto-learning
     missing_words = {}  # {word: count}
@@ -286,12 +282,7 @@ def update_abbreviations_dictionary(missing_words, abbreviations, output_file='d
         - new_count: Number of new abbreviations added
     """
     if not missing_words:
-        print(f"\n✅ No new words discovered - dictionary is complete for this dataset")
         return {'updated': False, 'new_count': 0}
-    
-    print(f"\n{'='*80}")
-    print(f"📚 AUTO-LEARNING: Discovered {len(missing_words)} new words")
-    print(f"{'='*80}\n")
     
     # Sort by frequency (most common first)
     sorted_missing = sorted(missing_words.items(), key=lambda x: x[1], reverse=True)
@@ -301,7 +292,6 @@ def update_abbreviations_dictionary(missing_words, abbreviations, output_file='d
     for word, count in sorted_missing[:20]:  # Show top 20
         abbr = generate_smart_abbreviation(word)
         new_abbreviations[word] = abbr
-        print(f"  {word:20} → {abbr:8} (used {count} times)")
     
     # Merge with existing abbreviations
     abbreviations.update(new_abbreviations)
@@ -309,9 +299,5 @@ def update_abbreviations_dictionary(missing_words, abbreviations, output_file='d
     # Save updated dictionary
     with open(output_file, 'w') as f:
         json.dump(abbreviations, f, indent=2, ensure_ascii=False)
-    
-    print(f"\n✅ Dictionary updated with {len(new_abbreviations)} new abbreviations")
-    print(f"📝 Saved to: {output_file}")
-    print(f"💡 Next run will use these improved abbreviations!")
     
     return {'updated': True, 'new_count': len(new_abbreviations)}

@@ -62,7 +62,6 @@ def determine_best_description(descriptions):
                 return banner, desc
     
     # All descriptions are different - use scoring
-    banner_priority = ['Game', 'Makro', 'Builders']
     
     scored_descriptions = []
     for banner, desc in descriptions.items():
@@ -127,14 +126,6 @@ def generate_table_mappings(table_name, banner_data, abbreviations, stemmer,
     # Determine winning description for table
     winning_banner, winning_table_desc = determine_best_description(table_descriptions)
     
-    print(f"📊 Table Descriptions Comparison:")
-    for banner in sorted(banner_data.keys()):
-        marker = "🏆" if banner == winning_banner else "  "
-        print(f"  {marker} {banner:10}: {banner_data[banner]['Table Short Description']}")
-    
-    print(f"\n🎯 Winner: {winning_banner}")
-    print(f"📋 Table: {banner_data[winning_banner]['Table Name']} - {winning_table_desc}")
-    
     # Generate target table name using winning description
     used_names = set()
     target_table = generate_target_name(
@@ -150,10 +141,6 @@ def generate_table_mappings(table_name, banner_data, abbreviations, stemmer,
     )
     used_names.add(target_table)
     
-    print(f"🎯 Target Table: {target_table}\n")
-    
-    # Collect all columns from winning banner
-    winning_data = banner_data[winning_banner]
     
     # Get unique column names across all banners
     all_column_names = set()
@@ -166,7 +153,6 @@ def generate_table_mappings(table_name, banner_data, abbreviations, stemmer,
     
     # Generate column mappings
     column_mappings = {}
-    print("Generating column mappings (choosing best description from all banners):")
     
     for col_name in sorted_column_names:
         # Collect descriptions for this column from all banners
@@ -226,7 +212,6 @@ def generate_table_mappings(table_name, banner_data, abbreviations, stemmer,
             'banner_descriptions': col_descriptions
         }
         
-        print(f"  {col_name:15} → {target_name:20} {winner_marker:10} ({col_winning_desc})")
     
     return {
         'winning_banner': winning_banner,

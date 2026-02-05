@@ -35,6 +35,7 @@ def extract_ccm_to_dataframe(df: pd.DataFrame, ccm_base_dir: str = 'output/ccm_c
     """
     For each row in df, attach CCM config path and populate columns from CCM JSON where applicable.
     Returns a copy of df with added columns: CCM_Config_Path and any keys found in CCM JSON.
+    Preserves original values if CCM enrichment didn't populate them.
     """
     df = df.copy()
     ccm_map = load_ccm_configs(ccm_base_dir)
@@ -55,10 +56,12 @@ def extract_ccm_to_dataframe(df: pd.DataFrame, ccm_base_dir: str = 'output/ccm_c
                     # don't expand large mappings here
                     continue
                 try:
-                    if isinstance(v, (str,int,float,bool)):
-                        enriched_values.setdefault(idx, {})[k] = v
-                    else:
-                        enriched_values.setdefault(idx, {})[k] = json.dumps(v)
+                    # Only override if CCM value is non-empty (preserve original if CCM is empty)
+                    if v and v != '':
+                        if isinstance(v, (str,int,float,bool)):
+                            enriched_values.setdefault(idx, {})[k] = v
+                        else:
+                            enriched_values.setdefault(idx, {})[k] = json.dumps(v)
                 except Exception:
                     enriched_values.setdefault(idx, {})[k] = str(v)
 
@@ -68,7 +71,7 @@ def extract_ccm_to_dataframe(df: pd.DataFrame, ccm_base_dir: str = 'output/ccm_c
 
     df['CCM_Config_Path'] = df.apply(get_ccm_path, axis=1)
 
-    # Apply enriched values
+    # Apply enriched values (only override if they exist)
     for idx, kv in enriched_values.items():
         for k, v in kv.items():
             df.at[idx, k] = v

@@ -2,6 +2,20 @@
 
 from pathlib import Path
 
+# Global environment variable
+_ENVIRONMENT = 'dev'  # Default environment
+
+def set_environment(env: str):
+    """Set the global environment (dev or prod)."""
+    global _ENVIRONMENT
+    if env not in ('dev', 'prod'):
+        raise ValueError(f"Invalid environment: {env}. Must be 'dev' or 'prod'.")
+    _ENVIRONMENT = env
+
+def get_environment() -> str:
+    """Get the current environment."""
+    return _ENVIRONMENT
+
 # Base directories
 BASE_DIR = Path(__file__).parent.parent
 DATA_DIR = BASE_DIR / 'data'
@@ -51,13 +65,14 @@ class Paths:
         self.dag_template = DAG_TEMPLATE_PATH
         self.sql_template = SQL_TEMPLATE_PATH
         
-        # Output
+        # Output (environment-aware)
         self.parsed_se15 = PARSED_SE15_DIR
         self.ccm_config = CCM_CONFIG_DIR
         self.generated_dags = GENERATED_DAGS_DIR
         self.generated_sql = GENERATED_SQL_DIR
         self.final_output = FINAL_OUTPUT_DIR
         self.bucket = BUCKET_DIR
+        self.environment = get_environment()
     
     def create_output_dirs(self):
         """Create all necessary output directories."""
@@ -66,7 +81,7 @@ class Paths:
             path.mkdir(parents=True, exist_ok=True)
     
     def __repr__(self):
-        return f"Paths(base={self.base_dir})"
+        return f"Paths(base={self.base_dir}, env={self.environment})"
 
 
 def get_paths() -> Paths:

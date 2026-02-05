@@ -283,17 +283,8 @@ def detect_all_table_sensitivities(parsed_se15_dir: str) -> Dict[str, str]:
     base_path = Path(parsed_se15_dir)
     
     if not base_path.exists():
-        print(f"⚠️  Warning: Parsed_SE15_Files directory not found: {parsed_se15_dir}")
         return sensitivities
     
-    print(f"\n{'='*100}")
-    print("INTELLIGENT SENSITIVITY DETECTION (Based on Column Keywords & Data Types)")
-    print(f"{'='*100}\n")
-    print("Heuristics:")
-    print("  • 70% SENSITIVE (SE):      Columns with personal/business data (email, phone, employee, account, etc.)")
-    print("  • 25% NON-SENSITIVE (NS):  Columns with public/standard data (product, status, amount, date, etc.)")
-    print("  •  5% HIGHLY-SENSITIVE (HS): Columns with critical/secret data (password, token, SSN, credit card, etc.)")
-    print(f"{'='*100}\n")
     
     # Iterate through each table directory
     for table_dir in sorted(base_path.iterdir()):
@@ -304,7 +295,6 @@ def detect_all_table_sensitivities(parsed_se15_dir: str) -> Dict[str, str]:
         mapping_file = table_dir / f"{table_name}_mapping.json"
         
         if not mapping_file.exists():
-            print(f"  ⚠️  {table_name:20s}: No mapping file found → Default: NS")
             sensitivities[table_name] = 'ns'
             continue
         
@@ -322,15 +312,10 @@ def detect_all_table_sensitivities(parsed_se15_dir: str) -> Dict[str, str]:
                 'ns': '🟢 NON-SENSITIVE'
             }.get(sensitivity, '❓ UNKNOWN')
             
-            print(f"  ✅ {table_name:20s}: {sensitivity.upper():2s}  {sensitivity_label}")
             
         except Exception as e:
-            print(f"  ❌ {table_name:20s}: Error reading mapping - {str(e)[:50]}")
             sensitivities[table_name] = 'se'  # Default to SE on error
     
-    print(f"\n{'='*100}")
-    print(f"SENSITIVITY DETECTION COMPLETE")
-    print(f"{'='*100}\n")
     
     # Summary statistics
     hs_count = sum(1 for s in sensitivities.values() if s == 'hs')
@@ -338,11 +323,6 @@ def detect_all_table_sensitivities(parsed_se15_dir: str) -> Dict[str, str]:
     ns_count = sum(1 for s in sensitivities.values() if s == 'ns')
     total = len(sensitivities)
     
-    print(f"Summary Statistics:")
-    print(f"  🔴 Highly-Sensitive (HS): {hs_count:2d} tables ({100*hs_count/total:5.1f}%) [Target: 5%]")
-    print(f"  🟠 Sensitive (SE):        {se_count:2d} tables ({100*se_count/total:5.1f}%) [Target: 70%]")
-    print(f"  🟢 Non-Sensitive (NS):    {ns_count:2d} tables ({100*ns_count/total:5.1f}%) [Target: 25%]")
-    print(f"  📊 Total tables:          {total:2d}\n")
     
     return sensitivities
 
