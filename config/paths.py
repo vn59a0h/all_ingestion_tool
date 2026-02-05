@@ -25,7 +25,7 @@ CCM_CONFIG_DIR = OUTPUT_DIR / 'ccm_config'
 GENERATED_DAGS_DIR = OUTPUT_DIR / 'generated_dags'
 GENERATED_SQL_DIR = OUTPUT_DIR / 'generated_sql'
 FINAL_OUTPUT_DIR = OUTPUT_DIR / 'Final_Output'
-BUCKET_DIR = BASE_DIR / 'bucket'
+BUCKET_DIR = FINAL_OUTPUT_DIR / 'bucket'
 
 # Utility module paths
 UTILS_DIR = SRC_DIR / 'utils'

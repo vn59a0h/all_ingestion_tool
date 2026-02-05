@@ -51,7 +51,7 @@ def get_output_filename(environment, sensitivity):
     )
     
 def create_bucket(target_schema_name, target_table_name, banner, 
-                  load_type, sensitivity, environment='prod', output_base_dir='bucket'):
+                  load_type, sensitivity, environment='prod', output_base_dir='output/Final_Output/bucket'):
     """
     Create or append bucket configuration to CSV file using template-based generation.
     Appends rows to existing files to maintain all bucket entries.
