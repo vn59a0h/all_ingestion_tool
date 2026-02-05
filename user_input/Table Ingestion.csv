@@ -6,4 +6,4 @@
 "MBEW","Makro","Full","Material/Batch (mb)","30 0 * * *"
 "MBEW","Builders","Full","Material/Batch (mb)","30 0 * * *"
 "KONP","Builders","Full","Finance (finance)","30 0 * * *"
-"MEAN","Massmart","Full","Finance (finance)","30 0 * * *"
+"MEAN","Massmart","Full","Customer (cust)","30 0 * * *"
