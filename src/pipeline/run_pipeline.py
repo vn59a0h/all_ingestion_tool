@@ -163,10 +163,15 @@ def run(environment='dev'):
             # Get sensitivity from detection (defaults to 'ns' if not found)
             sensitivity = get_table_sensitivity(table, table_sensitivities)
             
+            # Get source system (defaults to 'ECC' if not found)
+            source_systems = df.loc[df['SAP Table Name'] == table, 'sourceSystem'].dropna().unique().tolist()
+            source_system = source_systems[0] if source_systems else 'ECC'
+            
             user_config = {
                 'schema_name': schema_name,
                 'load_type': load_type,
                 'sensitivity': sensitivity,
+                'source_system': source_system,
                 'bucket_id': None
             }
             

@@ -18,30 +18,27 @@ from bfdms.dpaas import BFDMSDataprocCreateClusterOperator
 from airflow.operators.empty import EmptyOperator
 
 # Task 1. Cluster creation
-# b. Ingestion from ICDS
-
+# Task 2. Ingestion from ICDS
 # Task 3. Upsert Target
 # Task 4. Cluster deletion
 
-SENSITIVITY="SE"
+SENSITIVITY="__SENSITIVITY__"
 PRIORITY="P2"
-TAGS = ["Massmart-eComm", "P2", "Ephemeral", "SA", "SECURE", "MDSE", "massmart", "mm_dlvr_hdr", "EWM", "SLT"]
-CLUSTER_NAME = "sa-supply-chain-dl-secure-mm-dlvr-hdr"
+TAGS = ["Massmart-eComm", PRIORITY, "Ephemeral", "SA", "__DATA_SENSITIVITY__", "__BANNER_UPPER__", "__DL_TABLE_NAME_UPPER__", "__SOURCE_SYSTEM__", "__BUSINESS_DOMAIN__", "SLT"]
+CLUSTER_NAME = "__CLUSTER_NAME__"
 ARTIFACTORY_URL = Variable.get("ARTIFACTORY_URL")
 BANNER_NAME="massmart"
 TRUE_FLAG = "true"
 TABLE_NAME="SCDL_DB_PROCH_I" #SAP table name
 
+IS_HUDI_FOR_FULL = "true"
 # Dynamic cluster configuration parameters
 machine_type = "{{ params.machineType }}"
-
 ing_driver_cores = "'{{ params.ingDriverCores }}'"
 ing_driver_memory = "{{ params.ingDriverMemory }}"
 ing_exec_instances = "'{{ params.ingExecInstances }}'"
 ing_exec_cores = "'{{ params.ingExecCores }}'"
 ing_exec_memory = "{{ params.ingExecMemory }}"
-
-
 ups_driver_cores = "'{{ params.upsDriverCores }}'"
 ups_driver_memory = "{{ params.upsDriverMemory }}"
 ups_exec_instances = "'{{ params.upsExecInstances }}'"
@@ -125,13 +122,11 @@ EMAIL=global_props['email']
 SERVICE_ACCOUNT = global_props['service_account_'+SENSITIVITY.lower()]
 logging.info(f"REGION: {REGION}, PROJECT_ID: {PROJECT_ID}, SERVICE_ACCOUNT: {SERVICE_ACCOUNT}")
 
-
 CLUSTER_CONFIG_FILE = "configs/cluster_config/dpaas_cluster_create.json"
 init_actions = global_props['init_actions']
 CLUSTER_TYPE = 'custom'  # Changed from 'micro' to 'medium' for better resources
 CLUSTER_CONFIG = read_cluster_config()
 logging.info(f"CLUSTER_CONFIG: {CLUSTER_CONFIG}")
-
 
 def failure_callback(context):
     if "prod" in PROJECT_ID.lower():
@@ -151,8 +146,6 @@ default_args = {
     'max_active_runs':1,
     'on_failure_callback': failure_callback,
 }
-
-
 
 # *************************************** Spark Job - Ingestion from SAP Source ************************************************
 
@@ -207,7 +200,7 @@ ICDS_INGESTION_SPARK_JOB = {
 UPSERT_TARGET_MAIN_CLASS = "za.co.massmart.icds.ds.UpsertPipelineV1"
 
 UPSERT_TARGET_JOB_NAME = "Upsert_Target_DataLake_Table"
-UPSERT_TARGET_CMD_LINE_ARGS = ["--banner", BANNER_NAME, "--sapTableName", TABLE_NAME, "--bqSync", BQ_SYNC]
+UPSERT_TARGET_CMD_LINE_ARGS = ["--banner", BANNER_NAME, "--sapTableName", TABLE_NAME, "--bqSync", BQ_SYNC, "--isHudiForFull", IS_HUDI_FOR_FULL]
 
 UPSERT_TARGET_SPARK_PROP = {
     "spark.app.name": UPSERT_TARGET_JOB_NAME,

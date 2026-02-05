@@ -173,7 +173,17 @@ def ccm_enrich(sap_table, ccm_folder_path, user_config):
             ccm_config['dlSchemaName'] = user_config['schema_name']
             ccm_config['tableLoadType'] = user_config['load_type']
             
-            ccm_config['icdsTableName'] = f"{banner.lower()}.ecc.{sap_table}"
+            # Use source system from user config (ECC, CAR, EWM, etc.)
+            source_system = user_config.get('source_system', 'ECC').lower()
+            
+            # Different ICDS naming pattern for Massmart (single instance with dbo schema)
+            # Massmart: {source_system}.dbo.{table}_VW
+            # Others: {banner}.{source_system}.{table}_VW
+            # _VW suffix indicates data is fetched from view
+            if banner.lower() == 'massmart':
+                ccm_config['icdsTableName'] = f"{source_system}.dbo.{sap_table}_VW"
+            else:
+                ccm_config['icdsTableName'] = f"{banner.lower()}.{source_system}.{sap_table}_VW"
             
             ccm_config['targetCatalogBucket'] = f"gs://{user_config['bucket_id']}/{dl_table_name}"
             

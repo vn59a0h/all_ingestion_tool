@@ -24,7 +24,7 @@ from airflow.operators.empty import EmptyOperator
 
 SENSITIVITY="__SENSITIVITY__"
 PRIORITY="P2"
-TAGS = ["Massmart-eComm", PRIORITY, "Ephemeral", "SA", "__DATA_SENSITIVITY__", "__BANNER_UPPER__", "__DL_TABLE_NAME_UPPER__", "SLT"]
+TAGS = ["Massmart-eComm", PRIORITY, "Ephemeral", "SA", "__DATA_SENSITIVITY__", "__BANNER_UPPER__", "__DL_TABLE_NAME_UPPER__", "__SOURCE_SYSTEM__", "__BUSINESS_DOMAIN__", "SLT"]
 CLUSTER_NAME = "__CLUSTER_NAME__"
 ARTIFACTORY_URL = Variable.get("ARTIFACTORY_URL")
 BANNER_NAME="__BANNER_LOWER__"

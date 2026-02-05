@@ -22,7 +22,7 @@ def load_ingestion_data(csv_path: str = 'user_input/Table Ingestion.csv') -> pd.
     df.columns = [str(c).strip() for c in df.columns]
     
     # Map CSV column names to internal pipeline names
-    column_mapping = {'Business Domain': 'businessDomain'}
+    column_mapping = {'Business Domain': 'businessDomain', 'Source System': 'sourceSystem'}
     df = df.rename(columns=column_mapping)
     
     # Extract short domain code from "Merchandise (mdse)" format
@@ -38,6 +38,10 @@ def load_ingestion_data(csv_path: str = 'user_input/Table Ingestion.csv') -> pd.
         return value_str.lower()
     
     df['businessDomainCode'] = df['businessDomain'].apply(extract_domain_code)
+    
+    # Normalize Source System to uppercase
+    if 'sourceSystem' in df.columns:
+        df['sourceSystem'] = df['sourceSystem'].astype(str).str.strip().str.upper()
     
     return df.copy()
 
