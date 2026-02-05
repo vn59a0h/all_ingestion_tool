@@ -143,9 +143,50 @@ def run():
         # Re-extract CCM data after enrichment
         df = extract_ccm_to_dataframe(df, ccm_base_dir=str(PATHS.ccm_config))
 
-        # Step 4: Create bucket entries using existing utility (kept in notebooks previously)
-        # Note: bucket creation is handled by src.utils.bucket_creation.create_bucket inside notebooks.
-        # For now, we keep bucket creation out of this orchestrator; it can be called from notebook if desired.
+        # Step 4: Create bucket entries
+        print("\n" + "="*80)
+        print("CREATING BUCKET ENTRIES")
+        print("="*80)
+        
+        from src.utils.bucket_creation import create_bucket
+        
+        bucket_results = {}
+        for idx, row in df.iterrows():
+            sap_table = row['SAP Table Name']
+            banner = row['Banner']
+            
+            try:
+                target_schema_name = row['dlSchemaName'] if pd.notna(row.get('dlSchemaName')) else 'sa_mdse_dl_tables'
+                target_table_name = row['dlTableName'] if pd.notna(row.get('dlTableName')) else f"mdd_{sap_table.lower()}"
+                load_type = row['tableLoadType'] if pd.notna(row.get('tableLoadType')) else 'incremental'
+                sensitivity = row['dataSensitivity'] if pd.notna(row.get('dataSensitivity')) else 'ns'
+                environment = 'prod'
+                
+                if isinstance(load_type, str):
+                    load_type = load_type.capitalize()
+                
+                result = create_bucket(
+                    target_schema_name=target_schema_name,
+                    target_table_name=target_table_name,
+                    banner=banner,
+                    load_type=load_type,
+                    sensitivity=sensitivity,
+                    environment=environment,
+                    output_base_dir=str(PATHS.bucket)
+                )
+                
+                if result['status'] == 'success':
+                    bucket_results[(sap_table, banner)] = 'Created ✅'
+                    print(f"  ✅ {sap_table} - {banner}: {result.get('action', 'Created')}")
+                else:
+                    bucket_results[(sap_table, banner)] = f"Failed ❌: {result.get('message', 'Unknown')}"
+                    print(f"  ❌ {sap_table} - {banner}: {result.get('message', 'Unknown')}")
+            except Exception as e:
+                bucket_results[(sap_table, banner)] = f"Error ❌: {str(e)[:50]}"
+                print(f"  ❌ {sap_table} - {banner}: {str(e)[:100]}")
+        
+        summary['buckets_created'] = sum(1 for v in bucket_results.values() if 'Created' in v)
+        print(f"\n✅ Bucket creation complete: {summary['buckets_created']}/{len(bucket_results)}")
 
         # Step 5: Populate operational columns
         df = populate_column_names(df)
