@@ -1,0 +1,114 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	MBEW	Article Valuation
+	MANDT	A	Client	MG	SAP	24.08.1995	TRANSP	     1		MANDT	MANDT	X	T000						CLNT	     3	      3				Cl.	Client	Client	Client
+	MATNR	A	Article Number	MG	SGREENW	07.04.2008	TRANSP	     2		MATNR	MATNR	X	MARA		X	MAT			CHAR	    18	     18				Article	Article	Article	Article
+	BWKEY	A	Valuation Area	MG	SAP	06.07.1998	TRANSP	     3		BWKEY	BWKEY	X	T001K		X	BWK			CHAR	     4	      4				ValA	Val. Area	Valuation Area	Valuation Area
+	BWTAR	A	Valuation Type	MG	SAP	24.01.2023	TRANSP	     4		BWTAR_D	BWTAR	X			X	BWT			CHAR	    10	     10				Val. Type	Val. Type	Valuation Type	Valuation Type
+	LVORM	A	Deletion flag for all article data of a valuation type	MG	SAP	06.10.1997	TRANSP	     6		LVOBA	XFELD			X	X				CHAR	     1	      1				VTy	Val. type	Valuation type	Del. flag val. type
+	LBKUM	A	Total Valuated Stock	MG	SAP	17.03.1999	TRANSP	     8		LBKUM	MENG13V				X		MARA	MEINS	QUAN	    13	     18		         3	X	Total Stock	TotalStock	Total Stock	Total Stock
+	SALK3	A	Value of Total Valuated Stock	MG	SAP	17.03.1999	TRANSP	     9		SALK3	WERT13N				X		T001	WAERS	CURR	    13	     18		         2	X	Total Value	Total Val.	Total Value	Total Value
+	VPRSV	A	Price control indicator	MG	SAP	01.03.1999	TRANSP	    10		VPRSV	VPRSV			X	X				CHAR	     1	      1				Pr.	Price ctrl	Price control	Price control
+	VERPR	A	Moving Average Price/Periodic Unit Price	MG	SAP	01.03.1999	TRANSP	    11		VERPR	WERT11V				X		T001	WAERS	CURR	    11	     15		         2	X	MovAvgPrice	MvAvgPrice	Moving price	Moving price
+	STPRS	A	Standard price	MG	SAP	01.03.1999	TRANSP	    12		STPRS	WERT11V				X		T001	WAERS	CURR	    11	     15		         2	X	Standard price	Std price	Standard price	Standard price
+	PEINH	A	Price Unit	MG	SAP	09.11.1998	TRANSP	    13		PEINH	PACK3				X				DEC	     5	      6				per	/	Price Unit	Price Unit
+	BKLAS	A	Valuation Class	MG	SAP	06.10.1997	TRANSP	    14		BKLAS	BKLAS		T025		X				CHAR	     4	      4				ValCl	Val. Class	Valuation Class	Valuation Class
+	SALKV	A	Value based on moving average price (only with price ctrl S)	MG	SAP	28.03.1998	TRANSP	    15		SALKV	WERT13N				X		T001	WAERS	CURR	    13	     18		         2	X	Value/MA price	Value	Value/MA price	Value/mov. av. price
+	VMKUM	A	Total valuated stock in previous period	MG	SAP	06.10.1997	TRANSP	    16		VMKUM	MENG13V				X		MARA	MEINS	QUAN	    13	     18		         3	X	Tot.stock prev.per	TotalStock	Total stock PP	Total stock
+	VMSAL	A	Value of total valuated stock in previous period	MG	SAP	06.10.1997	TRANSP	    17		VMSAL	WERT13N				X		T001	WAERS	CURR	    13	     18		         2	X	Total value	Total val.	Total value PP	Total value
+	VMVPR	A	Price Control Indicator in Previous Period	MG	SAP	31.01.2000	TRANSP	    18		VMVPR	VPRSV			X	X				CHAR	     1	      1				PrC	Price ctrl	Price ctrl PP	Price control
+	VMVER	A	Moving Average Price/Periodic Unit Price in Previous Period	MG	SAP	31.01.2000	TRANSP	    19		VMVER	WERT11V				X		T001	WAERS	CURR	    11	     15		         2	X	MovAvgPrice	MvAvgPrice	MovAvgPrice PP	Moving price
+	VMSTP	A	Standard price in the previous period	MG	SAP	06.10.1997	TRANSP	    20		VMSTP	WERT11V				X		T001	WAERS	CURR	    11	     15		         2	X	Standard price	Std price	Std price PP	Standard price
+	VMPEI	A	Price unit of previous period	MG	SAP	06.10.1997	TRANSP	    21		VMPEI	PACK3				X				DEC	     5	      6				PrUn	Per	Price unit PP	Price unit
+	VMBKL	A	Valuation Class in Previous Period	MG	SAP	31.01.2000	TRANSP	    22		VMBKL	BKLAS		T025		X				CHAR	     4	      4				ValCl	VClass PP	Val. class PP	Valuation class
+	VMSAV	A	Value based on moving average price (previous period)	MG	SAP	06.10.1997	TRANSP	    23		VMSAV	WERT13N				X		T001	WAERS	CURR	    13	     18		         2	X	Value pr.per.	ValPrevPer	Value prev.per.	Value prev. period
+	VJKUM	A	Total Valuated Stock in Previous Year	MG	SAP	31.01.2000	TRANSP	    24		VJKUM	MENG13V				X		MARA	MEINS	QUAN	    13	     18		         3	X	Total stock PY	TotalStock	Total stock PY	Total stock
+	VJSAL	A	Value of total valuated stock in previous year	MG	SAP	06.10.1997	TRANSP	    25		VJSAL	WERT13N				X		T001	WAERS	CURR	    13	     18		         2	X	Total value	Total val.	Total value PY	Total value
+	VJVPR	A	Price Control Indicator in Previous Year	MG	SAP	31.01.2000	TRANSP	    26		VJVPR	VPRSV			X	X				CHAR	     1	      1				PrC	Price ctrl	Price ctrl PY	Price control
+	VJVER	A	Moving Average Price/Periodic Unit Price in Previous Year	MG	SAP	31.01.2000	TRANSP	    27		VJVER	WERT11V				X		T001	WAERS	CURR	    11	     15		         2	X	MovAvgPrice	MvAvgPrice	MovAvgPrice PY	Moving price
+	VJSTP	A	Standard price in previous year	MG	SAP	06.10.1997	TRANSP	    28		VJSTP	WERT11V				X		T001	WAERS	CURR	    11	     15		         2	X	Standard price	Std price	Std price PY	Standard price
+	VJPEI	A	Price unit of previous year	MG	SAP	06.10.1997	TRANSP	    29		VJPEI	PACK3				X				DEC	     5	      6				PrUnit	Per	Price unit PY	Price unit
+	VJBKL	A	Valuation Class in Previous Year	MG	SAP	31.01.2000	TRANSP	    30		VJBKL	BKLAS		T025		X				CHAR	     4	      4				ValCl	VClass PY	Val. class PY	Valuation class
+	VJSAV	A	Value based on moving average price (previous year)	MG	SAP	06.10.1997	TRANSP	    31		VJSAV	WERT13N				X		T001	WAERS	CURR	    13	     18		         2	X	Value prev.yr	Val.pr.yr	Value prev.year	Value previous year
+	LFGJA	A	Fiscal Year of Current Period	MG	SAP	04.01.1999	TRANSP	    32		LFGJA	GJAHR				X				NUMC	     4	      4				Year	Year	Year cur.period	Year current period
+	LFMON	A	Current period (posting period)	MG	SAP	06.10.1997	TRANSP	    33		LFMON	MONAT				X				NUMC	     2	      2				Pe	Period	Current period	Current period
+	BWTTY	A	Valuation Category	MG	SAP	13.10.1997	TRANSP	    34		BWTTY_D	BWTTY		T149		X				CHAR	     1	      1				ValCat	Val. Cat.	Valuation Cat.	Valuation Category
+	STPRV	A	Previous price	MG	SAP	17.08.2014	TRANSP	    35		STPRV	WERT11V				X		T001	WAERS	CURR	    11	     15		         2	X	Prev. price	Prev.price	Previous price	Previous price
+	LAEPR	A	Date of the last price change	MG	SAP	06.10.1997	TRANSP	    36		LAEPR	DATUM				X				DATS	     8	     10				LastChng	Last chng.	Last price chng	Last price change
+	ZKPRS	A	Future price	MG	SAP	06.10.1997	TRANSP	    37		DZKPRS	WERT11				X		T001	WAERS	CURR	    11	     14		         2		Future price	Fut. price	Future price	Future price
+	ZKDAT	A	Date as of which the price is valid	MG	SAP	06.10.1997	TRANSP	    38		DZKDAT	DATUM				X				DATS	     8	     10				Valid fm	Valid From	Valid from	Valid from
+	TIMESTAMP	A	UTC Time Stamp in Short Form (YYYYMMDDhhmmss)	MG	SAP	01.10.2001	TRANSP	    39		TIMESTAMP	TZNTSTMPS								DEC	    15	     19				Time Stamp	Time Stamp	Time Stamp	Time Stamp
+	BWPRS	A	Valuation price based on tax law: level 1	MG	SAP	12.08.1997	TRANSP	    40		BWPRS	WERT11				X		T001	WAERS	CURR	    11	     14		         2		Tax price 1	Tax prc.1	Tax price 1	Tax price 1
+	BWPRH	A	Valuation price based on commercial law: level 1	MG	SAP	12.08.1997	TRANSP	    41		BWPRH	WERT11				X		T001	WAERS	CURR	    11	     14		         2		Comm. pr. 1	Comm.pr.1	Comm. price 1	Commercial price 1
+	VJBWS	A	Valuation price based on tax law: level 3	MG	SAP	06.10.1997	TRANSP	    42		VJBWS	WERT11				X		T001	WAERS	CURR	    11	     14		         2		Tax price 3	Tax pr. 3	Tax price 3	Tax price 3
+	VJBWH	A	Valuation price based on commercial law: level 3	MG	SAP	06.10.1997	TRANSP	    43		VJBWH	WERT11				X		T001	WAERS	CURR	    11	     14		         2		Coml pr. 3	Coml pr. 3	Coml price 3	Commercial price 3
+	VVJSL	A	Value of total valuated stock in year before last	MG	SAP	06.10.1997	TRANSP	    44		VVJSL	WERT13N				X		T001	WAERS	CURR	    13	     18		         2	X	Total val. YBL	Value	Valued at	Total value
+	VVJLB	A	Total valuated stock in year before last	MG	SAP	06.10.1997	TRANSP	    45		VVJLB	MENG13V				X		MARA	MEINS	QUAN	    13	     18		         3	X	Total stock in YBL	TotalStock	Total stock YBL	Total stock
+	VVMLB	A	Total valuated stock in period before last	MG	SAP	06.10.1997	TRANSP	    46		VVMLB	MENG13V				X		MARA	MEINS	QUAN	    13	     18		         3	X	Total stock in PBL	TotalStock	Total stock PBL	Total stock
+	VVSAL	A	Value of total valuated stock in period before last	MG	SAP	06.10.1997	TRANSP	    47		VVSAL	WERT13N				X		T001	WAERS	CURR	    13	     18		         2	X	Total val. PBL	Value	Valued at	Tot.val.per.bef.last
+	ZPLPR	A	Future planned price	MG	SAP	24.01.2002	TRANSP	    49		DZPLPR	WERT11				X		T001	WAERS	CURR	    11	     14		         2		Fut.plnd price	Plnd price	Fut. plnd price	Future planned price
+	ZPLP1	A	Future Planned Price 1	MG	SAP	06.10.1997	TRANSP	    50		DZPLP1	WERT11				X		T001	WAERS	CURR	    11	     14		         2		PlanPrice 1	PlndPrice1	Planned price 1	Planned price 1
+	ZPLP2	A	Future Planned Price 2	MG	SAP	06.10.1997	TRANSP	    51		DZPLP2	WERT11				X		T001	WAERS	CURR	    11	     14		         2		PlanPrice 2	PlndPrice2	Planned price 2	Planned price 2
+	ZPLP3	A	Future Planned Price 3	MG	SAP	06.10.1997	TRANSP	    52		DZPLP3	WERT11				X		T001	WAERS	CURR	    11	     14		         2		PlanPrice 3	PlndPrice3	Planned price 3	Planned price 3
+	ZPLD1	A	Date from Which Future Planned Price 1 Is Valid	MG	SAP	12.04.1999	TRANSP	    53		DZPLD1	DATUM				X				DATS	     8	     10				PP date 1	PP date 1	Plnd pr. date 1	Planned price date 1
+	ZPLD2	A	Date from Which Future Planned Price 2 Is Valid	MG	SAP	12.04.1999	TRANSP	    54		DZPLD2	DATUM				X				DATS	     8	     10				PP date 2	PP date 2	Plnd pr. date 2	Planned price date 2
+	ZPLD3	A	Date from Which Future Planned Price 3 Is Valid	MG	SAP	12.04.1999	TRANSP	    55		DZPLD3	DATUM				X				DATS	     8	     10				PP date 3	PP date 3	Plnd pr. date 3	Planned price date 3
+	PPERZ	A	Period for future standard cost estimate (deactivated)	MG	SAP	06.10.1997	TRANSP	    56		PPERZ	BUPER				X				ACCP	     6	      7				Fut.	Fut. c/e	Fut. c/e period	Future cost est. pd
+	PPERL	A	Period for current standard cost estimate (deactivated)	MG	SAP	06.10.1997	TRANSP	    57		PPERL	BUPER				X				ACCP	     6	      7				Seq.	Curr. c/e	Current c/e pd	Curr. cost est. per.
+	PPERV	A	Period for previous standard cost estimate (deactivated)	MG	SAP	06.10.1997	TRANSP	    58		PPERV	BUPER				X				ACCP	     6	      7				Prev.	Prev. c/e	Prev. c/e per.	Prev. cost est. per.
+	KALKZ	A	Indicator: standard cost estimate for future period	MG	SAP	06.10.1997	TRANSP	    60		KAXKZ	XFELD			X	X				CHAR	     1	      1				FC	Future c/e	Fut. cost est.	Future cost estimate
+	KALKL	A	Standard Cost Estimate for Current Period	MG	SAP	06.10.1997	TRANSP	    61		KALKL	XFELD			X	X				CHAR	     1	      1				CC	CurCostEst	Curr. Cost Est.	Curr. Cost Estimate
+	KALKV	A	Indicator: standard cost estimate for previous period	MG	SAP	06.10.1997	TRANSP	    62		KALKV	XFELD			X	X				CHAR	     1	      1				PC	Prev. c/e	Prev. cost est.	Prev. cost estimate
+	KALSC	A	Overhead key (deactivated)	MG	SAP	06.10.1997	TRANSP	    63		KALSC	KALSC				X				CHAR	     6	      6				Ov.key	Overhead	Overhead key	Overhead key
+	XLIFO	A	LIFO/FIFO-Relevant	MG	SAP	19.08.2004	TRANSP	    64		XLIFO	LIFO_FIFO			X	X				CHAR	     1	      1				LIFO	LIFO/FIFO	LIFO/FIFO-Rel.	LIFO/FIFO-relevant
+	MYPOL	A	Pool number for LIFO valuation	MG	SAP	24.01.2023	TRANSP	    65		MYPOOL	LIFO_POOL		TPOOL		X	POL			CHAR	     4	      4				Pool	Pool	LIFO Pool	LIFO Pool
+	BWPH1	A	Valuation price based on commercial law: level 2	MG	SAP	06.10.1997	TRANSP	    66		BWPH1	WERT11				X		T001	WAERS	CURR	    11	     14		         2		Comm. pr. 2	Comm.pr.2	Commercial pr.2	Commercial price 2
+	BWPS1	A	Valuation price based on tax law: level 2	MG	SAP	06.10.1997	TRANSP	    67		BWPS1	WERT11				X		T001	WAERS	CURR	    11	     14		         2		Tax price 2	Tax pr. 2	Tax price 2	Tax price 2
+	ABWKZ	A	Lowest value: devaluation indicator	MG	SAP	24.01.2023	TRANSP	    68		ABWKZ	NUMC2				X				NUMC	     2	      2				DevIn	Deval.Ind.	Devaluation Ind	Devaluation Ind.
+	PSTAT	A	Maintenance status	MG	SAP	04.01.1999	TRANSP	    69		PSTAT_D	PSTAT				X				CHAR	    15	     15				Maint. status	Status	Maint. status	Maintenance status
+	KALN1	A	Cost Estimate Number - Product Costing	MG	SAP	12.08.1997	TRANSP	    71		CK_KALNR1	CK_KALNR		*		X	KNE			NUMC	    12	     12				ProdCostEst.No.	ProdCstgNo	ProdCostEst.No.	ProdCostEst.No.
+	KALNR	A	Cost Estimate Number for Cost Est. w/o Qty Structure	MG	SAP	18.11.1998	TRANSP	    72		CK_KALNR	CK_KALNR		*		X	KNR			NUMC	    12	     12				Cost Est.No.	CENo	Cost EstimateNo	Cost Estimate Number
+	BWVA1	A	Valuation Variant for Future Standard Cost Estimate	MG	SAP	12.08.1997	TRANSP	    74		CK_BWVA1	CK_BWVAR		TCK05		X				CHAR	     3	      3				Valuation Variant	Val. Var.	Valuation Var.	Valuation Variant
+	BWVA2	A	Valuation Variant for Current Standard Cost Estimate	MG	SAP	24.01.2023	TRANSP	    75		CK_BWVA2	CK_BWVAR		TCK05		X				CHAR	     3	      3				Valuation Variant	Valn Var.	Valuatn Variant	Valuation Variant
+	BWVA3	A	Valuation Variant for Previous Standard Cost Estimate	MG	SAP	12.08.1997	TRANSP	    76		CK_BWVA3	CK_BWVAR		TCK05		X				CHAR	     3	      3				Valuation Variant	Val. Var.	Valuation Var.	Valuation Variant
+	VERS1	A	Costing Version of Future Standard Cost Estimate	MG	SAP	12.08.1997	TRANSP	    77		CK_TVERS1	CK_VERSION				X	VSN			NUMC	     2	      2				Costing Version	Version	Costing Version	Costing Version
+	VERS2	A	Costing Version of Current Standard Cost Estimate	MG	SAP	12.08.1997	TRANSP	    78		CK_TVERS2	CK_VERSION				X				NUMC	     2	      2				Costing Version	Version	Costing Version	Costing Version
+	VERS3	A	Costing Version of Previous Standard Cost Estimate	MG	SAP	12.08.1997	TRANSP	    79		CK_TVERS3	CK_VERSION				X				NUMC	     2	      2				Costing Version	Version	Costing Version	Costing Version
+	HRKFT	A	Origin Group as Subdivision of Cost Element	MG	SAP	24.01.2023	TRANSP	    80		HRKFT	HRKFT		TKKH1		X				CHAR	     4	      4				OrGp	Orig.Group	Origin Group	Origin Group
+	KOSGR	A	Costing Overhead Group	MG	SAP	12.08.1997	TRANSP	    81		CK_KOSGR	CK_KOSGR		TCK14		X				CHAR	    10	     10				Ovrhd Grp	Ovrhd Grp	Overhead Group	Overhead Group
+	PPRDZ	A	Period of Future Standard Cost Estimate	MG	SAP	24.01.2002	TRANSP	    82		CK_PPRDZ	POPER				X	BUP			NUMC	     3	      3				Posting Period	PostingPer	Posting Period	Posting Period
+	PPRDL	A	Period of Current Standard Cost Estimate	MG	SAP	24.01.2002	TRANSP	    83		CK_PPRDL	POPER				X				NUMC	     3	      3				Current Per.	Curr. Per.	Current Period	Current Period
+	PPRDV	A	Period of Previous Standard Cost Estimate	MG	SAP	12.08.1997	TRANSP	    84		CK_PPRDV	POPER				X				NUMC	     3	      3				Prev. Per.	Prev. Per.	Previous Period	Previous Period
+	PDATZ	A	Fiscal Year of Future Standard Cost Estimate	MG	SAP	24.01.2002	TRANSP	    85		CK_PDATZ	GJAHR				X	GEJ			NUMC	     4	      4				Fut. FYear	Fut. FYear	Fut. FYyear	Future Fiscal Year
+	PDATL	A	Fiscal Year of Current Standard Cost Estimate	MG	SAP	24.01.2023	TRANSP	    86		CK_PDATL	GJAHR				X				NUMC	     4	      4				Current FY	Current FY	Curr. Fiscal Yr	Current Fiscal Year
+	PDATV	A	Fiscal Year of Previous Standard Cost Estimate	MG	SAP	24.01.2023	TRANSP	    87		CK_PDATV	GJAHR				X				NUMC	     4	      4				Prev.FYear	Prev.FYear	Prev. Fiscal Yr	Previous Fiscal Year
+	EKALR	A	Article Is Costed with Quantity Structure	MG	SAP	12.08.1997	TRANSP	    88		CK_EKALREL	XFELD			X	X				CHAR	     1	      1				Cost Est. with Qty Structure	With QS	Cost Est. w/QS	With Qty Structure
+	VPLPR	A	Previous planned price	MG	SAP	06.10.1997	TRANSP	    89		VPLPR	WERT11				X		T001	WAERS	CURR	    11	     14		         2		Prev. plnd	Prev. plnd	Prev.plnd price	PreviousPlannedPrice
+	MLMAA	A	Article ledger activated at article level	MG	SAP	12.08.1997	TRANSP	    90		CK_ML_MAAC	XFELD			X	X				CHAR	     1	      1					ML act.	ML act.	Art. ledger active
+	MLAST	A	Article Price Determination: Control	MG	SAP	30.01.2003	TRANSP	    91		CK_ML_ABST	CK_ML_ABST			X	X				CHAR	     1	      1				Price Determination	Price Det.	Price determ.	Article price determination: control
+	LPLPR	A	Current Planned Price	MG	SAP	24.01.2023	TRANSP	    92		CK_LPLPR	WERT11				X		T001	WAERS	CURR	    11	     14		         2		Curr. PlndPrc.	CurrPlnPrc	Curr.Plnd Price	Current Planned Prc.
+	VKSAL	A	Value of Total Valuated Stock at Sales Price	MG	SAP	17.03.1999	TRANSP	    93		VKSAL	WERT13N				X		T001	WAERS	CURR	    13	     18		         2	X	Total value at SP	Tot.SP val	Total SP value	Total value at SP
+	HKMAT	A	Article-related origin	MG	SAP	18.02.1998	TRANSP	    94		HKMAT	HKMAT			X	X				CHAR	     1	      1				MO	Art.origin	Article origin	Article origin
+	SPERW	A	Physical Inventory Blocking Indicator	MG	SAP	06.10.1997	TRANSP	    95		SPERR	SPERR			X	X				CHAR	     1	      1				PIB	Inv.Block	Phys. Inv. Blk	Phys. Inv. Block
+	KZIWL	A	Phys. inventory indicator for  value-only article	MG	SAP	18.02.1998	TRANSP	    96		KZIWL	INVKZ				X				CHAR	     3	      3				IMC	PI VO art.	Ph.inv. VO art.	Ph.inv. VO article
+	WLINL	A	Date of Last Posted Count for Unrestricted-Use Stock	MG	SAP	17.08.2014	TRANSP	    97		DLINL	DATS								DATS	     8	     10				Date of Last Count	PhyInvDate	Last Count Date	Date of Last Count
+	ABCIW	A	Physical inventory indicator for cycle counting	MG	SAP	18.02.1998	TRANSP	    98		ABCIN	ABCIN		*		X				CHAR	     1	      1				CC	CC ph.inv.	CC phys. inv.	CC phys. inv. ind.
+	BWSPA	A	Valuation margin	MG	SAP	06.10.1997	TRANSP	   100		BWSPA	PRZ32V				X				DEC	     6	      9		         2	X	Val.margin	Val.margin	Val. margin	Valuation margin
+	LPLPX	A	Fixed Portion of Current Planned Price	MG	SAP	24.01.2023	TRANSP	   101		CK_LPLPX	WERT11V				X		T001	WAERS	CURR	    11	     15		         2	X	Fixed Curr.PlndPrc	FxCurPlnPr	Fix. Cur. Plnd Prc.	Fixed Current Plnd Price
+	VPLPX	A	Fixed Portion of Previous Planned Price	MG	SAP	24.01.2023	TRANSP	   102		CK_VPLPX	WERT11V				X		T001	WAERS	CURR	    11	     15		         2	X	Fixed Prev.PlndPrc	FxPrPlnPrc	Fixed Prev. PlndPrc.	Fixed Previous Plnd Price
+	FPLPX	A	Fixed Portion of Future Planned Price	MG	SAP	07.06.2001	TRANSP	   103		CK_ZPLPX	WERT11V				X		T001	WAERS	CURR	    11	     15		         2	X	Fut. PlPrice, Fxd	FutPlPrcFx	Fut. PlanPrice, Fxd	Future Plan Price, Fixed
+	LBWST	A	Val. Strat. for Current Plan Price, Sales Order/Proj. Stock	MG	SAP	24.01.2023	TRANSP	   104		CK_LBWST	CK_BWST			X					CHAR	     1	      1				Curr. Valn Strat.	Curr.Valn	Curr. Valn Strat.	Current Valuation Strategy
+	VBWST	A	Valuation Strategy for Previous Planned Price, Special Stock	MG	SAP	24.01.2023	TRANSP	   105		CK_VBWST	CK_BWST			X					CHAR	     1	      1				Prev. Valn Strat.	PrevValStr	Prev. Valn Strat.	Previous Valuation Strategy
+	FBWST	A	Valuation Strategy for Future Planned Price, Special Stock	MG	SAP	24.01.2023	TRANSP	   106		CK_ZBWST	CK_BWST			X					CHAR	     1	      1				Fut. Valn Strat.	FutureValn	Fut. Valn Strat.	Future Valuation Strategy
+	EKLAS	A	Valuation Class for Sales Order Stock	MG	SAP	15.01.1999	TRANSP	   107		EKLAS	BKLAS		T025		X				CHAR	     4	      4				VCl S	Val. class	VC: Sal.ord.stk	VC: Sales order stk
+	QKLAS	A	Valuation Class for Project Stock	MG	SAP	15.01.1999	TRANSP	   108		QKLAS	BKLAS		T025		X				CHAR	     4	      4				VCl P	Val. class	Project stk VC	Proj. stk val. class
+	MTUSE	A	Usage of the article	MG	SAP	18.02.1998	TRANSP	   109		J_1BMATUSE	J_1BMATUSE			X	X				CHAR	     1	      1				U	Usage	Article usage	Article usage
+	MTORG	A	Origin of the article	MG	SAP	10.03.2018	TRANSP	   110		J_1BMATORG	J_1BMATORG			X	X				CHAR	     1	      1				O	Origin	Article origin	Article origin
+	OWNPR	A	Produced in-house	MG	SAP	18.02.1998	TRANSP	   111		J_1BOWNPRO	XFELD			X	X				CHAR	     1	      1				P	Produced	Prod. in-house	Produced in-house
+	XBEWM	A	Valuation based on the batch-specific unit of measure	MG	SAP	26.03.1999	TRANSP	   112		XBEWW	XFELD			X	X				CHAR	     1	      1				VUn	Val. Un.	Valuated Un	Valuated Un
+	BWPEI	A	Price unit for valuation prices based on tax/commercial law	MG	SAP	02.09.1997	TRANSP	   113		BWPEI	PACK3				X				DEC	     5	      6				PrUnit	Price unit	Price unit	Price unit
+	MBRUE	A	MBEWH rec. already exists for per. before last of MBEW per.	MG	SAP	14.04.1998	TRANSP	   115		MBRUE	XFELD			X					CHAR	     1	      1
+	OKLAS	A	Valuation Class for Special Stock at the Vendor	MG	SAP	10.03.2018	TRANSP	   116		OKLAS	BKLAS		T025		X				CHAR	     4	      4				VCl V	Val. class	VC: Vendor	VC: Spec. stk at vdr
+	OIPPINV	A	Prepaid Inventory Flag for Article Valuation Type Segment	MG	SAP	19.02.2002	TRANSP	   118		JV_PPINV	JV_PPINV			X					CHAR	     1	      1				PPInv	Pre Pd Inv	Prepaid Inv	Prepaid Inventory

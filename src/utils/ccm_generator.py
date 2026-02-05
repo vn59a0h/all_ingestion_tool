@@ -107,13 +107,13 @@ def generate_ccm_configs(mapping_dir, output_dir):
                     "Banner": banner,
                     "SAP_Table_Name": table_name,
                     "columnMapping": col_mapping,
-                    "dataSensitivity": "se",
-                    "dlSchemaName": "sa_mdse_dl_secure",
+                    "dataSensitivity": "",
+                    "dlSchemaName": "",
                     "dlTableName": dl_table_name,
                     "icdsTableName": icds_table_name,
                     "keyPreCombine": "ds_load_ts",
                     "keyPrimaryKey": key_primary_key,
-                    "tableLoadType": "incremental",
+                    "tableLoadType": "",
                     "targetCatalogBucket": f"gs://nan/{dl_table_name}"
                 }
                 
@@ -156,3 +156,99 @@ def generate_ccm_configs(mapping_dir, output_dir):
     print(f"  Tables: {len(set(c['table'] for c in generated_configs))}")
     
     return generated_configs
+
+
+
+import json
+from pathlib import Path
+
+
+def ccm_enrich(sap_table, ccm_folder_path, user_config):
+    """
+    Enrich CCM configuration files with user-provided values.
+    
+    Args:
+        sap_table: SAP table name (e.g., 'A071')
+        ccm_folder_path: Path to CCM config folder (e.g., 'output/ccm_config')
+        user_config: Dictionary with user values:
+            - sensitivity: Data sensitivity level (ns/se/hs)
+            - schema_name: Target schema name
+            - load_type: Table load type (incremental/full)
+            - bucket_id: Bucket identifier
+    
+    Returns:
+        Dictionary with results for each updated file
+    """
+    ccm_base = Path(ccm_folder_path)
+    table_folder = ccm_base / sap_table
+    
+    # Check if table folder exists
+    if not table_folder.exists():
+        return {
+            'status': 'error',
+            'message': f"Table folder not found: {table_folder}"
+        }
+    
+    # Find all JSON files for this table
+    ccm_files = list(table_folder.glob("*.json"))
+    
+    if not ccm_files:
+        return {
+            'status': 'error',
+            'message': f"No CCM files found in {table_folder}"
+        }
+    
+    results = []
+    
+    # Process each CCM file (one per banner)
+    for ccm_file in sorted(ccm_files):
+        try:
+            # Read existing CCM config
+            with open(ccm_file, 'r') as f:
+                ccm_config = json.load(f)
+            
+            # Extract banner and table info
+            banner = ccm_config['Banner']
+            dl_table_name = ccm_config['dlTableName']
+            
+            # Update user-configurable fields
+            ccm_config['dataSensitivity'] = user_config['sensitivity']
+            ccm_config['dlSchemaName'] = user_config['schema_name']
+            ccm_config['tableLoadType'] = user_config['load_type']
+            
+            # Update icdsTableName (banner.ecc.TABLE format)
+            ccm_config['icdsTableName'] = f"{banner.lower()}.ecc.{sap_table}"
+            
+            # Update targetCatalogBucket with bucket_id
+            ccm_config['targetCatalogBucket'] = f"gs://{user_config['bucket_id']}/{dl_table_name}"
+            
+            # Write updated config back to file
+            with open(ccm_file, 'w') as f:
+                json.dump(ccm_config, f, indent=4, ensure_ascii=False)
+            
+            results.append({
+                'status': 'success',
+                'file': ccm_file.name,
+                'banner': banner,
+                'table': sap_table,
+                'updates': {
+                    'sensitivity': user_config['sensitivity'],
+                    'schema': user_config['schema_name'],
+                    'load_type': user_config['load_type'],
+                    'bucket': f"gs://{user_config['bucket_id']}/{dl_table_name}"
+                }
+            })
+            
+        except Exception as e:
+            results.append({
+                'status': 'error',
+                'file': ccm_file.name,
+                'error': str(e)
+            })
+    
+    return {
+        'status': 'success',
+        'table': sap_table,
+        'files_processed': len(results),
+        'results': results
+    }
