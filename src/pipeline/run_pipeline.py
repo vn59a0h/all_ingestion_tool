@@ -21,6 +21,7 @@ from src.pipeline.data_loading import (
     discover_se15_files,
 )
 from src.pipeline.se15_processing import parse_se15_files
+from src.pipeline.sensitivity_detection import detect_all_table_sensitivities, get_table_sensitivity
 from src.pipeline.ccm_enrichment import extract_ccm_to_dataframe, load_ccm_configs
 from src.pipeline.column_generation import populate_column_names
 from src.pipeline.dag_generation import generate_dag_files
@@ -96,7 +97,9 @@ def run():
         
         summary['mapping_files'] = len(mapping_file_paths)
 
-        # Step 3: Generate CCM configs (existing util)
+        # Step 2.6: Detect table sensitivities from mapping files
+        table_sensitivities = detect_all_table_sensitivities(str(PATHS.parsed_se15))
+        summary['sensitivities_detected'] = len(table_sensitivities)
         print("\n" + "="*80)
         print("GENERATING CCM CONFIGURATIONS (using src.utils.ccm_generator)")
         print("="*80)
@@ -114,7 +117,6 @@ def run():
         
         unique_tables = sorted(df['SAP Table Name'].unique().tolist())
         user_config_template = {
-            'sensitivity': 'ns',
             'schema_name': 'sa_mdse_dl_tables',
             'bucket_id': None
         }
@@ -132,10 +134,14 @@ def run():
             else:
                 load_type = 'incremental'
             
+            # Get sensitivity from detection (defaults to 'ns' if not found)
+            sensitivity = get_table_sensitivity(table, table_sensitivities)
+            
             user_config = user_config_template.copy()
             user_config['load_type'] = load_type
+            user_config['sensitivity'] = sensitivity
             
-            print(f"  Enriching {table} (load_type={load_type})")
+            print(f"  Enriching {table} (load_type={load_type}, sensitivity={sensitivity})")
             ccm_enrich(table, str(PATHS.ccm_config), user_config)
         
         print("  ✅ CCM enrichment complete")
@@ -159,7 +165,9 @@ def run():
                 target_schema_name = row['dlSchemaName'] if pd.notna(row.get('dlSchemaName')) else 'sa_mdse_dl_tables'
                 target_table_name = row['dlTableName'] if pd.notna(row.get('dlTableName')) else f"mdd_{sap_table.lower()}"
                 load_type = row['tableLoadType'] if pd.notna(row.get('tableLoadType')) else 'incremental'
-                sensitivity = row['dataSensitivity'] if pd.notna(row.get('dataSensitivity')) else 'ns'
+                
+                # Use detected sensitivity from mapping files
+                sensitivity = get_table_sensitivity(sap_table, table_sensitivities)
                 environment = 'prod'
                 
                 if isinstance(load_type, str):
