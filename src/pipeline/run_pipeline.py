@@ -30,6 +30,7 @@ from src.pipeline.column_generation import populate_column_names
 from src.pipeline.dag_generation import generate_dag_files
 from src.pipeline.sql_generation import generate_sql_files
 from src.pipeline.output_organization import organize_output_files
+from src.pipeline.schema_validator import get_validator
 
 # Utilities from existing src.utils
 from src.utils.ccm_generator import generate_ccm_configs
@@ -47,12 +48,12 @@ def run(environment='dev'):
         df = load_ingestion_data(str(PATHS.ingestion_csv))
         summary['ingestion_rows'] = len(df)
 
-        # Validate required dlSchemaName
-        if 'dlSchemaName' not in df.columns:
-            raise ValueError("Missing required column: dlSchemaName")
-        missing_schema = df['dlSchemaName'].isna() | (df['dlSchemaName'].astype(str).str.strip() == '')
-        if missing_schema.any():
-            raise ValueError("dlSchemaName is required for all rows. Please fill it in Table Ingestion.csv")
+        # Validate required businessDomainCode
+        if 'businessDomainCode' not in df.columns:
+            raise ValueError("Missing required column: businessDomainCode")
+        missing_domain = df['businessDomainCode'].isna() | (df['businessDomainCode'].astype(str).str.strip() == '')
+        if missing_domain.any():
+            raise ValueError("Business Domain is required for all rows. Please fill it in Table Ingestion.csv")
 
         # Step 1.1: Check SE15 files
         df = check_se15_files(df, se15_base_dir=str(PATHS.se15_files))
@@ -112,13 +113,33 @@ def run(environment='dev'):
 
         # Load CCM configs into memory and annotate df
         df = extract_ccm_to_dataframe(df, ccm_base_dir=str(PATHS.ccm_config))
-        
-        # Preserve original dlSchemaName from CSV (don't let CCM empty values override it)
-        original_schema_values = df['dlSchemaName'].copy()
 
         # Step 3.5: Enrich CCM with load_type and schema from ingestion dataframe
         
         from src.utils.ccm_generator import ccm_enrich
+        
+        # Initialize schema validator
+        validator = get_validator(str(Path(PATHS.base_dir) / 'config/schemas.json'))
+        
+        # Construct dlSchemaName using the validator (maps to ONLY predefined schemas)
+        def construct_schema_name(row):
+            sap_table = row.get('SAP Table Name')
+            domain_code = row.get('businessDomainCode')
+            
+            # Get sensitivity from table_sensitivities dict
+            sensitivity = get_table_sensitivity(sap_table, table_sensitivities)
+            
+            try:
+                # Use validator to get the ONLY valid schema for this combination
+                schema_name = validator.get_schema(domain_code, sensitivity)
+                return schema_name
+            except ValueError as e:
+                raise ValueError(
+                    f"❌ Cannot map table '{sap_table}' with domain '{domain_code}' "
+                    f"and sensitivity '{sensitivity}': {str(e)}"
+                )
+        
+        df['dlSchemaName'] = df.apply(construct_schema_name, axis=1)
         
         unique_tables = sorted(df['SAP Table Name'].unique().tolist())
         
@@ -135,7 +156,7 @@ def run(environment='dev'):
             else:
                 load_type = 'incremental'
             
-            # Get schema from user input (use first value for this table)
+            # Get schema from constructed dlSchemaName (use first value for this table)
             schemas = df.loc[df['SAP Table Name'] == table, 'dlSchemaName'].dropna().unique().tolist()
             schema_name = schemas[0] if schemas else 'sa_mdse_dl_tables'
             
@@ -154,9 +175,6 @@ def run(environment='dev'):
 
         # Re-extract CCM data after enrichment
         df = extract_ccm_to_dataframe(df, ccm_base_dir=str(PATHS.ccm_config))
-        
-        # Restore original dlSchemaName values (ensure user input is never lost)
-        df['dlSchemaName'] = original_schema_values
 
         # Step 4: Create bucket entries
         

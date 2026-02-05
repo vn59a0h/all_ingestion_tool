@@ -32,7 +32,10 @@ def get_op_company_code(banner):
 def get_refresh_mode(load_type):
     """Generate refresh mode using template."""
     load_type_lower = load_type.lower()
-    return LOAD_TYPE_TEMPLATE.format(load_type=load_type_lower)
+    if load_type_lower.startswith('full'):
+        return 'full refresh'
+    else:
+        return 'incremental load'
 
 def get_service_account(sensitivity, environment, account_type='uploader'):
     """Generate service account using template."""

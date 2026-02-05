@@ -1,0 +1,56 @@
+{
+  "fixed_schemas": [
+    "raw_sa_csd_dl_tables",
+    "sa_core_dim_dl_tables",
+    "sa_csd_dl_tables",
+    "sa_csd_enrch_ns",
+    "sa_cust_dl_enrch_se",
+    "sa_cust_dl_highsecure",
+    "sa_cust_dl_secure",
+    "sa_cust_dl_tables",
+    "sa_fin_enrch_secure",
+    "sa_finance_dl_secure",
+    "sa_finance_dl_tables",
+    "sa_mb_dl_enrch_ns",
+    "sa_mb_dl_enrch_se",
+    "sa_mb_dl_enrch_secure",
+    "sa_mb_dl_highsecure",
+    "sa_mb_dl_secure",
+    "sa_mb_dl_tables",
+    "sa_mdse_dl_enrch_ns",
+    "sa_mdse_dl_enrch_tables",
+    "sa_mdse_dl_secure",
+    "sa_mdse_dl_tables",
+    "sa_supply_chain_dl_enrch_secure",
+    "sa_supply_chain_dl_enrch_tables",
+    "sa_supply_chain_dl_secure",
+    "sa_supply_chain_dl_tables"
+  ],
+  "domain_schema_mapping": {
+    "mdse": {
+      "hs": "sa_mdse_dl_highsecure",
+      "se": "sa_mdse_dl_secure",
+      "ns": "sa_mdse_dl_tables"
+    },
+    "mb": {
+      "hs": "sa_mb_dl_highsecure",
+      "se": "sa_mb_dl_secure",
+      "ns": "sa_mb_dl_tables"
+    },
+    "finance": {
+      "hs": "sa_finance_dl_highsecure",
+      "se": "sa_finance_dl_secure",
+      "ns": "sa_finance_dl_tables"
+    },
+    "cust": {
+      "hs": "sa_cust_dl_highsecure",
+      "se": "sa_cust_dl_secure",
+      "ns": "sa_cust_dl_tables"
+    },
+    "supply_chain": {
+      "hs": "sa_supply_chain_dl_highsecure",
+      "se": "sa_supply_chain_dl_secure",
+      "ns": "sa_supply_chain_dl_tables"
+    }
+  }
+}

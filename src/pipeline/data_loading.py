@@ -22,8 +22,22 @@ def load_ingestion_data(csv_path: str = 'user_input/Table Ingestion.csv') -> pd.
     df.columns = [str(c).strip() for c in df.columns]
     
     # Map CSV column names to internal pipeline names
-    column_mapping = {'Target Schema': 'dlSchemaName'}
+    column_mapping = {'Business Domain': 'businessDomain'}
     df = df.rename(columns=column_mapping)
+    
+    # Extract short domain code from "Merchandise (mdse)" format
+    def extract_domain_code(value):
+        """Extract the domain code from format like 'Merchandise (mdse)'"""
+        if pd.isna(value):
+            return None
+        value_str = str(value).strip()
+        # Extract text inside parentheses
+        if '(' in value_str and ')' in value_str:
+            code = value_str.split('(')[1].split(')')[0].strip()
+            return code
+        return value_str.lower()
+    
+    df['businessDomainCode'] = df['businessDomain'].apply(extract_domain_code)
     
     return df.copy()
 
