@@ -15,6 +15,8 @@ from .ccm_enrichment import (
 from .dag_generation import generate_dag_files
 from .sql_generation import generate_sql_files
 from .output_organization import organize_output_files
+from .support_handover_generator import generate_support_handover
+from .bucket_enrichment import attach_bucket_info, update_ccm_bucket_ids
 
 __all__ = [
     'load_ingestion_data',
@@ -30,4 +32,7 @@ __all__ = [
     'generate_dag_files',
     'generate_sql_files',
     'organize_output_files',
+    'generate_support_handover',
+    'attach_bucket_info',
+    'update_ccm_bucket_ids',
 ]

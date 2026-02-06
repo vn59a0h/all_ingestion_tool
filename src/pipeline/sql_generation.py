@@ -96,19 +96,23 @@ def generate_sql_files(df: pd.DataFrame, template_path: str = 'data/templates/sq
             # Build target name
             target_full = f"{dl_schema}.{dl_table}"
 
-            # Try to get location path from CCM config
+            # Use bucket_name if provided; otherwise try CCM config; fallback to placeholder
             location_path = None
-            if ccm_path and Path(ccm_path).exists():
-                try:
-                    ccm = json.loads(Path(ccm_path).read_text())
-                    # search for location keys
-                    for key in ('path','location','targetpath','target_path'):
-                        val = ccm.get(key)
-                        if isinstance(val, str) and val:
-                            location_path = val
-                            break
-                except Exception:
-                    pass
+            bucket_name = row.get('bucket_name') if pd.notna(row.get('bucket_name')) else None
+            if bucket_name:
+                location_path = f"gs://{bucket_name}/{dl_table.lower()}"
+            else:
+                if ccm_path and Path(ccm_path).exists():
+                    try:
+                        ccm = json.loads(Path(ccm_path).read_text())
+                        # search for location keys
+                        for key in ('path','location','targetpath','target_path','targetCatalogBucket'):
+                            val = ccm.get(key)
+                            if isinstance(val, str) and val:
+                                location_path = val
+                                break
+                    except Exception:
+                        pass
 
             if not location_path:
                 location_path = f"gs://<REPLACE_BUCKET>/{dl_table.lower()}"

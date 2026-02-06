@@ -38,6 +38,32 @@ mkdir -p output/Final_Output/bucket
 echo "🚀 Running pipeline (env: $ENVIRONMENT)..."
 python3 -m src.pipeline.run_pipeline "$ENVIRONMENT"
 
+echo ""
+echo "========================================"
+echo " Next Steps (Bucket ID Flow)"
+echo "========================================"
+echo "1) Locate the bucket input CSV created by this run:"
+if compgen -G "output/Final_Output/bucket/**/**/*-input.csv" > /dev/null; then
+    find output/Final_Output/bucket -name "*-input.csv" -print | sed 's/^/   /'
+else
+    echo "   output/Final_Output/bucket/wmt-intl-dl-sa-<sensitivity>-$ENVIRONMENT/<env>-<sensitivity>-input.csv"
+fi
+echo ""
+echo "2) Upload that CSV to the portal:"
+echo "   https://concord.prod.walmart.com/#/org/gdo/project/dfs-utils/repository"
+echo ""
+echo "3) Download the result as FinalBucketInfo.csv and place it here:"
+if compgen -G "output/Final_Output/bucket/**/FinalBucketInfo.csv" > /dev/null; then
+    find output/Final_Output/bucket -name "FinalBucketInfo.csv" -print | sed 's/^/   /'
+else
+    echo "   output/Final_Output/bucket/wmt-intl-dl-sa-<sensitivity>-$ENVIRONMENT/FinalBucketInfo.csv"
+fi
+echo ""
+echo "4) Re-run ./run.sh with the same environment to update bucket IDs in:"
+echo "   - SQL files"
+echo "   - CCM configs"
+echo "   - Support handover sheet"
+
 # After run: remove generated_dags and generated_sql, preserve Final_Output with bucket/ccm_config and Parsed_SE15_Files
 echo "🧹 Final cleanup..."
 rm -rf output/generated_dags output/generated_sql || true

@@ -31,6 +31,8 @@ from src.pipeline.dag_generation import generate_dag_files
 from src.pipeline.sql_generation import generate_sql_files
 from src.pipeline.output_organization import organize_output_files
 from src.pipeline.schema_validator import get_validator
+from src.pipeline.support_handover_generator import generate_support_handover
+from src.pipeline.bucket_enrichment import attach_bucket_info, update_ccm_bucket_ids
 
 # Utilities from existing src.utils
 from src.utils.ccm_generator import generate_ccm_configs
@@ -220,6 +222,11 @@ def run(environment='dev'):
         
         summary['buckets_created'] = sum(1 for v in bucket_results.values() if 'Created' in v)
 
+        # Step 4b: Attach bucket IDs from FinalBucketInfo.csv (if available) and update CCMs
+        df = attach_bucket_info(df, search_dir=str(PATHS.bucket))
+        bucket_update_results = update_ccm_bucket_ids(df, ccm_base_dir=str(PATHS.ccm_config))
+        summary['buckets_mapped'] = sum(1 for v in bucket_update_results.values() if 'Updated' in v)
+
         # Step 5: Populate operational columns
         df = populate_column_names(df)
 
@@ -234,6 +241,10 @@ def run(environment='dev'):
         # Step 8: Organize outputs into Final_Output hierarchy
         org_results = organize_output_files(df, final_base=str(PATHS.final_output))
         summary['organized'] = sum(1 for v in org_results.values() if 'Organized' in v)
+
+        # Step 9: Generate support handover sheet
+        handover_results = generate_support_handover(df, output_dir=str(PATHS.base_dir / 'output/support_handover'))
+        summary['support_handover_generated'] = sum(1 for v in handover_results.values() if 'Added' in v)
 
         return 0
 

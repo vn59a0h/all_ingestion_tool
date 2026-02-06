@@ -185,7 +185,11 @@ def ccm_enrich(sap_table, ccm_folder_path, user_config):
             else:
                 ccm_config['icdsTableName'] = f"{banner.lower()}.{source_system}.{sap_table}_VW"
             
-            ccm_config['targetCatalogBucket'] = f"gs://{user_config['bucket_id']}/{dl_table_name}"
+            bucket_id = user_config.get('bucket_id')
+            if bucket_id:
+                ccm_config['targetCatalogBucket'] = f"gs://{bucket_id}/{dl_table_name}"
+            else:
+                ccm_config['targetCatalogBucket'] = f"gs://<REPLACE_BUCKET>/{dl_table_name}"
             
             with open(ccm_file, 'w') as f:
                 json.dump(ccm_config, f, indent=4, ensure_ascii=False)
