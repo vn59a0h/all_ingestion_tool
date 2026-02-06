@@ -1,0 +1,9 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	ZFAP_LIV_VEN	LIV invoice code vendor validation table
+	MANDT	A	Client	Z001	SAP	24.08.1995	TRANSP	     1		MANDT	MANDT	X							CLNT	     3	      3				Cl.	Client	Client	Client
+	LIFNR	A	Account Number of Supplier	Z001	SAP	24.01.2023	TRANSP	     2		LIFNR	LIFNR	X			X	LIF			CHAR	    10	     10				Supplier	Supplier	Supplier	Supplier
+	BUKRS	A	Company Code	Z001	SAP	19.11.2001	TRANSP	     3		BUKRS	BUKRS	X			X	BUK			CHAR	     4	      4				CoCd	CoCode	Company Code	Company Code
+	NAME1	A	Name	Z001	SAP	08.03.1992	TRANSP	     4		NAME1	TEXT30								CHAR	    30	     30	X			Name 1	Name 1	Name 1	Name 1
