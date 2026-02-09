@@ -38,28 +38,6 @@ def generate_support_handover(df: pd.DataFrame, output_dir: str = 'output/suppor
             cluster_name = f"{dl_schema_name.lower().replace('_','-')}-{dl_table_name.lower().replace('_','-')}"
             schedule_val = row.get('DAG Schedule Time') if pd.notna(row.get('DAG Schedule Time')) else '0 21 * * *'
             
-            # Extract op_company_code from DAG name (second segment after INTLDLDAT-)
-            dag_name_clean = dag_name.replace('.py', '').replace('.PY', '')
-            dag_parts = dag_name_clean.split('-')
-            op_company_code = dag_parts[1] if len(dag_parts) > 1 else 'SAMM'
-            
-            # Extract load_type from DAG name (third segment: INC or FULL)
-            load_type = dag_parts[2].lower() if len(dag_parts) > 2 else 'inc'
-            
-            # Get icdsTableName from CCM config to extract source database
-            # Try multiple ways to get the value
-            icds_table_name = row.get('icdsTableName') if pd.notna(row.get('icdsTableName')) else None
-            if not icds_table_name and 'icdsTableName' in row.index:
-                icds_table_name = row['icdsTableName']
-            
-            # Parse source database from icdsTableName (e.g., "car.dbo.MEAN_VW" -> "CAR.DBO")
-            if icds_table_name and isinstance(icds_table_name, str) and '.' in icds_table_name:
-                # Take first two parts (e.g., "car.dbo" from "car.dbo.MEAN_VW")
-                parts = icds_table_name.split('.')[:2]
-                source_database = '.'.join(parts).upper()
-            else:
-                source_database = source_system
-            
             # Extract market (banner) mapping
             market_mapping = {
                 'game': 'South Africa',
@@ -72,8 +50,8 @@ def generate_support_handover(df: pd.DataFrame, output_dir: str = 'output/suppor
             # Use full domain name instead of short code
             domain_full_name = business_domain_display
             
-            # Fixed source connection string
-            source_connection = "ICDS MS SQL - 10.169.8.44(Massmart) : (Walmart)"
+            # Build source connection string
+            source_connection = f"ICDS MS SQL - ICDS({banner_val.title()}) : (Walmart)"
             
             # Build target details
             target_details = f"{dl_schema_name}.{dl_table_name}"
@@ -81,13 +59,12 @@ def generate_support_handover(df: pd.DataFrame, output_dir: str = 'output/suppor
             # Build tags string (from DAG template)
             tags = f"Massmart-eComm, P2, Ephemeral, SA, {data_sensitivity}, {banner_val.upper()}, {dl_table_name.upper()}, {source_system}, Supply Chain, SLT"
             
-            # Build target bucket - use FinalBucketInfo bucket_name when available
-            bucket_name = row.get('bucket_name') if pd.notna(row.get('bucket_name')) else None
-            target_bucket = bucket_name if bucket_name else "<REPLACE_BUCKET>"
+            # Build target bucket - use placeholder
+            target_bucket = "<REPLACE_BUCKET>"
             
             # Handover row
             handover_row = {
-                'dag_id': dag_name_clean,
+                'dag_id': dag_name.replace('.py', '').replace('.PY', ''),
                 'release_name': 'transparent-perihelion-0223',
                 'market': market,
                 'priority': '2',
@@ -95,11 +72,11 @@ def generate_support_handover(df: pd.DataFrame, output_dir: str = 'output/suppor
                 'target_details': target_details,
                 'tags': tags,
                 'target_bucket': target_bucket,
-                'op_company_code': op_company_code,
+                'op_company_code': f"SA{banner[0:2].upper()}",
                 'source_connection': source_connection,
-                'source_database': source_database,
+                'source_database': source_system,
                 'geo_region_code': 'sa',
-                'load_type': load_type,
+                'load_type': load_type.lower(),
                 'user': 'svcdpzase',
                 'engineering_dl': 'intltechdatamassmart@email.wal-mart.com',
                 'spotlight_status': 'TRUE',

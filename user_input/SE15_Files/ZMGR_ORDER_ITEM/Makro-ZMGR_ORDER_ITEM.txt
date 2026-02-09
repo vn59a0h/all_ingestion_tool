@@ -1,0 +1,29 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	ZMGR_ORDER_ITEM	External Order Item Details
+	MANDT	A	Client	ZMGR	SAP	24.08.1995	TRANSP	     1		MANDT	MANDT	X	*						CLNT	     3	      3				Cl.	Client	Client	Client
+	ORDER_ID	A	External Order	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     2		ZDE_EXT_ORDER	ZDO_EXT_ORDER	X							CHAR	    25	     25	X			External Order	Ext Order	External Order	External Order
+	CONSIGNMENT_ID	A	Consignment ID	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     3		ZDE_CONSIGNMENT_ID	ZDO_CONSIGNMENT_ID	X	ZMGR_ORDER_HDR						CHAR	    40	     40	X			Consignment ID	Consignmnt	Consignment ID	Consignment ID
+	ITEM_NO	A	External identification of an item	ZMGR	SAP	05.01.1999	TRANSP	     4		CS_ITMID	CHAR8	X							CHAR	     8	      8				Item ID	Item ID	Item ID	Item identification
+	SAP_ITEM_NO	A	Item number of the SD document	ZMGR	SAP	18.02.1998	TRANSP	     5		POSNR	POSNR	X	*						NUMC	     6	      6				Item	Item	Item	Item (SD)
+	ORDER_QTY	A	Order Quantity	ZMGR	SAP	17.08.2014	TRANSP	     6		BBPCIF_CIFORDQUAN	BBP_MENGV15						ZMGR_ORDER_ITEM	SALES_UOM	QUAN	    15	     20		         3	X	Ord. quantity	Ord. quan.	Order quantity	Order quantity
+	PICKED_QTY	A	Confirmed Quantity	ZMGR	SAP	17.08.2014	TRANSP	     7		PCONF_QTY	MENGV15_3						ZMGR_ORDER_ITEM	SALES_UOM	QUAN	    15	     20		         3	X	Confirmed Quantity	Conf Qty	Confirmed Quantity	Confirmed Quantity
+	SALES_UOM	A	Sales Unit	ZMGR	SAP	24.01.2023	TRANSP	     8		VRKME	MEINS		*		X				UNIT	     3	      3	X			SU	Sales Unit	Sales Unit	Sales Unit
+	ITEM_TYPE	A	Item Type	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     9		ZDE_ITEM_TYPE									CHAR	    10	     10				Item Type	Item Type	Item Type	Item Type
+	ARTICLE_EAN	A	Global Trade Item Number (GTIN)	ZMGR	SAP	09.11.1998	TRANSP	    10		EAN11	EAN11				X	EAN			CHAR	    18	     18				GTIN	GTIN	GTIN	GTIN
+	SKU	A	FCC_SKU ID	ZMGR	K0K008J	23.04.2024	TRANSP	    11		ZDE_SKU_ID									CHAR	    22	     22				FCC SKU ID	FCC SKU ID	FCC SKU ID	FCC SKU ID
+	UPC	A	Global Trade Item Number (GTIN)	ZMGR	SAP	09.11.1998	TRANSP	    12		EAN11	EAN11				X	EAN			CHAR	    18	     18				GTIN	GTIN	GTIN	GTIN
+	OFFER_ID	A	Reference offer	ZMGR	SAP	21.02.2001	TRANSP	    13		VVREFANG	RANL				X	MIA			CHAR	    13	     13				Reference offer	Ref.off.	Reference offer	Reference offer
+	ARTICLE_NO	A	Article Number	ZMGR	SGREENW	07.04.2008	TRANSP	    14		MATNR	MATNR		*		X	MAT			CHAR	    18	     18				Article	Article	Article	Article
+	PRODUCT_ID	A	Technical name of the product	ZMGR	SAP	08.11.2000	TRANSP	    15		GRAFOCXNM	TEXT40								CHAR	    40	     40	X			Product name	Prod.name	Product name	Product name
+	CURRENCY_ISO	A	Currency Key	ZMGR	SAP	18.02.1998	TRANSP	    16		WAERS	WAERS		*		X	FWS			CUKY	     5	      5				Crcy	Currency	Currency	Currency
+	CUST_PRICE	A	Original Tax Base Amount in Document Currency	ZMGR	SAP	16.06.1992	TRANSP	    17		TXBFW	WERT7						ZMGR_ORDER_ITEM	CURRENCY_ISO	CURR	    13	     16		         2					Original tax base amount
+	NET_PRICE	A	Net Amount in Transaction Currency with +/- Sign	ZMGR	SAP	24.02.2005	TRANSP	    18		INV_BETRW_NET	WRTV7						ZMGR_ORDER_ITEM	CURRENCY_ISO	CURR	    13	     18		         2	X	Net Amount	Net Amount	Net Amount	Net Amount
+	CREATED_BY	A	Name of Person Responsible for Creating the Object	ZMGR	SAP	24.01.2023	TRANSP	    19		ERNAM	USNAM								CHAR	    12	     12				Created By	Created	Created By	Created By
+	CREATED_ON	A	Record Created On	ZMGR	SAP	24.01.2023	TRANSP	    20		ERDAT	DATUM								DATS	     8	     10				Created On	On	Created On	Created On
+	CREATED_AT	A	Entry time	ZMGR	SAP	30.11.1998	TRANSP	    21		ERZET	UZEIT								TIMS	     6	      8				Time	Time	Time	Time
+	CHANGED_BY	A	Name of Person Who Changed Object	ZMGR	SAP	24.01.2023	TRANSP	    22		AENAM	USNAM								CHAR	    12	     12				Changed By	By	Changed By	Changed By
+	CHANGED_ON	A	Last Changed On	ZMGR	SAP	24.01.2023	TRANSP	    23		AEDAT	DATUM								DATS	     8	     10				Chngd on	Chngd	Changed on	Changed on
+	CHANGED_AT	A	Time last change was made	ZMGR	SAP	16.03.1993	TRANSP	    24		AEZET	UZEIT				X				TIMS	     6	      8				TimeOfChng	TimeOfChng	Time of change	Changed at

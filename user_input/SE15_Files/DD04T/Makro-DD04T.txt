@@ -1,0 +1,14 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	DD04T	R/3 DD: Data element texts
+	ROLLNAME	A	Data element (semantic domain)	SDDD	SAP	24.01.2023	TRANSP	     1		ROLLNAME	ROLLNAME	X	DD04L			ROL			CHAR	    30	     30				Data element	Data Elem.	Data element	Data element
+	DDLANGUAGE	A	Language Key	SDDD	SAP	06.05.1997	TRANSP	     2		DDLANGUAGE	SPRAS	X							LANG	     1	      2	X			Ln	Lang.	Lang.	Lang.
+	AS4LOCAL	A	Activation Status of a Repository Object	SDDD	SAP	12.05.1997	TRANSP	     3		AS4LOCAL	AS4LOCAL	X		X					CHAR	     1	      1				Ac		Activation Status	Activation Status
+	AS4VERS	A	Version of the entry (not used)	SDDD	SAP	12.05.1997	TRANSP	     4		AS4VERS	AS4VERS	X							NUMC	     4	      4				Vers		Version	Version
+	DDTEXT	A	Short Description of Repository Objects	SDDD	SAP	04.01.1999	TRANSP	     5		AS4TEXT	AS4TEXT								CHAR	    60	     60	X			Short Description	Short Text	Short Description	Short Description
+	REPTEXT	A	Heading	SDDD	SAP	08.11.2000	TRANSP	     6		REPTEXT	REPTEXT								CHAR	    55	     55	X			Heading	Heading	Heading	Heading
+	SCRTEXT_S	A	Short Field Label	SDDD	SAP	24.01.2023	TRANSP	     7		SCRTEXT_S	SCRTEXT_S								CHAR	    10	     10	X			Short Field Label	Short	ShortFieldLabel	Short Field Label
+	SCRTEXT_M	A	Medium Field Label	SDDD	SAP	08.11.2000	TRANSP	     8		SCRTEXT_M	SCRTEXT_M								CHAR	    20	     20	X			Medium Field Label	Medium	Medium Fld Labl	Medium Field Label
+	SCRTEXT_L	A	Long Field Label	SDDD	SAP	08.11.2000	TRANSP	     9		SCRTEXT_L	SCRTEXT_L								CHAR	    40	     40	X			Long Field Label	Long	Long Fld Label	Long field label

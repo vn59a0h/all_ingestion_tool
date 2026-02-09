@@ -2,6 +2,16 @@ import json
 from pathlib import Path
 
 
+def _read_text_with_fallback(file_path: Path) -> list:
+    for encoding in ("utf-8", "cp1252", "latin-1"):
+        try:
+            with open(file_path, "r", encoding=encoding) as f:
+                return [line.rstrip("\r\n") for line in f.readlines()]
+        except UnicodeDecodeError:
+            continue
+    raise UnicodeDecodeError("utf-8", b"", 0, 1, "Unable to decode file with utf-8/cp1252/latin-1")
+
+
 def parse_sap_table_to_json(file_path, output_file=None):
     try:
         # Convert to Path object for easier manipulation
@@ -11,9 +21,8 @@ def parse_sap_table_to_json(file_path, output_file=None):
         filename = file_path.stem  # Gets filename without extension
         banner_name = filename.split('-')[0] if '-' in filename else "Unknown"
         
-        # Read all lines from the file
-        with open(file_path, 'r', encoding='utf-8') as f:
-            lines = [line.rstrip('\r\n') for line in f.readlines()]
+        # Read all lines from the file with encoding fallbacks
+        lines = _read_text_with_fallback(file_path)
         
         # Validate file has minimum required lines
         if len(lines) < 5:

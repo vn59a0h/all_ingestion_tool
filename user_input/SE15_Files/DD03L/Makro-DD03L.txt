@@ -1,0 +1,35 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	DD03L	Table Fields
+	TABNAME	A	Table Name	SDKR	SAP	08.11.2000	TRANSP	     1		TABNAME	AS4TAB	X	DD02L			DTB			CHAR	    30	     30				Table Name	Table	Table Name	Table Name
+	FIELDNAME	A	Field Name	SDKR	SAP	08.11.2000	TRANSP	     2		FIELDNAME	FDNAME	X				DFD			CHAR	    30	     30				Field Name	Field	Field Name	Field Name
+	AS4LOCAL	A	Activation Status of a Repository Object	SDKR	SAP	12.05.1997	TRANSP	     3		AS4LOCAL	AS4LOCAL	X		X					CHAR	     1	      1				Ac		Activation Status	Activation Status
+	AS4VERS	A	Version of the entry (not used)	SDKR	SAP	12.05.1997	TRANSP	     4		AS4VERS	AS4VERS	X							NUMC	     4	      4				Vers		Version	Version
+	POSITION	A	Position of the field in the table	SDKR	SAP	30.11.1998	TRANSP	     5		TABFDPOS	AS4POS	X							NUMC	     4	      4				TabPos	Table pos.	Table position	Table position
+	KEYFLAG	A	Identifies a key field of a table	SDKR	SAP	06.05.1997	TRANSP	     6		KEYFLAG	KEYFLAG			X					CHAR	     1	      1				Key		Key field	Key field
+	MANDATORY	A	Flag: Field is required (not blank)	SDKR	SAP	10.06.1992	TRANSP	     7		MANDATORY	AS4FLAG			X					CHAR	     1	      1				Req.		Required field	Required field
+	ROLLNAME	A	Data element (semantic domain)	SDKR	SAP	24.01.2023	TRANSP	     8		ROLLNAME	ROLLNAME		DD04L			ROL			CHAR	    30	     30				Data element	Data Elem.	Data element	Data element
+	CHECKTABLE	A	Check table name of the foreign key	SDKR	SAP	20.08.1998	TRANSP	     9		CHECKTABLE	AS4TAB								CHAR	    30	     30				Check table		Check table	Check table
+	ADMINFIELD	A	Nesting depth for includes	SDKR	SAP	06.05.1997	TRANSP	    10		ADMINFIELD	AS4FLAG			X					CHAR	     1	      1				A		Admin. field	Admin. field
+	INTTYPE	A	ABAP data type (C,D,N,...)	SDKR	SAP	17.08.2014	TRANSP	    11		INTTYPE	INTTYPE			X					CHAR	     1	      1	X			Ty.	ABAP type	ABAP type	ABAP type
+	INTLEN	A	Internal Length in Bytes	SDKR	SAP	08.11.2000	TRANSP	    12		INTLEN	DDLENG								NUMC	     6	      6				Length	Length	Internal Length	Internal Length
+	REFTABLE	A	Table for reference field	SDKR	SAP	20.08.1998	TRANSP	    13		REFTABLE	AS4TAB								CHAR	    30	     30				Reference table	Ref. table	Reference table	Reference table
+	PRECFIELD	A	Name of included table	SDKR	SAP	20.08.1998	TRANSP	    14		PRECFIELD	FDNAME								CHAR	    30	     30				Name of include		Name of include	Name of include
+	REFFIELD	A	Reference field for currency and qty fields	SDKR	SAP	20.08.1998	TRANSP	    15		REFFIELD	FDNAME								CHAR	    30	     30				Ref. field	Ref. field	Ref. field	Ref. field
+	CONROUT	A	Check or generating module for fields	SDKR	SAP	10.06.1992	TRANSP	    16		CONROUT	CHAR10								CHAR	    10	     10				Check mod.		Check module	Check module
+	NOTNULL	A	Indicator for initial values in database fields	SDKR	SAP	10.03.2018	TRANSP	    17		NOTNULL	NOTNULL			X					CHAR	     1	      1				N	NOT NULL	NOT NULL forced	NOT NULL forced
+	DATATYPE	A	Data Type in ABAP Dictionary	SDKR	SAP	10.03.2018	TRANSP	    18		DATATYPE_D	DATATYPE			X					CHAR	     4	     10				DTyp	Data Type	Data Type	Data Type
+	LENG	A	Length (No. of Characters)	SDKR	SAP	17.08.2014	TRANSP	    19		DDLENG	DDLENG								NUMC	     6	      6				Length	Lngth	No. of Characters	No. of Characters
+	DECIMALS	A	Number of Decimal Places	SDKR	SAP	17.08.2014	TRANSP	    20		DECIMALS	DDLENG								NUMC	     6	      6				Decimal Places	Dec.Places	Decimal Places	Decimal Places
+	DOMNAME	A	Domain name	SDKR	SAP	08.11.2000	TRANSP	    21		DOMNAME	DOMNAME		DD01L						CHAR	    30	     30				Domain	Domain	Domain	Domain name
+	SHLPORIGIN	A	Origin of an Input Help	SDKR	SAP	17.08.2014	TRANSP	    22		SHLPORIGIN	SHLPORIGIN			X					CHAR	     1	      1				Origin	Origin	Origin	Origin
+	TABLETYPE	A	DD: Flag if it is a table	SDKR	SAP	27.08.1997	TRANSP	    23		DDTABTYPE	DDFLAG			X					CHAR	     1	      1				Tab	Table	Table	Table
+	DEPTH	A	DD: Depth for structured types	SDKR	SAP	12.08.1997	TRANSP	    24		TYPEDEPTH	TYPEDEPTH								NUMC	     2	      2				Dp	Depth	Depth	Depth
+	COMPTYPE	A	DD: Component Type	SDKR	SAP	12.08.1997	TRANSP	    25		COMPTYPE	COMPTYPE			X					CHAR	     1	      1				CT	CompTyp	CompTyp	Component Type
+	REFTYPE	A	Type of Object Referenced	SDKR	SAP	20.08.2001	TRANSP	    26		DDREFTYPE	DDREFTYPE			X					CHAR	     1	      1						Ref.Type  (Coded)	Type of Object Referenced
+	LANGUFLAG	A	DD: Indicator for a Language Field	SDKR	SAP	10.03.2018	TRANSP	    27		DDLANGUFLG	DDLANGUFLG			X					CHAR	     1	      1				TL	TextLng	Text Lang.	Text Lang.
+	DBPOSITION	A	Position of the field in the table	SDKR	SAP	30.11.1998	TRANSP	    28		TABFDPOS	AS4POS								NUMC	     4	      4				TabPos	Table pos.	Table position	Table position
+	ANONYMOUS	A	Anonymization Indicator (for User Fields)	SDKR	SAP	10.03.2018	TRANSP	    29		DDANONYM	DDANONYM			X					CHAR	     1	      1					Anonymous
+	OUTPUTSTYLE	A	DD: Output Style (Output Style) for Decfloat Types	SDKR	SAP	10.03.2018	TRANSP	    30		OUTPUTSTYLE	OUTPUTSTYLE			X					NUMC	     2	      2				Output		Output	Output

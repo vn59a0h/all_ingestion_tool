@@ -1,0 +1,22 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	ZMGR_ORDER_FLOW	Order Flow Table
+	MANDT	A	Client	ZMGR	SAP	24.08.1995	TRANSP	     1		MANDT	MANDT	X	*						CLNT	     3	      3				Cl.	Client	Client	Client
+	ORDER_ID	A	External Order	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     2		ZDE_EXT_ORDER	ZDO_EXT_ORDER	X							CHAR	    25	     25	X			External Order	Ext Order	External Order	External Order
+	CONSIGNMENT_ID	A	Consignment ID	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     3		ZDE_CONSIGNMENT_ID	ZDO_CONSIGNMENT_ID	X							CHAR	    40	     40	X			Consignment ID	Consignmnt	Consignment ID	Consignment ID
+	EVENT	A	Event	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     4		ZDE_EVENT		X							CHAR	    20	     20				Event	Event	Event	Event
+	ACTION	A	Activity related to Event	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     5		ZDE_EVENT_ACTIVITY	ZDO_EVENT_ACTIVITY	X		X					CHAR	    15	     15				Activity related to Event	Activity	Event Acivity	Activity related to Event
+	SEQUENCE	A	Event Sequence	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     6		ZDE_EVT_SEQ		X							CHAR	     2	      2				Event Sequence	Event Seq	Event Sequence	Event Sequence
+	CREATED_ON	A	Record Created On	ZMGR	SAP	24.01.2023	TRANSP	     7		ERDAT	DATUM	X							DATS	     8	     10				Created On	On	Created On	Created On
+	CREATED_AT	A	Entry time	ZMGR	SAP	30.11.1998	TRANSP	     8		ERZET	UZEIT								TIMS	     6	      8				Time	Time	Time	Time
+	CREATED_BY	A	Name of Person Responsible for Creating the Object	ZMGR	SAP	24.01.2023	TRANSP	     9		ERNAM	USNAM								CHAR	    12	     12				Created By	Created	Created By	Created By
+	ITEM_NO	A	Item number of the SD document	ZMGR	SAP	18.02.1998	TRANSP	    10		POSNR	POSNR		*						NUMC	     6	      6				Item	Item	Item	Item (SD)
+	STATUS_TYPE	A	Message type: S Success, E Error, W Warning, I Info, A Abort	ZMGR	SAP	08.11.2000	TRANSP	    11		BAPI_MTYPE	SYCHAR01								CHAR	     1	      1				MsgType	Msg type	Message type	Message type
+	STATUS	A	Status text	ZMGR	SAP	13.02.1998	TRANSP	    12		EDI4STATXT	EDI_STATXT								CHAR	    70	     70	X			Status txt	StatusText	Status text
+	PROXY_MSG_ID	A	GUID of a Pipeline Element	ZMGR	SAP	17.08.2014	TRANSP	    13		SXMSPEGUID	SYSUUID_C								CHAR	    32	     32				Pipeline Element GUID	Unique ID	Element GUID	Pipeline Element GUID
+	FORMAT_IDENTIFIER	A		ZMGR	S0S0NVZ	07.10.2025	TRANSP	    14											CHAR	    15
+	CHANGED_BY	A	Name of Person Who Changed Object	ZMGR	SAP	24.01.2023	TRANSP	    15		AENAM	USNAM								CHAR	    12	     12				Changed By	By	Changed By	Changed By
+	CHANGED_ON	A	Last Changed On	ZMGR	SAP	24.01.2023	TRANSP	    16		AEDAT	DATUM								DATS	     8	     10				Chngd on	Chngd	Changed on	Changed on
+	CHANGED_AT	A	Time last change was made	ZMGR	SAP	16.03.1993	TRANSP	    17		AEZET	UZEIT				X				TIMS	     6	      8				TimeOfChng	TimeOfChng	Time of change	Changed at

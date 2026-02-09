@@ -1,0 +1,20 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	ZMGR_ORDER_PAY	External Order Payment Details
+	MANDT	A	Client	ZMGR	SAP	24.08.1995	TRANSP	     1		MANDT	MANDT	X	*						CLNT	     3	      3				Cl.	Client	Client	Client
+	ORDER_ID	A	External Order	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     2		ZDE_EXT_ORDER	ZDO_EXT_ORDER	X							CHAR	    25	     25	X			External Order	Ext Order	External Order	External Order
+	CONSIGNMENT_ID	A	Consignment ID	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     3		ZDE_CONSIGNMENT_ID	ZDO_CONSIGNMENT_ID	X	ZMGR_ORDER_HDR						CHAR	    40	     40	X			Consignment ID	Consignmnt	Consignment ID	Consignment ID
+	TRANSACTION_ID	A	Merchant Reference	ZMGR	K0K008J	03.09.2024	TRANSP	     4		ZDE_MERCHANT_REF	Z_MERCHANT_REFERENCE	X							CHAR	    50	     50	X			Merchant Reference	Merch Ref	Merchant Reference	Merchant Reference
+	POSTING_DATE	A	Timestamp posting date/time	ZMGR	SAP	23.02.2004	TRANSP	     5		FRE_PDATE	TZNTSTMPS	X							DEC	    15	     19				Timestamp posting date/time	Post date	Timest. posting date	Timestamp posting date/time
+	DOCUMENT_TYPE	A	Budget structure element type	ZMGR	SAP	18.11.1998	TRANSP	     6		BUTYP	PM_BUTYP		*		X	PBU			CHAR	     4	      4				BS element type	BS el.type	BS el.type	BS element type
+	PAYMENT_METHOD	A	Payment Method	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     7		ZDE_PAY_METHOD									CHAR	    10	     10				Payment Method	PayMethod	Payment Method	Payment Method
+	PAYMENT_TYPE	A	Payment Type	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     8		ZDE_PAYMENT_TYPE	ZDO_PAYMENT_TYPE			X					CHAR	     2	      2				Payment Type	PayType	Payment Type	Payment Type
+	EVENT	A	Event	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     9		ZDE_EVENT									CHAR	    20	     20				Event	Event	Event	Event
+	ACCOUNT_MEMO	A	Account Memo	ZMGR	S0S0NVZ	07.10.2025	TRANSP	    10		ZDE_ACC_MEMO									CHAR	    20	     20				Account Memo	Acc Memo	Account Memo	Account Memo
+	PAYMENT_VALUE	A	Amount in document currency	ZMGR	SAP	18.02.1998	TRANSP	    11		WRBTR	WERT7				X		ZMGR_ORDER_PAY	CURRENCY_ISO	CURR	    13	     16		         2		Amount	Amount	Amount	Amount
+	CURRENCY_ISO	A	Currency Key	ZMGR	SAP	18.02.1998	TRANSP	    12		WAERS	WAERS		*		X	FWS			CUKY	     5	      5				Crcy	Currency	Currency	Currency
+	PAYMENT_CARD	A	Masked Card	ZMGR	VN52H1Y	24.06.2025	TRANSP	    13		ZMASKEDCARD	CHAR30								CHAR	    30	     30				Masked Card	Maskd Card	Masked Card	Masked Card
+	CREATED_ON	A	Created On	ZMGR	SAP	17.08.2014	TRANSP	    14		VBC_CREATE_DATE	TZNTSTMPS								DEC	    15	     19				Created on	Created on	Created on	Created on
+	CREATED_BY	A	Created By	ZMGR	SAP	17.08.2014	TRANSP	    15		CRNAM	USNAM								CHAR	    12	     12				Author	Author	Created By	Created By

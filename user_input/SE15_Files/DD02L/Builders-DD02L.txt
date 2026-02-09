@@ -1,0 +1,46 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	DD02L	SAP Tables
+	TABNAME	A	Table Name	SDIC	SAP	08.11.2000	TRANSP	     1		TABNAME	AS4TAB	X				DTB			CHAR	    30	     30				Table Name	Table	Table Name	Table Name
+	AS4LOCAL	A	Activation Status of a Repository Object	SDIC	SAP	12.05.1997	TRANSP	     2		AS4LOCAL	AS4LOCAL	X		X					CHAR	     1	      1				Ac		Activation Status	Activation Status
+	AS4VERS	A	Version of the entry (not used)	SDIC	SAP	12.05.1997	TRANSP	     3		AS4VERS	AS4VERS	X							NUMC	     4	      4				Vers		Version	Version
+	TABCLASS	A	Table category	SDIC	SAP	08.11.2000	TRANSP	     4		TABCLASS	TABCLASS			X					CHAR	     8	      8				Tab.cat.		Table category	Table category
+	SQLTAB	A	Name of an SQL table or an appended table	SDIC	SAP	20.08.1998	TRANSP	     5		SQLAPPDTAB	AS4TAB		*						CHAR	    30	     30				Table pool/cluster	P/C	Pool/cluster	Pool/cluster name
+	DATMIN	A	Minimum no. of entries	SDIC	SAP	10.06.1992	TRANSP	     6		DATMIN	DATANZ								NUMC	    10	     10				MinEntries		Min.no. of entries	Min.no. of entries
+	DATMAX	A	Maximum no. of entries	SDIC	SAP	10.06.1992	TRANSP	     7		DATMAX	DATANZ								NUMC	    10	     10				MaxEntries		Max.no. of entries	Max.no. of entries
+	DATAVG	A	Average number of entries	SDIC	SAP	10.06.1992	TRANSP	     8		DATAVG	DATANZ								NUMC	    10	     10				No.entries		Av. no. of entries	Av. no. of entries
+	CLIDEP	A	Flag indicating client-specific entries	SDIC	SAP	06.05.1997	TRANSP	     9		CLIDEP	CLIDEP			X					CHAR	     1	      1				C	Cl.-spec.	Client-specific	Client-specific
+	BUFFERED	A	Buffering flag	SDIC	SAP	06.05.1997	TRANSP	    10		BUFFERED	BUFFERED			X					CHAR	     1	      1				B	Buf.	Buff. allowed	Buff. allowed
+	COMPRFLAG	A	Field compression indicator	SDIC	SAP	06.05.1997	TRANSP	    11		COMPREX	AS4FLAG			X					CHAR	     1	      1				C		Compression	Compression
+	LANGDEP	A	Language dependency	SDIC	SAP	06.05.1997	TRANSP	    12		LANGDEP	LANGDEP			X					CHAR	     1	      1				L	Lng.Dep	Lng.Dep	Language-dep.
+	ACTFLAG	A	Activation flag	SDIC	SAP	06.05.1997	TRANSP	    13		ACTFLAG	ACTFLAG			X					CHAR	     1	      1				Ac		Activation flag	Activation flag
+	APPLCLASS	A	Application class for DD objects (not used)	SDIC	SAP	12.05.1997	TRANSP	    14		APPLCLASS	APPLCLASS		*			APP			CHAR	     4	      4				Appl	ApplClass	Application Class	Application Class
+	AUTHCLASS	A	Activation type	SDIC	SAP	28.05.1992	TRANSP	    15		AUTHCLASS_	AUTHCLASS			X					NUMC	     2	      2				ActTyp		Activation type	Activation type
+	AS4USER	A	Last Changed by	SDIC	SAP	13.07.1993	TRANSP	    16		AS4USER	AS4USER								CHAR	    12	     12				Author		Last Changed By	Last Changed By
+	AS4DATE	A	Date of Last Change	SDIC	SAP	04.01.1999	TRANSP	    17		AS4DATE	AS4DATE								DATS	     8	     10				Date		Date	Date
+	AS4TIME	A	Last changed at	SDIC	SAP	30.04.2014	TRANSP	    18		AS4TIME	AS4TIME								TIMS	     6	      8				Time		Time	Time
+	MASTERLANG	A	Original Language in Repository objects	SDIC	SAP	06.11.2003	TRANSP	    19		MASTERLANG	SPRAS		*						LANG	     1	      2	X			L	Orig. Lan.	Original Lang.	Original Language
+	MAINFLAG	A	Flag if Maintenance with Standard Tools is allowed	SDIC	SAP	06.02.2001	TRANSP	    20		MAINTFLAG	MAINTFLAG			X					CHAR	     1	      1				M	Tab. Maint	Table Maintenance	Table Maintenance
+	CONTFLAG	A	Delivery class	SDIC	SAP	06.05.1997	TRANSP	    21		CONTFLAG	CONTFLAG			X					CHAR	     1	      1				D	Del. class	Delivery class	Delivery class
+	RESERVETAB	A	SDIC: Reserve for tables	SDIC	SAP	06.05.1997	TRANSP	    22		RESERVETAB	CHAR4								CHAR	     4	      4				R
+	GLOBALFLAG	A	Flag for private DD objects (not used)	SDIC	SAP	06.05.1997	TRANSP	    23		GLOBALFLAG	GLOBALFLAG			X					CHAR	     1	      1				G		Not global	Object not global
+	PROZPUFF	A	Percentage for buffers	SDIC	SAP	06.05.1997	TRANSP	    24		PROZPUFF	PROZPUFF								NUMC	     3	      3				P		Buff. perc	Buffer percentage
+	VIEWCLASS	A	View Type	SDIC	SAP	01.02.2019	TRANSP	    25		VIEWCLASS	VIEWCLASS			X					CHAR	     1	      1				Ty.	View Type	View Type	View Type
+	VIEWGRANT	A	Maintenance status (modif. authorization) for view data	SDIC	SAP	06.05.1997	TRANSP	    26		VIEWGRANT	VIEWGRANT			X					CHAR	     1	      1				MSt	Maint.stat	Maint. status	Maint. status
+	MULTIPLEX	A	Indicator whether multiplexing is possible for a table	SDIC	SAP	06.05.1997	TRANSP	    27		MULTIPLEX	MULTIPLEX			X					CHAR	     1	      1				Mux	MULTIPLEX	Multiplex flag	Multiplex flag
+	SHLPEXI	A	Search help attachment to table exists	SDIC	SAP	12.08.1997	TRANSP	    28		SHLPEXI	DDBOOL			X					CHAR	     1	      1
+	PROXYTYPE	A	DD: Is a generated proxy object	SDIC	SAP	28.09.2001	TRANSP	    29		DDPROXYTY	DDPROXYTY			X					CHAR	     1	      1				Proxy Usage	PrUsage	PrxyUsage	Proxy Usage
+	EXCLASS	A	DD:  Ranking for include and subtype extension	SDIC	SAP	19.11.2001	TRANSP	    30		DDRANKING	DDRANKING			X					NUMC	     1	      1
+	WRONGCL	A	Enhancement category is incorrect	SDIC	SAP	28.12.2004	TRANSP	    31		DDWRONGCL	DDWRONGCL			X					CHAR	     1	      1
+	ALWAYSTRP	A	Table is always transparent on selective database	SDIC	SAP	01.02.2019	TRANSP	    32		DDALWAYSTRP	DDALWAYSTRP								CHAR	     1	      1
+	ALLDATAINCL	A	DD: DataAging:  Handle data as hot and cold if switched on	SDIC	SAP	01.02.2019	TRANSP	    33		DDALLDATAINCLU	DDALLDATAINCLU			X					CHAR	     1	      1
+	WITH_PARAMETERS	A	DD: Set whenever a view or base view has parameters	SDIC	SAP	01.02.2019	TRANSP	    34		DDWITHPAR	DDWITHPAR			X					CHAR	     1	      1
+	EXVIEW_INCLUDED	A	DD: Contains at least one external view in the hierarchy	SDIC	SAP	01.02.2019	TRANSP	    35		DDEXTVIEW_INCLUDED	DDEXTVIEW_INCLUDED								CHAR	     1	      1
+	KEYMAX_FEATURE	A	DD: Maximum CL_DD_DBFEATURES=>KEYCNT_MAX1 Key Fields	SDIC	SAP	01.02.2019	TRANSP	    36		DDDBKEYMAXFEATURE	DDDBFEATURE			X					CHAR	     1	      1
+	KEYLEN_FEATURE	A	DD: Maximum CL_DD_DBFEATURES=>KEYLEN_MAX1 Key Length	SDIC	SAP	01.02.2019	TRANSP	    37		DDDBKEYLENFEATURE	DDDBFEATURE			X					CHAR	     1	      1
+	TABLEN_FEATURE	A	DD: Maximum Width CL_DD_DBFEATURES=>LEN_MAX1	SDIC	SAP	01.02.2019	TRANSP	    38		DDDBTABLENFEATURE	DDDBFEATURE			X					CHAR	     1	      1
+	NONTRP_INCLUDED	A	DD: At least one non-transparent one contained	SDIC	SAP	01.02.2019	TRANSP	    39		DDNONTRANSP_INCLUDED	DDNONTRANSP_INCLUDED								CHAR	     1	      1
+	VIEWREF	A	Name of SAP table view	SDIC	SAP	08.11.2000	TRANSP	    40		VIEWNAME	VIEWNAME		*			DVI			CHAR	    30	     30				View name	View	View name	View name
+	VIEWREF_ERR	A	DD: View reference cannot be used	SDIC	SAP	01.02.2019	TRANSP	    41		DDVIEWREF_ERR	DDBOOL			X					CHAR	     1	      1

@@ -109,7 +109,10 @@ def run(environment='dev'):
         summary['mapping_files'] = len(mapping_file_paths)
 
         # Step 2.6: Detect table sensitivities from mapping files
-        table_sensitivities = detect_all_table_sensitivities(str(PATHS.parsed_se15))
+        table_sensitivities = detect_all_table_sensitivities(
+            str(PATHS.parsed_se15),
+            log_hs_reasons=True
+        )
         summary['sensitivities_detected'] = len(table_sensitivities)
         generate_ccm_configs(mapping_dir=str(PATHS.parsed_se15), output_dir=str(PATHS.ccm_config))
 

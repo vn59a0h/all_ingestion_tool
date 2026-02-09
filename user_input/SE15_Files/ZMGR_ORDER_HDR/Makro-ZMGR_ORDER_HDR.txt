@@ -1,0 +1,66 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	ZMGR_ORDER_HDR	External Order Details
+	MANDT	A	Client	ZMGR	SAP	24.08.1995	TRANSP	     1		MANDT	MANDT	X	*						CLNT	     3	      3				Cl.	Client	Client	Client
+	ORDER_ID	A	External Order	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     2		ZDE_EXT_ORDER	ZDO_EXT_ORDER	X							CHAR	    25	     25	X			External Order	Ext Order	External Order	External Order
+	CONSIGNMENT_ID	A	Consignment ID	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     3		ZDE_CONSIGNMENT_ID	ZDO_CONSIGNMENT_ID	X							CHAR	    40	     40	X			Consignment ID	Consignmnt	Consignment ID	Consignment ID
+	EXT_STORE_ID	A	External Store ID	ZMGR	S0S0NVZ	07.10.2025	TRANSP	     4		ZDE_EXT_STORE		X							CHAR	    10	     10				External Store ID	Ext Store	External Store ID	External Store ID
+	CREATED_ON	A	Record Created On	ZMGR	SAP	24.01.2023	TRANSP	     5		ERDAT	DATUM	X							DATS	     8	     10				Created On	On	Created On	Created On
+	CREATED_AT	A	Entry time	ZMGR	SAP	30.11.1998	TRANSP	     6		ERZET	UZEIT								TIMS	     6	      8				Time	Time	Time	Time
+	CREATED_BY	A	Name of Person Responsible for Creating the Object	ZMGR	SAP	24.01.2023	TRANSP	     7		ERNAM	USNAM								CHAR	    12	     12				Created By	Created	Created By	Created By
+	CHANGED_ON	A	Last Changed On	ZMGR	SAP	24.01.2023	TRANSP	     8		AEDAT	DATUM								DATS	     8	     10				Chngd on	Chngd	Changed on	Changed on
+	CHANGED_AT	A	Time last change was made	ZMGR	SAP	16.03.1993	TRANSP	     9		AEZET	UZEIT				X				TIMS	     6	      8				TimeOfChng	TimeOfChng	Time of change	Changed at
+	CHANGED_BY	A	Name of Person Who Changed Object	ZMGR	SAP	24.01.2023	TRANSP	    10		AENAM	USNAM								CHAR	    12	     12				Changed By	By	Changed By	Changed By
+	ORD_CONS_REF	A	Document Header Text	ZMGR	SAP	17.08.2014	TRANSP	    11		BKTXT	TEXT25				X				CHAR	    25	     25	X			Document Header Text	HeaderText	Doc.Header Text	Document Header Text
+	STORE_ID	A	Site	ZMGR	SAP	19.11.2001	TRANSP	    12		WERKS_D	WERKS		*		X	WRK			CHAR	     4	      4				Site	Site	Site	Site
+	EXTERNAL_ORDER_ID	A	External Reference Order (ex. One Cart Order etc)	ZMGR	S0S0NVZ	07.10.2025	TRANSP	    13		ZDE_EXT_REF	ZDO_EXT_REF								CHAR	    20	     20	X			External Reference Order	Ex.Ref.Ord	External Ref Order	External Reference Order
+	ORDER_DATE	A	Created On	ZMGR	SAP	17.08.2014	TRANSP	    14		VBC_CREATE_DATE	TZNTSTMPS								DEC	    15	     19				Created on	Created on	Created on	Created on
+	CUSTOMER_ID	A	External Customer ID	ZMGR	S0S0NVZ	07.10.2025	TRANSP	    15		ZDE_EXT_CUSTOMER	ZDO_EXT_CUSTOMER								CHAR	    40	     40	X			External Customer ID	ExtCustmer	External Customer ID	External Customer ID
+	CUSTOMER_NAME	A	Name	ZMGR	SAP	20.07.2001	TRANSP	    16		AM_SURNAME	FTPD_NAME								CHAR	    40	     40	X			name	name	name	name
+	CUSTOMER_EMAIL	A	E-Mail Address	ZMGR	SAP	17.08.2014	TRANSP	    17		AD_SMTPADR	AD_SMTPADR				X				CHAR	   241	    241	X			E-Mail Address	E-Mail	E-Mail Address	E-Mail Address
+	EVENT	A	Event	ZMGR	S0S0NVZ	07.10.2025	TRANSP	    18		ZDE_EVENT									CHAR	    20	     20				Event	Event	Event	Event
+	STATUS	A	Confirmation status	ZMGR	SAP	09.04.2005	TRANSP	    19		BESTK	STATV			X					CHAR	     1	      1				C	Confirmed	Confirmed	Confirmed
+	ORDER_CURRENCY	A	Currency Key	ZMGR	SAP	18.02.1998	TRANSP	    20		WAERS	WAERS		*		X	FWS			CUKY	     5	      5				Crcy	Currency	Currency	Currency
+	TOTAL_PRICE_TAX_INC	A	Gross Amount	ZMGR	SAP	24.02.2005	TRANSP	    21		EA_GROSS_AMOUNT	WRTV7						ZMGR_ORDER_HDR	ORDER_CURRENCY	CURR	    13	     18		         2	X	Gross Amount	Gross	Gross Amount	Gross Amount
+	TOTAL_PRICE_TAX_EXC	A	Net Amount in Transaction Currency with +/- Sign	ZMGR	SAP	24.02.2005	TRANSP	    22		INV_BETRW_NET	WRTV7						ZMGR_ORDER_HDR	ORDER_CURRENCY	CURR	    13	     18		         2	X	Net Amount	Net Amount	Net Amount	Net Amount
+	DELIVERY_FEE	A	IS-M: Postal charges	ZMGR	SAP	24.02.2005	TRANSP	    23		POSTENTGLT	ISPWV072						ZMGR_ORDER_HDR	ORDER_CURRENCY	CURR	     9	     13		         2	X	PostCharges	PostChrges	PostCharges	Postal charges
+	BILL_FIRST_NAME	A	Name 1	ZMGR	SAP	17.08.2014	TRANSP	    24		NAME1_GP	NAME				X				CHAR	    35	     35	X			Name 1	Name	Name	Name
+	BILL_LAST_NAME	A	Name 2	ZMGR	SAP	17.08.2014	TRANSP	    25		NAME2_GP	NAME				X				CHAR	    35	     35	X			Name 2	Name 2	Name 2	Name 2
+	BILL_PINCODE	A	Postal Code	ZMGR	SAP	17.08.2014	TRANSP	    26		PSTLZ	PSTLZ				X				CHAR	    10	     10				PostalCode	Post.Code	Postal Code	Postal Code
+	BILL_CITY	A	City	ZMGR	SAP	13.02.1998	TRANSP	    27		ORT01_GP	TEXT35				X				CHAR	    35	     35	X			City	City	City	City
+	BILL_STATE_NAME	A	Description	ZMGR	SAP	05.11.1998	TRANSP	    28		BEZEI20	TEXT20								CHAR	    20	     20	X			Description	Descript.	Description	Description
+	BILL_COUNTRY	A	Country	ZMGR	SAP	01.03.2005	TRANSP	    29		ADFDR_CNTRY	ADFDR_CHAR40								CHAR	    40	     40	X				Country	Country	Country
+	BILL_ADDR_LINE1	A	Street 2	ZMGR	SAP	17.08.2014	TRANSP	    30		AD_STRSPP1	TEXT40				X				CHAR	    40	     40	X			Street 2	Street 2	Street 2	Street 2
+	BILL_ADDR_LINE2	A	Street 3	ZMGR	SAP	17.08.2014	TRANSP	    31		AD_STRSPP2	TEXT40				X				CHAR	    40	     40	X			Street 3	Street 3	Street 3	Street 3
+	BILL_STATE_CODE	A	Region (State, Province, County)	ZMGR	SAP	17.08.2014	TRANSP	    32		REGIO	REGIO		*		X				CHAR	     3	      3				Rg	Region	Region	Region
+	BILL_LANDMARK	A	Street 4	ZMGR	SAP	17.08.2014	TRANSP	    33		AD_STRSPP3	TEXT40				X				CHAR	    40	     40	X			Street 4	Street 4	Street 4	Street 4
+	BILL_CONTACT	A	Telephone No.: Dialing Code + Number	ZMGR	SAP	24.01.2023	TRANSP	    34		AD_TLNMBR	CHAR30				X				CHAR	    30	     30				Telephone	Telephone	Telephone	Telephone
+	BILL_LATITUDE	A	Geo location latitude	ZMGR	SAP	08.11.2000	TRANSP	    35		GEOLAT	GEOLONLAT								DEC	    15	     17		        12	X	Latitude	Degree	Latitude	Geo location latitude
+	BILL_LONGITUDE	A	Geo location longitude	ZMGR	SAP	08.11.2000	TRANSP	    36		GEOLON	GEOLONLAT								DEC	    15	     17		        12	X	Longitude	Degree	Longitude	Geo location longitude
+	BILL_LANGUAGE_ISO	A	Language Key	ZMGR	SAP	10.03.2018	TRANSP	    37		SPRAS	SPRAS		*		X	SPR			LANG	     1	      2	X			Language	Language	Language	Language Key
+	DELV_FIRST_NAME	A	Name 1	ZMGR	SAP	17.08.2014	TRANSP	    38		NAME1_GP	NAME				X				CHAR	    35	     35	X			Name 1	Name	Name	Name
+	DELV_LAST_NAME	A	Name 2	ZMGR	SAP	17.08.2014	TRANSP	    39		NAME2_GP	NAME				X				CHAR	    35	     35	X			Name 2	Name 2	Name 2	Name 2
+	DELV_PINCODE	A	Postal Code	ZMGR	SAP	17.08.2014	TRANSP	    40		PSTLZ	PSTLZ				X				CHAR	    10	     10				PostalCode	Post.Code	Postal Code	Postal Code
+	DELV_CITY	A	City	ZMGR	SAP	13.02.1998	TRANSP	    41		ORT01_GP	TEXT35				X				CHAR	    35	     35	X			City	City	City	City
+	DELV_STATE_NAME	A	Description	ZMGR	SAP	05.11.1998	TRANSP	    42		BEZEI20	TEXT20								CHAR	    20	     20	X			Description	Descript.	Description	Description
+	DELV_ADDR_LINE1	A	Street 2	ZMGR	SAP	17.08.2014	TRANSP	    43		AD_STRSPP1	TEXT40				X				CHAR	    40	     40	X			Street 2	Street 2	Street 2	Street 2
+	DELV_ADDR_LINE2	A	Street 3	ZMGR	SAP	17.08.2014	TRANSP	    44		AD_STRSPP2	TEXT40				X				CHAR	    40	     40	X			Street 3	Street 3	Street 3	Street 3
+	DELV_STATE_CODE	A	Region (State, Province, County)	ZMGR	SAP	17.08.2014	TRANSP	    45		REGIO	REGIO		*		X				CHAR	     3	      3				Rg	Region	Region	Region
+	DELV_COUNTRY	A	Country	ZMGR	SAP	01.03.2005	TRANSP	    46		ADFDR_CNTRY	ADFDR_CHAR40								CHAR	    40	     40	X				Country	Country	Country
+	DELV_LANDMARK	A	Street 4	ZMGR	SAP	17.08.2014	TRANSP	    47		AD_STRSPP3	TEXT40				X				CHAR	    40	     40	X			Street 4	Street 4	Street 4	Street 4
+	DELV_CONTACT	A	Telephone No.: Dialing Code + Number	ZMGR	SAP	24.01.2023	TRANSP	    48		AD_TLNMBR	CHAR30				X				CHAR	    30	     30				Telephone	Telephone	Telephone	Telephone
+	DELV_LATITUDE	A	Latitude of location	ZMGR	SAP	20.07.2001	TRANSP	    49		LATITUDE	NUMC06								NUMC	     6	      6				Latitude	Latitude	Latitude	Latitude of location
+	DELV_LONGITUDE	A	Longitude of location	ZMGR	SAP	20.07.2001	TRANSP	    50		LONGITUDE	NUMC07								NUMC	     7	      7				Longitude	Longitude	Longitude	Longitude of location
+	DELV_LANGUAGE_ISO	A	Language Key	ZMGR	SAP	10.03.2018	TRANSP	    51		SPRAS	SPRAS		*		X	SPR			LANG	     1	      2	X			Language	Language	Language	Language Key
+	FWD_POSTING_DOCUMENT	A	Document Number of an Accounting Document	ZMGR	SAP	24.01.2023	TRANSP	    52		BELNR_D	BELNR				X	BLN			CHAR	    10	     10				DocumentNo	DocumentNo	Document Number	Document Number
+	POSTING_YEAR	A	Fiscal Year	ZMGR	SAP	08.11.2000	TRANSP	    53		GJAHR	GJAHR				X	GJR			NUMC	     4	      4				Year	Fiscal Yr	Fiscal Year	Fiscal Year
+	MATERIAL_DOCUMENT	A	Number of Article Document	ZMGR	SAP	15.01.1999	TRANSP	    54		MBLNR	BELNR					MBN			CHAR	    10	     10				Art. Doc.	Art. Doc.	Article Doc.	Article Document
+	MATERIAL_DOCUMENT_YEAR	A	Article Document Year	ZMGR	SAP	18.02.1998	TRANSP	    55		MJAHR	GJAHR					MJA			NUMC	     4	      4				ArtYr	Art. Year	Art. Doc. Year	Article Doc. Year
+	BILLING_DOCUMENT	A	Billing Document	ZMGR	SAP	06.07.1998	TRANSP	    56		VBELN_VF	VBELN		*			VF			CHAR	    10	     10				Bill.Doc.	Bill.Doc.	Billing Doc.	Billing Document
+	MOATS_INVOICE	A	MOATS Main Invoice No	ZMGR	SRAMOSH	25.08.2018	TRANSP	    57		ZMOATSINV	ZMOATSINV								CHAR	    18	     18	X			 Invoice No	 InvoiceNo	 Invoice No	 Invoice No
+	REV_POSTING_DOCUMENT	A	Document Number of an Accounting Document	ZMGR	SAP	24.01.2023	TRANSP	    58		BELNR_D	BELNR				X	BLN			CHAR	    10	     10				DocumentNo	DocumentNo	Document Number	Document Number
+	REV_POSTING_YEAR	A	Fiscal Year	ZMGR	SAP	08.11.2000	TRANSP	    59		GJAHR	GJAHR				X	GJR			NUMC	     4	      4				Year	Fiscal Yr	Fiscal Year	Fiscal Year
+	RTO_POSTING_DOCUMENT	A	Document Number of an Accounting Document	ZMGR	SAP	24.01.2023	TRANSP	    60		BELNR_D	BELNR				X	BLN			CHAR	    10	     10				DocumentNo	DocumentNo	Document Number	Document Number
+	RTO_POSTING_YEAR	A	Fiscal Year	ZMGR	SAP	08.11.2000	TRANSP	    61		GJAHR	GJAHR				X	GJR			NUMC	     4	      4				Year	Fiscal Yr	Fiscal Year	Fiscal Year

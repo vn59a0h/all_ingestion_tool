@@ -109,6 +109,11 @@ def create_bucket(target_schema_name, target_table_name, banner,
         if 'isDevBigLake' in df_combined.columns:
             df_combined['isDevBigLake'] = df_combined['isDevBigLake'].astype(str).str.upper().replace({'TRUE': 'True', 'FALSE': 'False'})
 
+        # Ensure resourceBucketType is present without trailing spaces
+        if 'resourceBucketType' in df_combined.columns:
+            df_combined['resourceBucketType'] = df_combined['resourceBucketType'].fillna('').astype(str).str.strip()
+
+
         # Write CSV without trailing newline
         df_combined.to_csv(output_file, index=False, lineterminator='\n')
         # Remove trailing newline
@@ -123,6 +128,11 @@ def create_bucket(target_schema_name, target_table_name, banner,
         if 'isDevBigLake' in df_new.columns:
             df_new['isDevBigLake'] = df_new['isDevBigLake'].astype(str).str.upper().replace({'TRUE': 'True', 'FALSE': 'False'})
 
+        # Ensure resourceBucketType is present without trailing spaces
+        if 'resourceBucketType' in df_new.columns:
+            df_new['resourceBucketType'] = df_new['resourceBucketType'].fillna('').astype(str).str.strip()
+
+
         # Write CSV without trailing newline
         df_new.to_csv(output_file, index=False, lineterminator='\n')
         # Remove trailing newline
@@ -131,6 +141,19 @@ def create_bucket(target_schema_name, target_table_name, banner,
         with open(output_file, 'wb') as f:
             f.write(content.rstrip(b'\n'))
         action = 'created'
+
+    # Append resourceBucketType header only (no data column)
+    try:
+        with open(output_file, 'r', encoding='utf-8') as f:
+            lines = f.read().splitlines()
+        if lines:
+            header = lines[0]
+            if 'resourceBucketType' not in header.split(','):
+                lines[0] = f"{header},resourceBucketType"
+                with open(output_file, 'w', encoding='utf-8', newline='') as f:
+                    f.write('\n'.join(lines))
+    except Exception:
+        pass
 
     return {
         'status': 'success',

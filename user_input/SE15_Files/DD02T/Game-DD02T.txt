@@ -1,0 +1,10 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data Element	Domain name	Key	Check table	Defaults	Chg	SET/GET Parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	DD02T	SAP DD: SAP Table Texts
+	TABNAME	A	Table Name	SDIC	SAP	08.11.2000	TRANSP	     1		TABNAME	AS4TAB	X	DD02L			DTB			CHAR	    30	     30				Table Name	Table	Table Name	Table Name
+	DDLANGUAGE	A	Language Key	SDIC	SAP	06.05.1997	TRANSP	     2		DDLANGUAGE	SPRAS	X							LANG	     1	      2	X			Ln	Lang.	Lang.	Lang.
+	AS4LOCAL	A	Activation State of Repository Object	SDIC	SAP	12.05.1997	TRANSP	     3		AS4LOCAL	AS4LOCAL	X		X					CHAR	     1	      1				Ac		Activation State	Activation State
+	AS4VERS	A	Version of the entry (not used)	SDIC	SAP	12.05.1997	TRANSP	     4		AS4VERS	AS4VERS	X							NUMC	     4	      4				Vers		Version	Version
+	DDTEXT	A	Short Description of Repository Objects	SDIC	SAP	04.01.1999	TRANSP	     5		AS4TEXT	AS4TEXT								CHAR	    60	     60	X			Short Description	Short Text	Short Description	Short Description

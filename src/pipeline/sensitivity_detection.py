@@ -32,7 +32,7 @@ HS_KEYWORDS = {
     'ssn', 'social_security', 'credit_card', 'cc_number', 'card_number',
     'pin', 'otp', 'one_time_password', 'access_key', 'private_key',
     'authentication', 'auth_token', 'session_id', 'oauth', 'jwt',
-    'encryption_key', 'cipher', 'hash', 'salary', 'compensation',
+    'encryption_key', 'cipher', 'salary', 'compensation',
     'bonus', 'commission', 'bank_account', 'iban', 'swift', 'routing'
 }
 
@@ -147,6 +147,41 @@ def analyze_column_sensitivity(column_name: str, description: str, data_type: st
     return 'se'
 
 
+def analyze_column_sensitivity_with_reason(
+    column_name: str,
+    description: str,
+    data_type: str
+) -> Tuple[str, str]:
+    """
+    Analyze column sensitivity and return a short reason for the decision.
+    """
+    name_features = extract_text_features(column_name)
+    desc_features = extract_text_features(description)
+    all_features = name_features | desc_features
+
+    dtype = str(data_type).lower() if data_type else ''
+
+    hs_matches = sorted(all_features & HS_KEYWORDS)
+    if hs_matches:
+        return 'hs', f"hs keyword match: {', '.join(hs_matches)}"
+
+    se_matches = sorted(all_features & SE_KEYWORDS)
+    if se_matches:
+        return 'se', f"se keyword match: {', '.join(se_matches)}"
+
+    ns_matches = sorted(all_features & NS_KEYWORDS)
+    if ns_matches:
+        return 'ns', f"ns keyword match: {', '.join(ns_matches)}"
+
+    if any(dt in dtype for dt in SENSITIVE_DATA_TYPES):
+        return 'se', f"data type heuristic: {dtype or 'string'}"
+
+    if any(dt in dtype for dt in NONSENSITIVE_DATA_TYPES):
+        return 'ns', f"data type heuristic: {dtype or 'numeric'}"
+
+    return 'se', "default: se"
+
+
 def extract_column_sensitivity(column_meta: dict) -> str:
     """
     Extract sensitivity level from column metadata using intelligent heuristics.
@@ -195,75 +230,99 @@ def extract_column_sensitivity(column_meta: dict) -> str:
     return None
 
 
+def extract_column_sensitivity_with_reason(column_meta: dict) -> Tuple[Optional[str], Optional[str]]:
+    """
+    Extract sensitivity and reason from column metadata.
+    """
+    if not isinstance(column_meta, dict):
+        return None, None
+
+    name_candidates = ['name', 'field', 'column', 'column_name', 'field_name']
+    desc_candidates = ['description', 'desc', 'label', 'comment', 'note', 'documentation']
+    type_candidates = ['type', 'data_type', 'datatype', 'dtype', 'field_type']
+
+    column_name = ''
+    description = ''
+    data_type = ''
+
+    for key in name_candidates:
+        if key in column_meta:
+            column_name = str(column_meta[key])
+            break
+
+    for key in desc_candidates:
+        if key in column_meta:
+            description = str(column_meta[key])
+            break
+
+    for key in type_candidates:
+        if key in column_meta:
+            data_type = str(column_meta[key])
+            break
+
+    if column_name or description:
+        return analyze_column_sensitivity_with_reason(column_name, description, data_type)
+
+    return None, None
+
+
+def detect_table_sensitivity_with_reasons(mapping_json: dict) -> Tuple[str, Dict[str, Dict[str, str]]]:
+    """
+    Detect overall table sensitivity and return per-column reasons.
+    """
+    sensitivities_found = {
+        'hs': {},
+        'se': {},
+        'ns': {}
+    }
+
+    if not isinstance(mapping_json, dict):
+        return 'se', sensitivities_found
+
+    def record_reason(col_name: str, sensitivity: Optional[str], reason: Optional[str]) -> None:
+        if not sensitivity or sensitivity not in sensitivities_found or not reason:
+            return
+        if col_name not in sensitivities_found[sensitivity]:
+            sensitivities_found[sensitivity][col_name] = reason
+
+    if 'column_mappings' in mapping_json and isinstance(mapping_json['column_mappings'], dict):
+        for sap_col, meta in mapping_json['column_mappings'].items():
+            sensitivity, reason = extract_column_sensitivity_with_reason(meta)
+            record_reason(sap_col, sensitivity, reason)
+
+    if 'columns' in mapping_json and isinstance(mapping_json['columns'], list):
+        for col in mapping_json['columns']:
+            col_name = col.get('name', col.get('field', str(col)))
+            sensitivity, reason = extract_column_sensitivity_with_reason(col)
+            record_reason(col_name, sensitivity, reason)
+
+    if 'banner_data' in mapping_json and isinstance(mapping_json['banner_data'], dict):
+        for _banner_name, banner_info in mapping_json['banner_data'].items():
+            if 'Columns' in banner_info and isinstance(banner_info['Columns'], list):
+                for col in banner_info['Columns']:
+                    col_name = col.get('name', col.get('field', str(col)))
+                    sensitivity, reason = extract_column_sensitivity_with_reason(col)
+                    record_reason(col_name, sensitivity, reason)
+
+    if sensitivities_found['hs']:
+        return 'hs', sensitivities_found
+    if sensitivities_found['se']:
+        return 'se', sensitivities_found
+    if sensitivities_found['ns']:
+        return 'ns', sensitivities_found
+
+    return 'se', sensitivities_found
+
+
 def detect_table_sensitivity(mapping_json: dict) -> str:
     """
     Detect overall table sensitivity from mapping JSON using intelligent heuristics.
-    
-    Strategy:
-    1. Extract all columns from the mapping
-    2. Analyze each column using keyword and data type heuristics
-    3. Apply weighted sensitivity calculation:
-       - If ANY column is HS → table is HS
-       - Else if ANY column is SE → table is SE
-       - Else → table is NS
-    4. Default to SE (most common - 70%)
-    
-    Args:
-        mapping_json: Parsed mapping JSON for a single table
-        
-    Returns:
-        Sensitivity level: 'hs', 'se', or 'ns'
     """
-    sensitivities_found = {
-        'hs': [],  # Track which columns are HS
-        'se': [],  # Track which columns are SE
-        'ns': []   # Track which columns are NS
-    }
-    
-    if not isinstance(mapping_json, dict):
-        return 'se'  # Default to sensitive if unable to analyze
-    
-    # Strategy 1: Check column_mappings structure
-    if 'column_mappings' in mapping_json and isinstance(mapping_json['column_mappings'], dict):
-        for sap_col, meta in mapping_json['column_mappings'].items():
-            sensitivity = extract_column_sensitivity(meta)
-            if sensitivity and sensitivity in sensitivities_found:
-                sensitivities_found[sensitivity].append(sap_col)
-    
-    # Strategy 2: Check columns list structure
-    if 'columns' in mapping_json and isinstance(mapping_json['columns'], list):
-        for col in mapping_json['columns']:
-            sensitivity = extract_column_sensitivity(col)
-            if sensitivity and sensitivity in sensitivities_found:
-                sensitivities_found[sensitivity].append(
-                    col.get('name', col.get('field', str(col)))
-                )
-    
-    # Strategy 3: Check banner_data structure
-    if 'banner_data' in mapping_json and isinstance(mapping_json['banner_data'], dict):
-        for banner_name, banner_info in mapping_json['banner_data'].items():
-            if 'Columns' in banner_info and isinstance(banner_info['Columns'], list):
-                for col in banner_info['Columns']:
-                    sensitivity = extract_column_sensitivity(col)
-                    if sensitivity and sensitivity in sensitivities_found:
-                        sensitivities_found[sensitivity].append(
-                            col.get('name', col.get('field', str(col)))
-                        )
-    
-    # Determine table sensitivity using priority
-    # HS > SE > NS
-    if sensitivities_found['hs']:
-        return 'hs'
-    elif sensitivities_found['se']:
-        return 'se'
-    elif sensitivities_found['ns']:
-        return 'ns'
-    else:
-        # No specific indicators found - default to SE (70% probability)
-        return 'se'
+    sensitivity, _ = detect_table_sensitivity_with_reasons(mapping_json)
+    return sensitivity
 
 
-def detect_all_table_sensitivities(parsed_se15_dir: str) -> Dict[str, str]:
+def detect_all_table_sensitivities(parsed_se15_dir: str, log_hs_reasons: bool = False) -> Dict[str, str]:
     """
     Detect sensitivity for all tables in the Parsed_SE15_Files directory.
     
@@ -302,15 +361,18 @@ def detect_all_table_sensitivities(parsed_se15_dir: str) -> Dict[str, str]:
             with open(mapping_file, 'r') as f:
                 mapping_json = json.load(f)
             
-            sensitivity = detect_table_sensitivity(mapping_json)
+            sensitivity, reasons = detect_table_sensitivity_with_reasons(mapping_json)
             sensitivities[table_name] = sensitivity
             
             # Get descriptive label
-            sensitivity_label = {
-                'hs': '🔴 HIGHLY-SENSITIVE',
-                'se': '🟠 SENSITIVE',
-                'ns': '🟢 NON-SENSITIVE'
-            }.get(sensitivity, '❓ UNKNOWN')
+            if log_hs_reasons and sensitivity == 'hs':
+                hs_reasons = reasons.get('hs', {})
+                items = sorted(hs_reasons.items())
+                max_items = 10
+                detail_items = items[:max_items]
+                details = '; '.join([f"{col}: {reason}" for col, reason in detail_items])
+                suffix = '' if len(items) <= max_items else f" (+{len(items) - max_items} more)"
+                print(f"[HS] {table_name} -> {details}{suffix}")
             
             
         except Exception as e:
