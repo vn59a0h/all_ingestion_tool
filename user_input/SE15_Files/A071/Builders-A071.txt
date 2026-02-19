@@ -1,0 +1,12 @@
+Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+A071	Article per Site	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+A071	Article per Site	KAPPL	A	Application	 	KAPPL	KAPPL	X	T681A	X	 	 	 	CHAR	000002	000002	000000	App	Applicat.	Application	Application
+A071	Article per Site	KSCHL	A	Condition type	 	KSCHA	KSCHL	X	T685	X	 	 	 	CHAR	000004	000004	000000	CnTy	Cond.type	Condition type	Condition type
+A071	Article per Site	VKORG	A	Sales Organization	 	VKORG	VKORG	X	TVKO	X	 	 	 	CHAR	000004	000004	000000	SOrg.	Sales org.	Sales Org.	Sales Organization
+A071	Article per Site	VTWEG	A	Distribution Channel	 	VTWEG	VTWEG	X	TVTW	X	 	 	 	CHAR	000002	000002	000000	DChl	Distr. Chl	Distr. Channel	Distribution Channel
+A071	Article per Site	WERKS	A	Site	 	WERKS_D	WERKS	X	T001W	X	 	 	 	CHAR	000004	000004	000000	Site	Site	Site	Site
+A071	Article per Site	MATNR	A	Article Number	 	MATNR	MATNR	X	MARA	X	 	 	 	CHAR	000018	000018	000000	Article	Article	Article	Article
+A071	Article per Site	VRKME	A	Sales unit	 	VRKME	MEINS	X	T006	X	 	 	 	UNIT	000003	000003	000000	SU	Sales unit	Sales unit	Sales unit
+A071	Article per Site	DATBI	A	Validity end date of the condition record	 	KODATBI	DATUM	X	 	X	 	 	 	DATS	000008	000008	000000	Valid to	Valid to	Valid to	Valid to
+A071	Article per Site	DATAB	A	Validity start date of the condition record	 	KODATAB	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Valid From	Valid From	Valid From	Valid From
+A071	Article per Site	KNUMH	A	Condition record number	 	KNUMH	KNUMB	 	 	X	 	 	 	CHAR	000010	000010	000000	CondRecNo.	CondRecNo.	Cond.record no.	Condition record no.

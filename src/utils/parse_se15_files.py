@@ -23,6 +23,90 @@ def parse_sap_table_to_json(file_path, output_file=None):
         
         # Read all lines from the file with encoding fallbacks
         lines = _read_text_with_fallback(file_path)
+
+        if not lines:
+            raise ValueError(f"File {file_path} is empty.")
+
+        non_empty_lines = [line for line in lines if line.strip()]
+
+        # Detect simplified BQ export format (TSV with header row)
+        header_line_index = None
+        for idx, line in enumerate(non_empty_lines[:10]):
+            if "\t" in line and "Table_Name" in line and "Table_field" in line:
+                header_line_index = idx
+                break
+
+        if header_line_index is not None:
+            header_parts = [h.strip() for h in non_empty_lines[header_line_index].split("\t")]
+            header_map = {name: i for i, name in enumerate(header_parts) if name}
+
+            required_headers = {
+                "Table_Name",
+                "Table_Short_Description",
+                "Table_field",
+                "Field_Short_Description",
+                "Data_Type",
+                "Key",
+            }
+            if not required_headers.issubset(header_map.keys()):
+                missing = sorted(required_headers - set(header_map.keys()))
+                raise ValueError(f"Missing required headers in simplified format: {', '.join(missing)}")
+
+            data_lines = non_empty_lines[header_line_index + 1 :]
+            columns = []
+            table_name = None
+            table_description = None
+
+            for line in data_lines:
+                parts = line.split("\t")
+                if len(parts) < len(header_parts):
+                    continue
+
+                row_table_name = parts[header_map["Table_Name"]].strip()
+                row_table_desc = parts[header_map["Table_Short_Description"]].strip()
+
+                if not table_name and row_table_name:
+                    table_name = row_table_name
+                if not table_description and row_table_desc:
+                    table_description = row_table_desc
+
+                field_name = parts[header_map["Table_field"]].strip()
+                description = parts[header_map["Field_Short_Description"]].strip()
+                data_type = parts[header_map["Data_Type"]].strip()
+                key_marker = parts[header_map["Key"]].strip()
+
+                if not field_name or field_name == "Table_field":
+                    continue
+
+                column = {
+                    "name": field_name,
+                    "description": description,
+                    "data_type": data_type,
+                    "is_key": "True" if key_marker == "X" else "False"
+                }
+                columns.append(column)
+
+            if not table_name:
+                raise ValueError("Could not find table name in simplified format")
+
+            if table_description is None:
+                table_description = ""
+
+            if not columns:
+                raise ValueError("No field definitions found in simplified format")
+
+            result = {
+                "Banner": banner_name,
+                "Table Name": table_name,
+                "Table Short Description": table_description,
+                "Columns": columns
+            }
+
+            if output_file:
+                with open(output_file, 'w', encoding='utf-8') as f:
+                    json.dump(result, f, indent=4, ensure_ascii=False)
+
+            return result
         
         # Validate file has minimum required lines
         if len(lines) < 5:
