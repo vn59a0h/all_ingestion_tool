@@ -36,7 +36,7 @@ from src.pipeline.bucket_enrichment import attach_bucket_info, update_ccm_bucket
 
 # Utilities from existing src.utils
 from src.utils.ccm_generator import generate_ccm_configs
-from src.utils.ccm_to_yml_generator import generate_yml_files
+from src.utils.ccm_to_yml_generator import generate_yml_files, generate_consolidated_yml_by_banner
 
 
 def run(environment='dev'):
@@ -120,6 +120,10 @@ def run(environment='dev'):
         # Generate YAML files from JSON configs
         yml_results = generate_yml_files(str(PATHS.ccm_config))
         summary['yml_files_generated'] = sum(1 for v in yml_results.values() if '✅' in v)
+        
+        # Generate consolidated YAML files by banner
+        consolidated_results = generate_consolidated_yml_by_banner(str(PATHS.ccm_config))
+        summary['consolidated_yml_generated'] = sum(1 for v in consolidated_results.values() if '✅' in v)
 
         # Load CCM configs into memory and annotate df
         df = extract_ccm_to_dataframe(df, ccm_base_dir=str(PATHS.ccm_config))
@@ -238,6 +242,10 @@ def run(environment='dev'):
         # Step 4c: Regenerate YAML files from updated JSON configs (with bucket IDs)
         yml_results_updated = generate_yml_files(str(PATHS.ccm_config))
         summary['yml_files_updated'] = sum(1 for v in yml_results_updated.values() if '✅' in v)
+        
+        # Step 4d: Regenerate consolidated YAML files (with updated bucket IDs)
+        consolidated_results_updated = generate_consolidated_yml_by_banner(str(PATHS.ccm_config))
+        summary['consolidated_yml_updated'] = sum(1 for v in consolidated_results_updated.values() if '✅' in v)
 
         # Step 5: Populate operational columns
         df = populate_column_names(df)

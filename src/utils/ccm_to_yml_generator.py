@@ -2,23 +2,9 @@
 
 import json
 import yaml
+import re
 from pathlib import Path
 from typing import Dict, Any
-
-
-class QuotedStringDumper(yaml.SafeDumper):
-    """Custom YAML dumper that quotes all strings."""
-    pass
-
-
-def quoted_str_representer(dumper, data):
-    """Represent strings with quotes."""
-    if '\n' in data or ':' in data or '{' in data:
-        return dumper.represent_scalar('tag:yaml.org,2002:str', data, style='"')
-    return dumper.represent_scalar('tag:yaml.org,2002:str', data, style='"')
-
-
-QuotedStringDumper.add_representer(str, quoted_str_representer)
 
 
 def json_to_yml_structure(json_data: Dict[str, Any], table_name: str) -> Dict[str, Any]:
@@ -56,8 +42,8 @@ def json_to_yml_structure(json_data: Dict[str, Any], table_name: str) -> Dict[st
             
             # Convert to proper format
             if isinstance(prop_value, dict):
-                # For columnMapping, convert dict to JSON string
-                default_val = json.dumps(prop_value, separators=(', ', ': '))
+                # For columnMapping, convert dict to JSON string (compact, no spaces)
+                default_val = json.dumps(prop_value, separators=(',', ':'))
             else:
                 default_val = str(prop_value)
             
@@ -69,6 +55,23 @@ def json_to_yml_structure(json_data: Dict[str, Any], table_name: str) -> Dict[st
             }
     
     return yml_structure
+
+
+def fix_yaml_keys(yaml_content: str) -> str:
+    """
+    Post-process YAML to remove quotes from keys only.
+    Keeps quotes on values.
+    """
+    lines = yaml_content.split('\n')
+    fixed_lines = []
+    
+    for line in lines:
+        # Match quoted keys: "key":
+        # Replace with unquoted: key:
+        line = re.sub(r'^\s*"([^"]+)":\s*', r'\1: ', line)
+        fixed_lines.append(line)
+    
+    return '\n'.join(fixed_lines)
 
 
 def generate_yml_files(ccm_base_dir: str):
@@ -102,24 +105,108 @@ def generate_yml_files(ccm_base_dir: str):
             # Create corresponding YAML file
             yml_file = json_file.with_suffix('.yml')
             
-            # Write YAML file with custom representer for clean output
+            # Dump to string first
+            yaml_str = yaml.dump(
+                yml_structure,
+                default_flow_style=False,
+                sort_keys=False,
+                allow_unicode=True,
+                width=1000
+            )
+            
+            # Post-process to remove quotes from keys
+            yaml_str = fix_yaml_keys(yaml_str)
+            
+            # Write to file
             with open(yml_file, 'w', encoding='utf-8') as f:
-                yaml.dump(
-                    yml_structure,
-                    f,
-                    Dumper=QuotedStringDumper,
-                    default_flow_style=False,
-                    sort_keys=False,
-                    allow_unicode=True,
-                    width=1000  # Prevent line wrapping on long defaultValue
-                )
+                f.write(yaml_str)
             
             results[str(json_file)] = f"✅ Created: {yml_file}"
-            # print(f"✅ Generated YAML: {yml_file}")
             
         except Exception as e:
             results[str(json_file)] = f"❌ Failed: {str(e)[:100]}"
             # print(f"❌ Failed to process {json_file}: {str(e)}")
+    
+    return results
+
+
+def generate_consolidated_yml_by_banner(ccm_base_dir: str) -> Dict[str, str]:
+    """
+    Generate consolidated YAML files grouped by banner.
+    Creates one YAML file per banner containing all tables for that banner.
+    
+    Args:
+        ccm_base_dir: Base directory containing CCM configs (e.g., output/ccm_config)
+    
+    Returns:
+        Dictionary mapping banner to status
+    """
+    ccm_path = Path(ccm_base_dir)
+    
+    if not ccm_path.exists():
+        print(f"❌ CCM directory not found: {ccm_base_dir}")
+        return {}
+    
+    # Group JSON configs by banner
+    banner_tables = {}  # banner -> {table_name -> yml_structure}
+    
+    for json_file in ccm_path.rglob('*.json'):
+        try:
+            with open(json_file, 'r', encoding='utf-8') as f:
+                json_data = json.load(f)
+            
+            banner = json_data.get('Banner', 'Unknown')
+            table_name = json_data.get('SAP_Table_Name', json_file.stem)
+            
+            # Extract table suffix (e.g., "A071" from "Makro-A071.json")
+            yml_table_key = f"{table_name}"
+            
+            if banner not in banner_tables:
+                banner_tables[banner] = {}
+            
+            # Convert to YAML structure for this table
+            yml_structure = json_to_yml_structure(json_data, yml_table_key)
+            
+            # Merge into banner's consolidated structure
+            banner_tables[banner][yml_table_key] = yml_structure[yml_table_key]
+            
+        except Exception as e:
+            print(f"⚠️  Skipped {json_file}: {str(e)[:80]}")
+    
+    # Write consolidated YAML files for each banner
+    results = {}
+    for banner, tables_dict in banner_tables.items():
+        try:
+            # Create consolidated structure (tables directly without banner wrapper)
+            consolidated_yml = {}
+            for table_key, table_structure in sorted(tables_dict.items()):
+                consolidated_yml[table_key] = table_structure
+            
+            # Write to file at ccm_base_dir
+            output_file = ccm_path / f"{banner}-CCM-Config.yml"
+            
+            # Dump YAML
+            yaml_str = yaml.dump(
+                consolidated_yml,
+                default_flow_style=False,
+                sort_keys=False,
+                allow_unicode=True,
+                width=1000
+            )
+            
+            # Post-process to remove quotes from keys
+            yaml_str = fix_yaml_keys(yaml_str)
+            
+            # Write to file
+            with open(output_file, 'w', encoding='utf-8') as f:
+                f.write(yaml_str)
+            
+            results[banner] = f"✅ Created: {output_file}"
+            print(f"✅ Generated consolidated YAML: {output_file}")
+            
+        except Exception as e:
+            results[banner] = f"❌ Failed: {str(e)[:100]}"
+            print(f"❌ Failed for banner {banner}: {str(e)}")
     
     return results
 
