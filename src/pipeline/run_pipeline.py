@@ -36,6 +36,7 @@ from src.pipeline.bucket_enrichment import attach_bucket_info, update_ccm_bucket
 
 # Utilities from existing src.utils
 from src.utils.ccm_generator import generate_ccm_configs
+from src.utils.ccm_to_yml_generator import generate_yml_files
 
 
 def run(environment='dev'):
@@ -115,6 +116,10 @@ def run(environment='dev'):
         )
         summary['sensitivities_detected'] = len(table_sensitivities)
         generate_ccm_configs(mapping_dir=str(PATHS.parsed_se15), output_dir=str(PATHS.ccm_config))
+        
+        # Generate YAML files from JSON configs
+        yml_results = generate_yml_files(str(PATHS.ccm_config))
+        summary['yml_files_generated'] = sum(1 for v in yml_results.values() if '✅' in v)
 
         # Load CCM configs into memory and annotate df
         df = extract_ccm_to_dataframe(df, ccm_base_dir=str(PATHS.ccm_config))
@@ -229,6 +234,10 @@ def run(environment='dev'):
         df = attach_bucket_info(df, search_dir=str(PATHS.bucket))
         bucket_update_results = update_ccm_bucket_ids(df, ccm_base_dir=str(PATHS.ccm_config))
         summary['buckets_mapped'] = sum(1 for v in bucket_update_results.values() if 'Updated' in v)
+        
+        # Step 4c: Regenerate YAML files from updated JSON configs (with bucket IDs)
+        yml_results_updated = generate_yml_files(str(PATHS.ccm_config))
+        summary['yml_files_updated'] = sum(1 for v in yml_results_updated.values() if '✅' in v)
 
         # Step 5: Populate operational columns
         df = populate_column_names(df)
