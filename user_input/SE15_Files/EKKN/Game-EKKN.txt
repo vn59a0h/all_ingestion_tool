@@ -1,0 +1,87 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Game	EKKN	Account Assignment in Purchasing Document	.INCLU--AP	A		JVA_EKKN	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	EKKN	Account Assignment in Purchasing Document	.INCLU--AP	A		PFM_EKKNDB01	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	EKKN	Account Assignment in Purchasing Document	.INCLU--AP	A		REIT_TAX_CORR_EKKN_APP	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	EKKN	Account Assignment in Purchasing Document	.INCLUDE	A		REIT_TAX_CORR_ADD	 	 	 	 	 	 	 	REIT_TAX_CORR_ADD	 	000000	000000	000000				
+Game	EKKN	Account Assignment in Purchasing Document	.INCLUDE	A		CI_COBL	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	EKKN	Account Assignment in Purchasing Document	.INCLUDE	A		FMSP_SPLIT_FIELDS	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	EKKN	Account Assignment in Purchasing Document	.INCLUDE	A		FMMRESERV	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	EKKN	Account Assignment in Purchasing Document	.INCLUDE	A		MAA_FINAL_ACC	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	EKKN	Account Assignment in Purchasing Document	.INCLUDE	A		PFM_EKKNDB	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	EKKN	Account Assignment in Purchasing Document	.INCLUDE	A		INCL_EEW_COBL	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	EKKN	Account Assignment in Purchasing Document	AA_FINAL_IND	A	Final Account Assignment Indicator	 	AA_FINAL_IND	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Final AA Indicator	Final AA	Final AA	Final AA
+Game	EKKN	Account Assignment in Purchasing Document	AA_FINAL_QTY	A	Final Account Assignment Quantity	 	AA_FINAL_QTY	MENG13	 	 	 	 	EKPO	MEINS	QUAN	000013	000013	000003	Final AA Quantity	Final Qty	Final AA Quantity	Final AA Quantity
+Game	EKKN	Account Assignment in Purchasing Document	AA_FINAL_QTY_F	A	Final Account Assignment Quantity (Floating Point Number)	 	AA_FINAL_QTY_F	 	 	 	 	 	 	 	FLTP	000016	000016	000016	Final Account Assignment Quantity (Floating Point No.)	Final Qty	Final Qty (Fltg Pt)	Final AA Quantity (Floating Point No.)
+Game	EKKN	Account Assignment in Purchasing Document	AA_FINAL_REASON	A	Final Account Assignment Reason Code	 	AA_FINAL_REASON	CHAR02	 	T163RC	 	 	 	 	CHAR	000002	000002	000000	Final AA Reason	FAA Reason	Final AA Reason	Final AA Reason
+Game	EKKN	Account Assignment in Purchasing Document	ABLAD	A	Unloading Point	 	ABLAD	TEXT25	 	 	 	 	 	 	CHAR	000025	000025	000000	Unloading Point	Unload.pt.	Unloading Point	Unloading Point
+Game	EKKN	Account Assignment in Purchasing Document	AEDAT	A	Record Creation Date	 	ERDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Created On	On	Created On	Created On
+Game	EKKN	Account Assignment in Purchasing Document	ANLN1	A	Main Asset Number	 	ANLN1	ANLN1	 	ANLH	 	 	 	 	CHAR	000012	000012	000000	Asset	Asset	Asset	Asset
+Game	EKKN	Account Assignment in Purchasing Document	ANLN2	A	Asset Subnumber	 	ANLN2	ANLN2	 	ANLA	 	 	 	 	CHAR	000004	000004	000000	SNo.	Sub-number	Sub-number	Sub-number
+Game	EKKN	Account Assignment in Purchasing Document	APLZL	A	Internal counter	 	CIM_COUNT	CIM_COUNT	 	 	 	 	 	 	NUMC	000008	000008	000000	Counter	Counter	Counter	Counter
+Game	EKKN	Account Assignment in Purchasing Document	APLZL_ORD	A	General counter for order	 	CO_APLZL	CO_APLZL	 	 	 	 	 	 	NUMC	000008	000008	000000	 	Counter	Counter	Counter
+Game	EKKN	Account Assignment in Purchasing Document	AUFNR	A	Order Number	 	AUFNR	AUFNR	 	AUFK	 	 	 	 	CHAR	000012	000012	000000	Order	Order	Order	Order
+Game	EKKN	Account Assignment in Purchasing Document	AUFPL	A	Routing number of operations in the order	 	CO_AUFPL	AUFPL	 	 	 	 	 	 	NUMC	000010	000010	000000	Routing number for operations	Plan no.	Plan no.f.oper.	Opertn task list no.
+Game	EKKN	Account Assignment in Purchasing Document	AUFPL_ORD	A	Routing number of operations in the order	 	CO_AUFPL	AUFPL	 	 	 	 	 	 	NUMC	000010	000010	000000	Routing number for operations	Plan no.	Plan no.f.oper.	Opertn task list no.
+Game	EKKN	Account Assignment in Purchasing Document	BUDGET_PD	A	Budget Period	 	FM_BUDGET_PERIOD	FM_BUDGET_PERIOD	 	 	 	 	 	 	CHAR	000010	000010	000000	Budget Period	BP	Budget Period	Budget Period
+Game	EKKN	Account Assignment in Purchasing Document	DABRZ	A	Reference date for settlement	 	DABRBEZ	DDAT	 	 	 	 	 	 	DATS	000008	000008	000000	Ref date	Ref date	Reference date	Reference date
+Game	EKKN	Account Assignment in Purchasing Document	DATEOFSERVICE	A	Date of Service	 	VVBEACTDATE	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Date of Service	DOS	Date of Service	Date of Service
+Game	EKKN	Account Assignment in Purchasing Document	DIFFOPTRATE	A	Real Estate Option Rate	 	POPTSATZ	POPTSATZ	 	 	 	 	 	 	DEC	000009	000009	000006	Option %	Option Rte	Option Rate	Option Rate
+Game	EKKN	Account Assignment in Purchasing Document	DUMMY_INCL_EEW_COBL	A	Custom Fields: Dummy for Use in Extension Includes	 	CFD_DUMMY	 	 	 	 	 	 	 	CHAR	000001	000001	000000	Dummy	Dummy	Dummy	Dummy
+Game	EKKN	Account Assignment in Purchasing Document	EBELN	A	Purchasing Document Number	 	EBELN	EBELN	X	EKKO	X	 	 	 	CHAR	000010	000010	000000	Pur. Doc.	Pur. Doc.	Purchasing Doc.	Purchasing Document
+Game	EKKN	Account Assignment in Purchasing Document	EBELP	A	Item Number of Purchasing Document	 	EBELP	EBELP	X	EKPO	X	 	 	 	NUMC	000005	000005	000000	Item	Item	Item	Item
+Game	EKKN	Account Assignment in Purchasing Document	EGRUP	A	Equity group	 	JV_EGROUP	JV_EGROUP	 	 	 	 	 	 	CHAR	000003	000003	000000	EGr	Equity grp	Equity group	Equity group
+Game	EKKN	Account Assignment in Purchasing Document	EREKZ	A	Final Invoice Indicator	 	EREKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	FIn	Final Inv.	Final Invoice	Final Invoice
+Game	EKKN	Account Assignment in Purchasing Document	FIPOS	A	Commitment Item	 	FIPOS	FIPOS	 	FMFPO	 	 	 	 	CHAR	000014	000014	000000	Commitment itm	Cmmt item	Commitment item	Commitment item
+Game	EKKN	Account Assignment in Purchasing Document	FISTL	A	Funds Center	 	FISTL	FISTL	 	 	 	 	 	 	CHAR	000016	000016	000000	Funds Ctr	Funds Ctr	Funds Center	Funds Center
+Game	EKKN	Account Assignment in Purchasing Document	FKBER	A	Functional Area	 	FKBER	FKBER	 	 	 	 	 	 	CHAR	000016	000016	000000	Functional Area	Func. Area	Functional Area	Functional Area
+Game	EKKN	Account Assignment in Purchasing Document	FMFGUS_KEY	A	United States Federal Government Fields	 	FMFG_US_KEY	SYSUUID_22	 	 	 	 	 	 	CHAR	000022	000022	000000	US Government Fields	US Govt	US Govt	US Government Fields
+Game	EKKN	Account Assignment in Purchasing Document	FM_SPLIT_BATCH	A	Batch to group results from an PSM assignment distribution	 	FMSP_SPLIT_BATCH	NUMC3	 	 	 	 	 	 	NUMC	000003	000003	000000	Batch #	Batch #	Dist.Batch No.	Distbn Batch Number
+Game	EKKN	Account Assignment in Purchasing Document	FM_SPLIT_BEGRU	A	Authorization Group for PSM Account Assignment Distribution	 	FMSP_SPLIT_AUTG	FMSP_SPLIT_AUTG	 	 	 	 	 	 	CHAR	000004	000004	000000	Auth	AuthGroup	Auth.Group	Authorization Group
+Game	EKKN	Account Assignment in Purchasing Document	GEBER	A	Fund	 	BP_GEBER	BP_GEBER	 	 	 	 	 	 	CHAR	000010	000010	000000	Fund	Fund	Fund	Fund
+Game	EKKN	Account Assignment in Purchasing Document	GRANT_NBR	A	Grant	 	GM_GRANT_NBR	GM_GRANT_NBR	 	 	 	 	 	 	CHAR	000020	000020	000000	Grant	Grant	Grant	Grant
+Game	EKKN	Account Assignment in Purchasing Document	GSBER	A	Business Area	 	GSBER	GSBER	 	TGSB	 	 	 	 	CHAR	000004	000004	000000	BusA	Bus. Area	Business Area	Business Area
+Game	EKKN	Account Assignment in Purchasing Document	HASDIFFOPTRATE	A	Use Different Option Rate	 	VVREITUSEDIFFOPTRATE	BOOLE	 	 	 	 	 	 	CHAR	000001	000001	000000	Diff.OR	Diff.OR	Diff. Opt. Rate	Use Diff.Option Rate
+Game	EKKN	Account Assignment in Purchasing Document	IMKEY	A	Internal Key for Real Estate Object	 	IMKEY	IMKEY	 	 	 	 	 	 	CHAR	000008	000008	000000	REst Key	RE Key	Real Estate Key	Real Estate Key
+Game	EKKN	Account Assignment in Purchasing Document	KBLNR	A	Document Number for Earmarked Funds	 	KBLNR	KBLNR	 	 	 	 	 	 	CHAR	000010	000010	000000	Earm. Fnds	Earm. Fnds	Earmarked Funds	Earmarked Funds
+Game	EKKN	Account Assignment in Purchasing Document	KBLNR_CAB	A	Referenced Funds Precommitment	 	REFPRECOM	KBLNR	 	 	 	 	 	 	CHAR	000010	000010	000000	Precommt	Precommt	Precommitment	Funds Precommitment
+Game	EKKN	Account Assignment in Purchasing Document	KBLPOS	A	Earmarked Funds: Document Item	 	KBLPOS	KBLPOS	 	 	 	 	 	 	NUMC	000003	000003	000000	Itm	Doc. Item	Document Item	Document Item
+Game	EKKN	Account Assignment in Purchasing Document	KBLPOS_CAB	A	Item in Referenced Funds Precommitment	 	REFPREPOS	KBLPOS	 	 	 	 	 	 	NUMC	000003	000003	000000	Itm	Prcmmt Itm	Precommt Item	Funds Precommt Item
+Game	EKKN	Account Assignment in Purchasing Document	KFLAG	A	Change flag: Purchasing (currently not used)	 	EFLAG	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	 	 	 	 
+Game	EKKN	Account Assignment in Purchasing Document	KOKRS	A	Controlling Area	 	KOKRS	CACCD	 	TKA01	 	 	 	 	CHAR	000004	000004	000000	COAr	CO Area	CO Area	Controlling Area
+Game	EKKN	Account Assignment in Purchasing Document	KOSTL	A	Cost Center	 	KOSTL	KOSTL	 	CSKS	 	 	 	 	CHAR	000010	000010	000000	Cost Ctr	Cost Ctr	Cost Center	Cost Center
+Game	EKKN	Account Assignment in Purchasing Document	KSTRG	A	Cost Object	 	KSTRG	KSTRG	 	 	 	 	 	 	CHAR	000012	000012	000000	CostObject	CostObject	Cost Object	Cost Object
+Game	EKKN	Account Assignment in Purchasing Document	KZBRB	A	Gross requirements indicator	 	KZBRB	CHAR1	 	 	 	 	 	 	CHAR	000001	000001	000000	R	Gross reqs	Gross reqmts	Gross reqmts ind.
+Game	EKKN	Account Assignment in Purchasing Document	LOEKZ	A	Deletion Indicator: Purchasing Document Account Assignment	 	KLOEK	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	D	Del. Ind.	Deletion Ind.	Deletion Indicator
+Game	EKKN	Account Assignment in Purchasing Document	LSTAR	A	Activity Type	 	LSTAR	LSTAR	 	CSLA	 	 	 	 	CHAR	000006	000006	000000	ActTyp	Acty Type	Activity Type	Activity Type
+Game	EKKN	Account Assignment in Purchasing Document	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Game	EKKN	Account Assignment in Purchasing Document	MENGE	A	Quantity	 	MENGE_D	MENG13	 	 	 	 	EKPO	MEINS	QUAN	000013	000013	000003	Quantity	Quantity	Quantity	Quantity
+Game	EKKN	Account Assignment in Purchasing Document	MENGE_F	A	Quantity (Floating Point Number - Internal Field)	 	MENGE_F	 	 	 	 	 	 	 	FLTP	000016	000016	000016	Qty (FP Number - Internal)	Quantity	Qty (FP Number)	Qty (FP Number - Internal)
+Game	EKKN	Account Assignment in Purchasing Document	MWSKZ	A	Tax on sales/purchases code	 	MWSKZ	MWSKZ	 	 	 	 	 	 	CHAR	000002	000002	000000	Tx	Tax Code	Tax Code	Tax Code
+Game	EKKN	Account Assignment in Purchasing Document	NAVNW	A	Non-deductible input tax	 	NAVNW	WERT7	 	 	 	 	EKKO	WAERS	CURR	000013	000013	000002	Non-deductible	 	Non-deductible	Non-deductible
+Game	EKKN	Account Assignment in Purchasing Document	NETWR	A	Net Order Value in PO Currency	 	BWERT	WERT7	 	 	 	 	EKKO	WAERS	CURR	000013	000013	000002	Net Value	Net Value	Net Value	Net Order Value
+Game	EKKN	Account Assignment in Purchasing Document	NOTAXCORR	A	Do Not Consider Item in Input Tax Correction	 	VVREITNOTAXCORR	BOOLE	 	 	 	 	 	 	CHAR	000001	000001	000000	Not Corr.	Not Corr.	Do Not Correct	Do Not Correct
+Game	EKKN	Account Assignment in Purchasing Document	NPLNR	A	Network Number for Account Assignment	 	NPLNR	AUFNR	 	AUFK	 	 	 	 	CHAR	000012	000012	000000	Network	Network	Network	Network
+Game	EKKN	Account Assignment in Purchasing Document	PAOBJNR	A	Profitability Segment Number (CO-PA)	 	RKEOBJNR	RKEOBJNR	 	 	 	 	 	 	CHAR	000010	000010	000000	Prof. Seg.	Prof.Segmt	Profit. segment	Profitab. Segmt No.
+Game	EKKN	Account Assignment in Purchasing Document	PRCTR	A	Profit Center	 	PRCTR	PRCTR	 	 	 	 	 	 	CHAR	000010	000010	000000	Profit Ctr	Profit Ctr	Profit Center	Profit Center
+Game	EKKN	Account Assignment in Purchasing Document	PROJN	A	Old: Project number : No longer used --> PS_POSNR	 	PROJN	PROJN	 	 	 	 	 	 	CHAR	000016	000016	000000	not in use	not in use	not in use	not in use
+Game	EKKN	Account Assignment in Purchasing Document	PRZNR	A	Business Process	 	CO_PRZNR	CO_PRZNR	 	CBPR	 	 	 	 	CHAR	000012	000012	000000	Bus. Process	Bus. Proc.	Business Process	Business Process
+Game	EKKN	Account Assignment in Purchasing Document	PS_PSP_PNR	A	Work Breakdown Structure Element (WBS Element)	 	PS_PSP_PNR	PS_POSNR	 	PRPS	 	 	 	 	NUMC	000008	000008	000000	WBS Element	WBS Elem.	WBS Element	WBS Element
+Game	EKKN	Account Assignment in Purchasing Document	RECID	A	Recovery Indicator	 	JV_RECIND	JV_RECIND	 	 	 	 	 	 	CHAR	000002	000002	000000	RI	Rcvry Ind.	Recovery Ind.	Recovery Indicator
+Game	EKKN	Account Assignment in Purchasing Document	SAKTO	A	G/L Account Number	 	SAKNR	SAKNR	 	SKA1	 	 	 	 	CHAR	000010	000010	000000	G/L Acct	G/L Acct	G/L Account	G/L Account
+Game	EKKN	Account Assignment in Purchasing Document	SERVICE_DOC_ID	A	Service Document ID	 	FCO_SRVDOC_ID	CRM_OBJECT_ID	 	 	 	 	 	 	CHAR	000010	000010	000000	Service Document	ServiceDoc	Service Document	Service Document
+Game	EKKN	Account Assignment in Purchasing Document	SERVICE_DOC_ITEM_ID	A	Service Document Item ID	 	FCO_SRVDOC_ITEM_ID	FCO_SRVDOC_ITEM_ID	 	 	 	 	 	 	NUMC	000006	000006	000000	Service Document Item	SrvDocItem	Service Doc. Item	Service Document Item
+Game	EKKN	Account Assignment in Purchasing Document	SERVICE_DOC_TYPE	A	Service Document Type	 	FCO_SRVDOC_TYPE	CRM_PROCESS_TYPE	 	 	 	 	 	 	CHAR	000004	000004	000000	Service Document Type	SrvDocType	Service Doc. Type	Service Document Type
+Game	EKKN	Account Assignment in Purchasing Document	TCOBJNR	A	Object number	 	J_OBJNR	J_OBJNR	 	 	 	 	 	 	CHAR	000022	000022	000000	Object number	Obj. no.	Object number	Object number
+Game	EKKN	Account Assignment in Purchasing Document	TXJCD	A	Tax Jurisdiction	 	TXJCD	TXJCD	 	 	 	 	 	 	CHAR	000015	000015	000000	Tax Jur.	Tax Jur.	Tax Jur.	Tax Jurisdiction
+Game	EKKN	Account Assignment in Purchasing Document	VBELN	A	Sales and Distribution Document Number	 	VBELN_CO	VBELN	 	 	 	 	 	 	CHAR	000010	000010	000000	Document	SD Doc.	SD Document	SD Document
+Game	EKKN	Account Assignment in Purchasing Document	VBELP	A	Sales Document Item	 	POSNR_CO	POSNR	 	 	 	 	 	 	NUMC	000006	000006	000000	Item	Item	Item	Item
+Game	EKKN	Account Assignment in Purchasing Document	VETEN	A	Schedule Line Number	 	ETENR	ETENR	 	VBEP	 	 	 	 	NUMC	000004	000004	000000	SLNo	Sched.Line	Schedule Line	Schedule Line Number
+Game	EKKN	Account Assignment in Purchasing Document	VNAME	A	Joint venture	 	JV_NAME	JV_NAME	 	 	 	 	 	 	CHAR	000006	000006	000000	JV	Venture	Joint venture	Joint venture
+Game	EKKN	Account Assignment in Purchasing Document	VPROZ	A	Distribution percentage in the case of multiple acct assgt	 	VPROZ	VPROZ	 	 	 	 	 	 	DEC	000003	000003	000001	Percent	Distrib.	Distribution	Distribution (%)
+Game	EKKN	Account Assignment in Purchasing Document	VPTNR	A	Partner account number	 	JV_PART	KUNNR	 	KNA1	 	 	 	 	CHAR	000010	000010	000000	Partner	Partner	Partner	Partner
+Game	EKKN	Account Assignment in Purchasing Document	WEMPF	A	Goods Recipient	 	WEMPF	WEMPF	 	 	 	 	 	 	CHAR	000012	000012	000000	Recipient	Recipient	Recipient	Goods Recipient
+Game	EKKN	Account Assignment in Purchasing Document	XBAUF	A	Post To Order	 	XBAUF	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Ord	Order	To order	Post to order
+Game	EKKN	Account Assignment in Purchasing Document	XBKST	A	Posting to cost center?	 	XBKST	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	 	 	Posting to cost cent	 
+Game	EKKN	Account Assignment in Purchasing Document	XBPRO	A	Post to project	 	XBPRO	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Prj	Project	To project	Post to project
+Game	EKKN	Account Assignment in Purchasing Document	ZEKKN	A	Sequential Number of Account Assignment	 	DZEKKN	NUM02	X	 	X	 	 	 	NUMC	000002	000002	000000	SAA	SqNoAccAss	Account Assgmt No.	Seq. No. of Account Assgt
+Game	EKKN	Account Assignment in Purchasing Document	_DATAAGING	A	Data Filter Value for Data Aging	 	DATA_TEMPERATURE	DATA_TEMPERATURE	 	 	 	 	 	 	DATS	000008	000008	000000	Data Aging Filter	Data Aging	Data Aging	Data Aging Filter

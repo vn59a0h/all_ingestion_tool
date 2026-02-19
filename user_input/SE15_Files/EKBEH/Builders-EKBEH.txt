@@ -1,0 +1,92 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Builders	EKBEH	Removed PO History Records	.INCLU--AP	A		ZBTW_EKBEDATA	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EKBEH	Removed PO History Records	.INCLU--AP	A		ZZEXTRA_EKBEH	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EKBEH	Removed PO History Records	.INCLU--AP	A		WRF_EKBEH_APPEND	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EKBEH	Removed PO History Records	.INCLU--AP	A		/SAPNEA/J_SC_EKBEH1	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EKBEH	Removed PO History Records	.INCLUDE	A		EKBEDATA	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EKBEH	Removed PO History Records	.INCLUDE	A		ZBTW_MATDOC	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EKBEH	Removed PO History Records	.INCLUDE	A		RETURN_DELIVERY_EKBE	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EKBEH	Removed PO History Records	AREWB	A	Clearing Value on GR/IR Account in PO Currency	 	AREWB	WERT7	 	 	 	 	EKKO	WAERS	CURR	000013	000013	000002	GR/IR clearing value in FC	GR/IR clr.	GR/IR clr.value	GR/IR clearing value in FC
+Builders	EKBEH	Removed PO History Records	AREWR	A	GR/IR account clearing value in local currency	 	AREWR	WERT7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	GR/IR clearing value in LC	GR/IR clr.	GR/IR clr.value	GR/IR clearing value in local currency
+Builders	EKBEH	Removed PO History Records	AREWR_POP	A	GR/IR account clearing value in local currency	 	AREWR	WERT7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	GR/IR clearing value in LC	GR/IR clr.	GR/IR clr.value	GR/IR clearing value in local currency
+Builders	EKBEH	Removed PO History Records	AREWW	A	Clearing value on GR/IR clearing account (transac. currency)	 	AREWW	WERT7	 	 	 	 	EKBEH	WAERS	CURR	000013	000013	000002	GR/IR clearing value in FC	GR/IR clr.	GR/IR clr.value	GR/IR clearing value in FC
+Builders	EKBEH	Removed PO History Records	BAMNG	A	Quantity	 	MENGE_D	MENG13	 	 	 	 	EKPO	LMEIN	QUAN	000013	000013	000003	Quantity	Quantity	Quantity	Quantity
+Builders	EKBEH	Removed PO History Records	BEKKN	A	Number of PO Account Assignment	 	BEKKN	NUM02	 	 	 	 	 	 	NUMC	000002	000002	000000	SAA	SeqNo.POAA	SeqNo.PO AccAss	Seq. No. of PO Acc. Assignment
+Builders	EKBEH	Removed PO History Records	BELNR	A	Number of Article Document	 	MBLNR	BELNR	X	 	X	 	 	 	CHAR	000010	000010	000000	Art. Doc.	Art. Doc.	Article Doc.	Article Document
+Builders	EKBEH	Removed PO History Records	BEWTP	A	Purchase Order History Category	 	BEWTP	BEWTP	 	T163B	 	 	 	 	CHAR	000001	000001	000000	HCt	Hist. Cat.	PO History Cat.	PO History Category
+Builders	EKBEH	Removed PO History Records	BLDAT	A	Document Date in Document	 	BLDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Doc. Date	Doc. Date	Document Date	Document Date
+Builders	EKBEH	Removed PO History Records	BPMNG	A	Quantity in purchase order price unit	 	MENGE_BPR	MENG13	 	 	 	 	EKPO	BPRME	QUAN	000013	000013	000003	Quantity in OPUn	Qty. OPUn	Qty. in OPUn	Quantity in OPUn
+Builders	EKBEH	Removed PO History Records	BPMNG_POP	A	Quantity in purchase order price unit	 	MENGE_BPR	MENG13	 	 	 	 	EKPO	BPRME	QUAN	000013	000013	000003	Quantity in OPUn	Qty. OPUn	Qty. in OPUn	Quantity in OPUn
+Builders	EKBEH	Removed PO History Records	BPWEB	A	Quantity in Valuated GR Blocked Stock in Order Price Unit	 	BPWEB	MENG13	 	 	 	 	EKPO	BPRME	QUAN	000013	000013	000003	Val. GR BlStock OPUn	Val. GR BS	Val. GR BS OPUn	Valuated GR Blocked Stock in OPUn
+Builders	EKBEH	Removed PO History Records	BPWES	A	Quantity in GR blocked stock in order price unit	 	BPWES	MENG13	 	 	 	 	EKPO	BPRME	QUAN	000013	000013	000003	GR bl.st.OPUn	GR blocked	GR blocked stck	GR blocked stck.OPUn
+Builders	EKBEH	Removed PO History Records	BUDAT	A	Posting Date in the Document	 	BUDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Pstng Date	Pstng Date	Posting Date	Posting Date
+Builders	EKBEH	Removed PO History Records	BUZEI	A	Item in Article Document	 	MBLPO	MBLPO	X	 	X	 	 	 	NUMC	000004	000004	000000	Item	Item	Art. Doc.Item	Article Doc.Item
+Builders	EKBEH	Removed PO History Records	BWART	A	Movement Type (Inventory Management)	 	BWART	BWART	 	T156	 	 	 	 	CHAR	000003	000003	000000	MvT	Mvmt Type	Movement Type	Movement Type
+Builders	EKBEH	Removed PO History Records	BWTAR	A		 	BWTAR_D	BWTAR	 	T149D	 	 	 	 	CHAR	000010	000010	000000				
+Builders	EKBEH	Removed PO History Records	CHARG	A	Batch Number	 	CHARG_D	CHARG	 	*	 	 	 	 	CHAR	000010	000010	000000	Batch	Batch	Batch	Batch
+Builders	EKBEH	Removed PO History Records	CPUDT	A	Day On Which Accounting Document Was Entered	 	CPUDT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Entry Dte	Entered	Entered on	Entry Date
+Builders	EKBEH	Removed PO History Records	CPUTM	A	Time of Entry	 	CPUTM	UZEIT	 	 	 	 	 	 	TIMS	000006	000006	000000	Time	Time	Entered at	Time of Entry
+Builders	EKBEH	Removed PO History Records	DMBTR	A	Amount in Local Currency	 	DMBTR	WERT7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	Amount in LC	Amount LC	Amount in LC	Amount in LC
+Builders	EKBEH	Removed PO History Records	DMBTR_POP	A	Amount in Local Currency	 	DMBTR	WERT7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	Amount in LC	Amount LC	Amount in LC	Amount in LC
+Builders	EKBEH	Removed PO History Records	EBELN	A	Purchasing Document Number	 	EBELN	EBELN	X	*	X	 	 	 	CHAR	000010	000010	000000	Purch.Doc.	Purch.Doc.	Purchasing Doc.	Purchasing Document
+Builders	EKBEH	Removed PO History Records	EBELP	A	Item Number of Purchasing Document	 	EBELP	EBELP	X	*	X	 	 	 	NUMC	000005	000005	000000	Item	Item	Item	Item
+Builders	EKBEH	Removed PO History Records	ELIKZ	A	"""Delivery Completed"" Indicator"	 	ELIKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	DCI	Del. Cmpl.	Deliv. Compl.	Delivery Completed
+Builders	EKBEH	Removed PO History Records	EMATN	A	Article Number	 	EMATNR	MATNR	 	MARA	 	 	 	 	CHAR	000018	000018	000000	Article	Article	Article	Article
+Builders	EKBEH	Removed PO History Records	ERNAM	A	Name of Person who Created the Object	 	ERNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Created by	Created	Created by	Created by
+Builders	EKBEH	Removed PO History Records	ETENS	A	Sequential Number of Vendor Confirmation	 	ETENS	NUM04	 	 	 	 	 	 	NUMC	000004	000004	000000	SeqNo	Seq. No.	Sequential No.	Sequential Number
+Builders	EKBEH	Removed PO History Records	ET_UPD	A	Procedure for Updating the Schedule Line Quantity	 	ET_UPD1	ET_UPD1	 	 	 	 	 	 	CHAR	000001	000001	000000	Procedure for Updating the Schedule Line Quantity	SU	SLPU	SLQUpd.
+Builders	EKBEH	Removed PO History Records	EVERE	A	Compliance with Shipping Instructions	 	EVERE	EVERE	 	T027C	 	 	 	 	CHAR	000002	000002	000000	Comp	Compliance	Compliance	Compliance with Shipping Instr.
+Builders	EKBEH	Removed PO History Records	GJAHR	A	Article Document Year	 	MJAHR	GJAHR	X	 	X	 	 	 	NUMC	000004	000004	000000	ArtYr	Art. Year	Art. Doc. Year	Article Doc. Year
+Builders	EKBEH	Removed PO History Records	GRUND	A	Reason for Movement	 	MB_GRBEW	MB_GRBEW	 	T157D	 	 	 	 	NUMC	000004	000004	000000	Reas.	Reason	Reason for Mvmt	Reason for Movement
+Builders	EKBEH	Removed PO History Records	HSWAE	A	Local currency key	 	HSWAE	WAERS	 	TCURC	 	 	 	 	CUKY	000005	000005	000000	L.cur	Local cur.	Local currency	Local currency
+Builders	EKBEH	Removed PO History Records	INTROW	A	Line Number of Service	 	INTROW_EKBE	INTROW	 	 	 	 	 	 	NUMC	000010	000010	000000	Service line	Line	Service line	Service line
+Builders	EKBEH	Removed PO History Records	INV_ITEM_ORIGIN	A	Origin of an Invoice Item	 	INV_ITM_ORIGIN	INV_ITM_ORIGIN	 	 	 	 	 	 	CHAR	000001	000001	000000	Origin of an Invoice Item	Origin	Item Origin	Origin of an Invoice Item
+Builders	EKBEH	Removed PO History Records	J_SC_DIE_COMP_F	A	Depreciation completion flag	 	/SAPNEA/J_SC_DIE_COMP_F	/SAPNEA/J_SC_DIE_COMP_F	 	 	 	 	 	 	CHAR	000001	000001	000000	 	Comp flag	Die complete flag	Die complete flag
+Builders	EKBEH	Removed PO History Records	KNUMV	A	Number of the document condition	 	KNUMV	KNUMV	 	 	 	 	 	 	CHAR	000010	000010	000000	Doc.cond.	Doc.cond.	Doc. condition	Doc. condition no.
+Builders	EKBEH	Removed PO History Records	KUDIF	A	Exchange Rate Difference Amount	 	KUDIF	WERT7	 	 	 	 	EKBEH	WAERS	CURR	000013	000013	000002	Exch.Rate Diff. Amt	E/R Diff.	Exch.Rate Diff.	Exch. Rate Diff. Amt
+Builders	EKBEH	Removed PO History Records	LEMIN	A	Returns Indicator	 	SRVRET	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	SR	SRVRet	SRV Returns Ind.	SRV Returns Indicator
+Builders	EKBEH	Removed PO History Records	LFBNR	A	Document No. of a Reference Document	 	LFBNR	BELNR	 	 	 	 	 	 	CHAR	000010	000010	000000	Ref. Doc.	Ref. Doc.	Reference Doc.	Reference Document
+Builders	EKBEH	Removed PO History Records	LFGJA	A	Fiscal Year of a Reference Document	 	LFBJA	GJAHR	 	 	 	 	 	 	NUMC	000004	000004	000000	FYrRef	FiscYrRefD	Fisc.yr.ref.doc	Fisc. Year Ref. Doc.
+Builders	EKBEH	Removed PO History Records	LFPOS	A	Item of a Reference Document	 	LFPOS	MBLPO	 	 	 	 	 	 	NUMC	000004	000004	000000	RfIt	Item	Ref. Doc. Item	Reference Doc. Item
+Builders	EKBEH	Removed PO History Records	LSMEH	A	Unit of Measure From Delivery Note	 	LSMEH	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	DNUn	Del.NoteUn	Del. Note Unit	Delivery Note Unit
+Builders	EKBEH	Removed PO History Records	LSMNG	A	Quantity in Unit of Measure from Delivery Note	 	LSMNG	MENG13	 	 	 	 	EKBEH	LSMEH	QUAN	000013	000013	000003	DNQty	DN Qty	Del. Note Qty	Del. Note Quantity
+Builders	EKBEH	Removed PO History Records	MANDT	A	Client	 	MANDT	MANDT	X	*	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Builders	EKBEH	Removed PO History Records	MATNR	A	Article Number	 	MATNR	MATNR	 	MARA	 	 	 	 	CHAR	000018	000018	000000	Article	Article	Article	Article
+Builders	EKBEH	Removed PO History Records	MENGE	A	Quantity	 	MENGE_D	MENG13	 	 	 	 	EKPO	MEINS	QUAN	000013	000013	000003	Quantity	Quantity	Quantity	Quantity
+Builders	EKBEH	Removed PO History Records	MENGE_POP	A	Quantity	 	MENGE_D	MENG13	 	 	 	 	EKPO	MEINS	QUAN	000013	000013	000003	Quantity	Quantity	Quantity	Quantity
+Builders	EKBEH	Removed PO History Records	MWSKZ	A	Tax on sales/purchases code	 	MWSKZ	MWSKZ	 	*	 	 	 	 	CHAR	000002	000002	000000	Tx	Tax code	Tax code	Tax code
+Builders	EKBEH	Removed PO History Records	PACKNO	A	Package Number of Service	 	PACKNO_EKBE	PACKNO	 	*	 	 	 	 	NUMC	000010	000010	000000	Package No.	Number	Package Number	Package Number
+Builders	EKBEH	Removed PO History Records	REEWR	A	Invoice Value Entered (in Local Currency)	 	REEWR	WRTV7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	Invoice Value	Inv. Value	Invoice Value	Invoice Value
+Builders	EKBEH	Removed PO History Records	REFWR	A	Invoice value in foreign currency	 	REFWR	WRTV7	 	 	 	 	EKBEH	WAERS	CURR	000013	000013	000002	Inv.value in FC	Inv. value	Inv.value in FC	Invoice value in FC
+Builders	EKBEH	Removed PO History Records	RETAMTP_FC	A	Posted Retention Amount in Document Currency	 	RET_AMT_POST_FC	WERT7	 	 	 	 	EKBEH	WAERS	CURR	000013	000013	000002	Posted Retention in Document Currency	Retention	Retent. in Doc. Crcy	Posted Retention in Document Currency
+Builders	EKBEH	Removed PO History Records	RETAMTP_LC	A	Posted Security Retention Amount in Company Code Currency	 	RET_AMT_POST_LC	WERT7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	Posted Security Retention in CC Crcy	Retention	Retention in CC Crcy	Posted Security Retention in CC Crcy
+Builders	EKBEH	Removed PO History Records	RETAMT_FC	A	Retention Amount in Document Currency	 	RET_AMT_FC	WERT7	 	 	 	 	EKBEH	WAERS	CURR	000013	000013	000002	Retention in Document Currency	Retention	Retent. in Doc. Crcy	Retention in Document Currency
+Builders	EKBEH	Removed PO History Records	RETAMT_LC	A	Retention Amount in Company Code Currency	 	RET_AMT_LC	WERT7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	Retention in Company Code Currency	Retention	Retention in CC Crcy	Retention in Company Code Currency
+Builders	EKBEH	Removed PO History Records	REWRB	A	Invoice Amount in PO Currency	 	REWRB	WERT7	 	 	 	 	EKKO	WAERS	CURR	000013	000013	000002	FC invoice amnt	FC amount	FC invoice amnt	FC invoice amount
+Builders	EKBEH	Removed PO History Records	SAPRL	A	SAP Release	 	SAPRL	SAPRL	 	 	 	 	 	 	CHAR	000004	000004	000000	Rel.	Release	SAP Release	SAP Release
+Builders	EKBEH	Removed PO History Records	SGT_SCAT	A	Stock Segment	 	SGT_SCAT	SGT_SRCA	 	 	 	 	 	 	CHAR	000016	000016	000000	Stock Segment	Stk Seg.	Stock Segment	Stock Segment
+Builders	EKBEH	Removed PO History Records	SHKZG	A	Debit/Credit Indicator	 	SHKZG	SHKZG	 	 	 	 	 	 	CHAR	000001	000001	000000	D/C	D/C indic.	Debit/Credit	Debit/Credit Ind.
+Builders	EKBEH	Removed PO History Records	SRVPOS	A	Service number	 	SRVPOS	ASNUM	 	*	 	 	 	 	CHAR	000018	000018	000000	Service	Service	Service	Service
+Builders	EKBEH	Removed PO History Records	VBELN_ST	A	Delivery	 	VBELN_VL	VBELN	 	*	 	 	 	 	CHAR	000010	000010	000000	Delivery	Delivery	Delivery	Delivery
+Builders	EKBEH	Removed PO History Records	VBELP_ST	A	Delivery Item	 	POSNR_VL	POSNR	 	*	 	 	 	 	NUMC	000006	000006	000000	Item	Item	Item	Item
+Builders	EKBEH	Removed PO History Records	VGABE	A	"Transaction/event type, purchase order history"	 	VGABE	VGABE	X	 	X	 	 	 	CHAR	000001	000001	000000	Tr./ev.type	Transact.	Trans./ev. type	Trans./event type
+Builders	EKBEH	Removed PO History Records	WAERS	A	Currency Key	 	WAERS	WAERS	 	TCURC	 	 	 	 	CUKY	000005	000005	000000	Crcy	Currency	Currency	Currency
+Builders	EKBEH	Removed PO History Records	WEORA	A	Acceptance At Origin	 	WEORA	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	OA	Orig. Acc.	Origin Accept.	Origin Acceptance
+Builders	EKBEH	Removed PO History Records	WERKS	A	Site	 	WERKS_D	WERKS	 	T001W	 	 	 	 	CHAR	000004	000004	000000	Site	Site	Site	Site
+Builders	EKBEH	Removed PO History Records	WESBB	A	Valuated Goods Receipt Blocked Stock in Order Unit	 	WESBB	MENG13	 	 	 	 	EKPO	MEINS	QUAN	000013	000013	000003	Val. GR BlSt. OUn	Val.BS OUn	Val. GR BlStock OUn	Val. GR Blocked Stock in OUn
+Builders	EKBEH	Removed PO History Records	WESBS	A	Goods Receipt Blocked Stock in Order Unit	 	WESBS	MENG13	 	 	 	 	EKPO	MEINS	QUAN	000013	000013	000003	GR Bl.St. OUn	GR Bl. OUn	GR Bl.St. OUn	GR Blck.Stock in OUn
+Builders	EKBEH	Removed PO History Records	WKURS	A	Exchange Rate	 	WKURS	KURSP	 	 	 	 	 	 	DEC	000009	000009	000005	Exch. Rate	Exch. Rate	Exchange Rate	Exchange Rate
+Builders	EKBEH	Removed PO History Records	WRBTR	A	Amount in document currency	 	WRBTR	WERT7	 	 	 	 	EKBEH	WAERS	CURR	000013	000013	000002	Amount	Amount	Amount	Amount
+Builders	EKBEH	Removed PO History Records	WRBTR_POP	A	Amount in document currency	 	WRBTR	WERT7	 	 	 	 	EKBEH	WAERS	CURR	000013	000013	000002	Amount	Amount	Amount	Amount
+Builders	EKBEH	Removed PO History Records	WRF_CHARSTC1	A		 	WRF_CHARSTC1	WRF_CHARSTC	 	 	 	 	 	 	CHAR	000018	000018	000000				
+Builders	EKBEH	Removed PO History Records	WRF_CHARSTC2	A		 	WRF_CHARSTC2	WRF_CHARSTC	 	 	 	 	 	 	CHAR	000018	000018	000000				
+Builders	EKBEH	Removed PO History Records	WRF_CHARSTC3	A		 	WRF_CHARSTC3	WRF_CHARSTC	 	 	 	 	 	 	CHAR	000018	000018	000000				
+Builders	EKBEH	Removed PO History Records	XBLNR	A	Reference Document Number	 	XBLNR1	XBLNR1	 	 	 	 	 	 	CHAR	000016	000016	000000	Reference	Reference	Reference	Reference
+Builders	EKBEH	Removed PO History Records	XMACC	A	Multiple Account Assignment	 	XMACC	CHAR1	 	 	 	 	 	 	CHAR	000001	000001	000000	Multiple Account Assignment	Multi AA	Multi Acct Assgt	Multiple Acct Assignment
+Builders	EKBEH	Removed PO History Records	XUNPL	A	Unplanned Account Assignment from Invoice Verification	 	XUNPL	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	U	UAcctAss.	UAcctAssignment	Unplanned Acct Assgmt: Inv. Verification
+Builders	EKBEH	Removed PO History Records	XWOFF	A		 	XWOFF	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000				
+Builders	EKBEH	Removed PO History Records	XWSBR	A		 	XWSBR	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000				
+Builders	EKBEH	Removed PO History Records	ZEKKN	A	Sequential Number of Account Assignment	 	DZEKKN	NUM02	X	 	X	 	 	 	NUMC	000002	000002	000000	SAA	SqNoAccAss	Seq.No.Acc.Ass.	Seq. No. of Account Assgt
+Builders	EKBEH	Removed PO History Records	ZZPOSNR	A	Delivery Item	 	POSNR_VL	POSNR	 	*	 	 	 	 	NUMC	000006	000006	000000	Item	Item	Item	Item
+Builders	EKBEH	Removed PO History Records	ZZSACOST	A		 	YDMBTR	WERT7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002				
+Builders	EKBEH	Removed PO History Records	ZZVBELN	A	Delivery	 	VBELN_VL	VBELN	 	*	 	 	 	 	CHAR	000010	000010	000000	Delivery	Delivery	Delivery	Delivery

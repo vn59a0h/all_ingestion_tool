@@ -1,0 +1,17 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Makro	MBEWH	Article Valuation: History	.INCLUDE	A		EMBEWH	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	MBEWH	Article Valuation: History	BKLAS	A	Valuation Class	 	BKLAS	BKLAS	 	*	 	 	 	 	CHAR	000004	000004	000000	ValCl	Val. Class	Valuation Class	Valuation Class
+Makro	MBEWH	Article Valuation: History	BWKEY	A	Valuation Area	 	BWKEY	BWKEY	X	T001K	X	 	 	 	CHAR	000004	000004	000000	ValA	Val. Area	Valuation Area	Valuation Area
+Makro	MBEWH	Article Valuation: History	BWTAR	A	Valuation Type	 	BWTAR_D	BWTAR	X	 	X	 	 	 	CHAR	000010	000010	000000	Val. Type	Val. Type	Valuation Type	Valuation Type
+Makro	MBEWH	Article Valuation: History	LBKUM	A	Total Valuated Stock	 	LBKUM	MENG13V	 	 	 	 	MARA	MEINS	QUAN	000013	000013	000003	Total Stock	TotalStock	Total Stock	Total Stock
+Makro	MBEWH	Article Valuation: History	LFGJA	A	Fiscal Year of Current Period	 	LFGJA	GJAHR	X	 	X	 	 	 	NUMC	000004	000004	000000	Year	Year	Year cur.period	Year current period
+Makro	MBEWH	Article Valuation: History	LFMON	A	Current period (posting period)	 	LFMON	MONAT	X	 	X	 	 	 	NUMC	000002	000002	000000	Pe	Period	Current period	Current period
+Makro	MBEWH	Article Valuation: History	MANDT	A	Client	 	MANDT	MANDT	X	 	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Makro	MBEWH	Article Valuation: History	MATNR	A	Article Number	 	MATNR	MATNR	X	 	X	 	 	 	CHAR	000018	000018	000000	Article	Article	Article	Article
+Makro	MBEWH	Article Valuation: History	PEINH	A	Price Unit	 	PEINH	PACK3	 	 	 	 	 	 	DEC	000005	000005	000000	per	/	Price Unit	Price Unit
+Makro	MBEWH	Article Valuation: History	SALK3	A	Value of Total Valuated Stock	 	SALK3	WERT13N	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	Total Value	Total Val.	Total Value	Total Value
+Makro	MBEWH	Article Valuation: History	SALKV	A	Value based on moving average price (only with price ctrl S)	 	SALKV	WERT13N	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	Value/MA price	Value	Value/MA price	Value/mov. av. price
+Makro	MBEWH	Article Valuation: History	STPRS	A	Standard price	 	STPRS	WERT11V	 	 	 	 	T001	WAERS	CURR	000011	000011	000002	Standard price	Std price	Standard price	Standard price
+Makro	MBEWH	Article Valuation: History	VERPR	A	Moving Average Price/Periodic Unit Price	 	VERPR	WERT11V	 	 	 	 	T001	WAERS	CURR	000011	000011	000002	MovAvgPrice	MvAvgPrice	Moving price	Moving price
+Makro	MBEWH	Article Valuation: History	VKSAL	A	Value of Total Valuated Stock at Sales Price	 	VKSAL	WERT13N	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	Total value at SP	Tot.SP val	Total SP value	Total value at SP
+Makro	MBEWH	Article Valuation: History	VPRSV	A	Price control indicator	 	VPRSV	VPRSV	 	 	 	 	 	 	CHAR	000001	000001	000000	Pr.	Price ctrl	Price control	Price control
