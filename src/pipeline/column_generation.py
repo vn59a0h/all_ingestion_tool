@@ -76,8 +76,8 @@ def generate_dag_name(row: pd.Series) -> str:
         sap = row.get('SAP Table Name') or 'UNKNOWN'
         dl_table = f"{op_code}_{str(sap).upper()}"
     
-    # Build DAG name in ALL CAPS
-    dag_name = f"INTLDLDAT-SA{op_code}-{load_abbrev}-{schema}-{dl_table}.PY".upper()
+    # Build DAG name in ALL CAPS (except .py extension which is lowercase)
+    dag_name = f"INTLDLDAT-SA{op_code}-{load_abbrev}-{schema}-{dl_table}.py".upper()
     return dag_name
 
 
