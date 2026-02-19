@@ -63,7 +63,7 @@ def create_bucket(target_schema_name, target_table_name, banner,
     op_company_code = get_op_company_code(banner)
     refresh_mode = get_refresh_mode(load_type)
     storage_uploader = get_service_account(sensitivity, environment, 'uploader')
-    storage_viewer = get_service_account(sensitivity, environment, 'viewer')
+    storage_viewer = get_service_account(sensitivity, environment, 'viewer') + ' | gcp-intl-cons-bq-sa-' + sensitivity + '-read'
     output_filename = get_output_filename(environment, sensitivity)
     
     # Prepare bucket row data
