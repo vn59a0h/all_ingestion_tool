@@ -33,7 +33,7 @@ HS_KEYWORDS = {
     'pin', 'otp', 'one_time_password', 'access_key', 'private_key',
     'authentication', 'auth_token', 'session_id', 'oauth', 'jwt',
     'encryption_key', 'cipher', 'salary', 'compensation',
-    'bonus', 'commission', 'bank_account', 'iban', 'swift'
+    'commission', 'bank_account', 'iban', 'swift'
 }
 
 # Keywords indicating SENSITIVE data
@@ -51,7 +51,7 @@ SE_KEYWORDS = {
     'manager', 'supervisor', 'employee_status', 'employment_status',
     'personal', 'private', 'internal', 'confidential', 'restricted',
     'medical', 'health', 'insurance', 'benefit', 'pension', 'retirement',
-    'tax', 'tax_id', 'registration', 'license', 'permit', 'routing'
+    'tax', 'tax_id', 'registration', 'license', 'permit', 'routing','bonus'
 }
 
 # Keywords indicating NON-SENSITIVE data

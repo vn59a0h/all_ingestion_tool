@@ -235,8 +235,8 @@ def initialize_nlp_tools(abbreviations_file='data/word_abbreviations.json'):
             
             # Database/SAP generic terms (non-meaningful for naming)
             'table', 'field', 'column', 'record', 'data', 'info', 'information',
-            'text', 'description', 'name', 'type', 'code', 'indicator', 'flag',
-            'value', 'number', 'id', 'key', 'master', 'detail', 'header',
+            'name', 'type', 'code', 'indicator', 'flag',
+            'value', 'number', 'id', 'key', 'master', 'detail',
             
             # Time-related generic terms
             'date', 'time', 'timestamp', 'period', 'year', 'month', 'day',
