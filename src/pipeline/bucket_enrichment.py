@@ -15,11 +15,18 @@ from typing import Optional, Dict, List, Tuple
 # ------------------------------------------------------------------ helpers ---
 
 def _find_all_bucket_info(search_dir: str) -> List[Path]:
-    """Return every FinalBucketInfo.csv found under *search_dir*."""
+    """Return every bucket-output CSV found under *search_dir*.
+
+    Matches the naming convention ``{env}-{sensitivity}-output.csv``
+    (e.g. ``prod-se-output.csv``) as well as the legacy name
+    ``FinalBucketInfo.csv`` for backward compatibility.
+    """
     base = Path(search_dir)
     if not base.exists():
         return []
-    return sorted(base.glob('**/FinalBucketInfo.csv'))
+    # New naming: *-output.csv  |  Legacy: FinalBucketInfo.csv
+    matches = set(base.glob('**/*-output.csv')) | set(base.glob('**/FinalBucketInfo.csv'))
+    return sorted(matches)
 
 
 def _detect_separator(path: Path) -> str:
@@ -30,12 +37,12 @@ def _detect_separator(path: Path) -> str:
 
 
 def _parse_standard_csv(path: Path) -> pd.DataFrame:
-    """Parse a normal comma-separated FinalBucketInfo.csv (dev format)."""
+    """Parse a normal comma-separated bucket output CSV (dev format)."""
     return pd.read_csv(path)
 
 
 def _parse_tsv_multiline(path: Path) -> pd.DataFrame:
-    """Parse the tab-separated FinalBucketInfo.csv whose ``labels`` column
+    """Parse the tab-separated bucket output CSV whose ``labels`` column
     spans multiple lines (prod format).
 
     Strategy:
@@ -130,7 +137,7 @@ def _parse_tsv_multiline(path: Path) -> pd.DataFrame:
 
 
 def _parse_bucket_info(path: Path) -> pd.DataFrame:
-    """Auto-detect format and parse a FinalBucketInfo.csv."""
+    """Auto-detect format and parse a bucket output CSV."""
     sep = _detect_separator(path)
     if sep == '\t':
         return _parse_tsv_multiline(path)
@@ -140,7 +147,7 @@ def _parse_bucket_info(path: Path) -> pd.DataFrame:
 # -------------------------------------------------------------- public API ---
 
 def attach_bucket_info(df: pd.DataFrame, bucket_info_path: Optional[str] = None, search_dir: str = 'output/Final_Output/bucket', environment: str = 'dev') -> pd.DataFrame:
-    """Attach bucket_name to *df* using the FinalBucketInfo.csv that matches
+    """Attach bucket_name to *df* using the bucket output CSV that matches
     the requested *environment* ('dev' or 'prod').  If a specific
     *bucket_info_path* is given it is used directly.
     """
