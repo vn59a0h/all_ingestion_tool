@@ -1,0 +1,45 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	.INCLUDE	A		EKBZDATA	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	AREWB	A	Clearing Value on GR/IR Account in PO Currency	 	AREWB	WERT7	 	 	 	 	EKKO	WAERS	CURR	000013	000013	000002	GR/IR clearing value in FC	GR/IR clr.	GR/IR clr.value	GR/IR clearing value in FC
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	AREWR	A	GR/IR account clearing value in local currency	 	AREWR	WERT7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	GR/IR clearing value in LC	GR/IR clr.	GR/IR clr.value	GR/IR clearing value in local currency
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	AREWR_POP	A	GR/IR account clearing value in local currency	 	AREWR	WERT7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	GR/IR clearing value in LC	GR/IR clr.	GR/IR clr.value	GR/IR clearing value in local currency
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	AREWW	A	Clearing value on GR/IR clearing account (transac. currency)	 	AREWW	WERT7	 	 	 	 	EKBZ	WAERS	CURR	000013	000013	000002	GR/IR clearing value in FC	GR/IR clr.	GR/IR clr.value	GR/IR clearing value in FC
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	BELNR	A	Accounting Document Number	 	BELNR_D	BELNR	X	 	X	 	 	 	CHAR	000010	000010	000000	DocumentNo	DocumentNo	Document Number	Document Number
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	BEWTP	A	Purchase Order History Category	 	BEWTP	BEWTP	 	*	 	 	 	 	CHAR	000001	000001	000000	HCt	Hist. Cat.	PO History Cat.	PO History Category
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	BPMNG	A	Quantity in Purchase Order Price Unit	 	BPMNG	MENG13	 	 	 	 	EKPO	BPRME	QUAN	000013	000013	000003	Qty in OPUn	Qty OPUn	Qty in OPUn	Qty in OPUn
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	BPMNG_POP	A	Quantity in Purchase Order Price Unit	 	BPMNG	MENG13	 	 	 	 	EKPO	BPRME	QUAN	000013	000013	000003	Qty in OPUn	Qty OPUn	Qty in OPUn	Qty in OPUn
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	BUDAT	A	Posting Date in the Document	 	BUDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Pstng Date	Pstng Date	Posting Date	Posting Date
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	BUZEI	A	Item in Article Document	 	MBLPO	MBLPO	X	 	X	 	 	 	NUMC	000004	000004	000000	Item	Item	Art. Doc.Item	Article Doc.Item
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	BWTAR	A		 	BWTAR_D	BWTAR	 	*	 	 	 	 	CHAR	000010	000010	000000				
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	CPUDT	A	Day On Which Accounting Document Was Entered	 	CPUDT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Entry Dte	Entered	Entered on	Entry Date
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	CPUTM	A	Time of Entry	 	CPUTM	UZEIT	 	 	 	 	 	 	TIMS	000006	000006	000000	Time	Time	Entered at	Time of Entry
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	DMBTR	A	Amount in Local Currency	 	DMBTR	WERT7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	Amount in LC	Amount LC	Amount in LC	Amount in LC
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	DMBTR_POP	A	Amount in Local Currency	 	DMBTR	WERT7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	Amount in LC	Amount LC	Amount in LC	Amount in LC
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	EBELN	A	Purchasing Document Number	 	EBELN	EBELN	X	EKKO	X	 	 	 	CHAR	000010	000010	000000	Purch.Doc.	Purch.Doc.	Purchasing Doc.	Purchasing Document
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	EBELP	A	Item Number of Purchasing Document	 	EBELP	EBELP	X	EKPO	X	 	 	 	NUMC	000005	000005	000000	Item	Item	Item	Item
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	ERNAM	A	Name of Person who Created the Object	 	ERNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Created by	Created	Created by	Created by
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	FRBNR	A	Number of Bill of Lading at Time of Goods Receipt	 	FRBNR1	XBLNR1	 	 	 	 	 	 	CHAR	000016	000016	000000	Bill of Lading	B/Lading	Bill of Lading	Bill of Lading
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	GJAHR	A	Fiscal Year	 	GJAHR	GJAHR	X	 	X	 	 	 	NUMC	000004	000004	000000	Year	Fiscal Yr	Fiscal Year	Fiscal Year
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	HSWAE	A	Local currency key	 	HSWAE	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	L.cur	Local cur.	Local currency	Local currency
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	KSCHL	A	Condition Type	 	KSCHL	KSCHL	 	*	 	 	 	 	CHAR	000004	000004	000000	CTyp	Cond. Type	Condition Type	Condition Type
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	KUDIF	A	Exchange Rate Difference Amount	 	KUDIF	WERT7	 	 	 	 	EKBZ	WAERS	CURR	000013	000013	000002	Exch.Rate Diff. Amt	E/R Diff.	Exch.Rate Diff.	Exch. Rate Diff. Amt
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	LIFNR	A	Account Number of Vendor or Creditor	 	LIFNR	LIFNR	 	*	 	 	 	 	CHAR	000010	000010	000000	Vendor	Vendor	Vendor	Vendor
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	MENGE	A	Quantity	 	MENGE_D	MENG13	 	 	 	 	EKPO	MEINS	QUAN	000013	000013	000003	Quantity	Quantity	Quantity	Quantity
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	MENGE_POP	A	Quantity	 	MENGE_D	MENG13	 	 	 	 	EKPO	MEINS	QUAN	000013	000013	000003	Quantity	Quantity	Quantity	Quantity
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	REEWR	A	Invoice Value Entered (in Local Currency)	 	REEWR	WRTV7	 	 	 	 	T001	WAERS	CURR	000013	000013	000002	Invoice Value	Inv. Value	Invoice Value	Invoice Value
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	REFWR	A	Invoice value in foreign currency	 	REFWR	WRTV7	 	 	 	 	EKBZ	WAERS	CURR	000013	000013	000002	Inv.value in FC	Inv. value	Inv.value in FC	Invoice value in FC
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	REWRB	A	Invoice Amount in PO Currency	 	REWRB	WERT7	 	 	 	 	EKKO	WAERS	CURR	000013	000013	000002	FC invoice amnt	FC amount	FC invoice amnt	FC invoice amount
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	SAPRL	A	SAP Release	 	SAPRL	SAPRL	 	 	 	 	 	 	CHAR	000004	000004	000000	Rel.	Release	SAP Release	SAP Release
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	SHKKO	A	Debit/Credit Indicator	 	SHKZG	SHKZG	 	 	 	 	 	 	CHAR	000001	000001	000000	D/C	D/C indic.	Debit/Credit	Debit/Credit Ind.
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	SHKZG	A	Debit/Credit Indicator	 	SHKZG	SHKZG	 	 	 	 	 	 	CHAR	000001	000001	000000	D/C	D/C indic.	Debit/Credit	Debit/Credit Ind.
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	STUNR	A	Step number	 	STUNR	STUNR	X	*	X	 	 	 	NUMC	000003	000003	000000	Step	Step no.	Step number	Step number
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	VGABE	A	"Transaction/event type, purchase order history"	 	VGABE	VGABE	X	 	X	 	 	 	CHAR	000001	000001	000000	Tr./ev.type	Transact.	Trans./ev. type	Trans./event type
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	VNETW	A	Net value of condition (predefined externally)	 	VNETWR	WERT7	 	 	 	 	EKBZ	WAERS	CURR	000013	000013	000002	Net value	Net value	Net value	Net value
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	WAERS	A	Currency Key	 	WAERS	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	Crcy	Currency	Currency	Currency
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	WKURS	A	Exchange Rate	 	WKURS	KURSP	 	 	 	 	 	 	DEC	000009	000009	000005	Exch. Rate	Exch. Rate	Exchange Rate	Exchange Rate
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	WRBTR	A	Amount in document currency	 	WRBTR	WERT7	 	 	 	 	EKBZ	WAERS	CURR	000013	000013	000002	Amount	Amount	Amount	Amount
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	WRBTR_POP	A	Amount in document currency	 	WRBTR	WERT7	 	 	 	 	EKBZ	WAERS	CURR	000013	000013	000002	Amount	Amount	Amount	Amount
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	XBLNR	A	Reference Document Number	 	XBLNR1	XBLNR1	 	 	 	 	 	 	CHAR	000016	000016	000000	Reference	Reference	Reference	Reference
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	XMACC	A	Multiple Account Assignment	 	XMACC	CHAR1	 	 	 	 	 	 	CHAR	000001	000001	000000	Multiple Account Assignment	Multi AA	Multi Acct Assgt	Multiple Acct Assignment
+Builders	EKBZ	History per Purchasing Document: Delivery Costs	ZAEHK	A	Condition counter	 	DZAEHK	ZAEHK	X	 	X	 	 	 	NUMC	000002	000002	000000	Cntr	Counter	Counter	Counter

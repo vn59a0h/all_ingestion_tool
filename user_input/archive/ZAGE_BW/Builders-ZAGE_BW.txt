@@ -1,0 +1,36 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	AVECOST	A	Amount in Local Currency	 	DMBTR	WERT7	 	 	 	 	ZAGE_BW	WAERS	CURR	000013	000013	000002	Amount in LC	Amount LC	Amount in LC	Amount in LC
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	BSTGEO	A	Stock at cost	 	MCW_BSTGEO	WERTV10	 	 	 	 	ZAGE_BW	WAERS	CURR	000019	000019	000002	 	Stk cost	Stock at cost	Stock at cost
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	BSTMNG	A	Stock quantity in base unit of measure	 	MCW_BSTMNG	MENGV15_3	 	 	 	 	MSEG	MEINS	QUAN	000015	000015	000003	 	Stock qty	Stock quantity	Stock quantity
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	DEPT	A		 	ZDEPT	CHAR4	X	 	X	 	 	 	CHAR	000004	000004	000000				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	EXQTY	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	MANDT	A	Client	 	MANDT	MANDT	X	*	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	MATNR	A	Article Number	 	MATNR	MATNR	X	*	X	 	 	 	CHAR	000018	000018	000000	Article	Article	Article	Article
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	PERIOD	A	Period to analyze - posting period	 	SPBUP	MCPERIOD	X	 	X	 	 	 	NUMC	000006	000006	000000	Period	Period	Period	Period
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY0_1	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY0_3	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY10	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY10_12	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY11	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY12	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY13	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY13_18	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY14	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY15	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY16	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY17	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY18	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY19	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY19_24	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY1_2	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY20	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY21	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY22	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY23	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY24	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY25	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY2_3	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY4_6	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	QTY7_9	A		 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003				
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	WAERS	A	Currency Key	 	WAERS	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	Crcy	Currency	Currency	Currency
+Builders	ZAGE_BW	Aged Stock Provisions for parallel run	WERKS	A	Site	 	WERKS_D	WERKS	X	*	X	 	 	 	CHAR	000004	000004	000000	Site	Site	Site	Site

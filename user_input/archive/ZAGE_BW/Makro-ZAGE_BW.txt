@@ -1,0 +1,26 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	AVECOST	A	Amount in Local Currency	 	DMBTR	WERT7	 	 	 	 	MSEG	WAERS	CURR	000013	000013	000002	Amount in LC	Amount LC	Amount in LC	Amount in LC
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	BSTGEO	A	Stock at cost	 	MCW_BSTGEO	WERTV10	 	 	 	 	MSEG	WAERS	CURR	000019	000019	000002	 	Stk cost	Stock at cost	Stock at cost
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	BSTMNG	A	Stock quantity in base unit of measure	 	MCW_BSTMNG	MENGV15_3	 	 	 	 	MSEG	MEINS	QUAN	000015	000015	000003	 	Stock qty	Stock quantity	Stock quantity
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	DEPT	A	Department	 	ZDEPT	CHAR4	X	 	X	 	 	 	CHAR	000004	000004	000000	Department	Dept	Department	Department
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	EXQTY	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	MANDT	A	Client	 	MANDT	MANDT	X	*	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	MATNR	A	Article Number	 	MATNR	MATNR	X	*	X	 	 	 	CHAR	000018	000018	000000	Article	Article	Article	Article
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	MEINS	A	Base Unit of Measure	 	MEINS	MEINS	 	*	 	 	 	 	UNIT	000003	000003	000000	BUn	Unit	Base Unit	Base Unit of Measure
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	PERIOD	A	Period to analyze - posting period	 	SPBUP	MCPERIOD	X	 	X	 	 	 	NUMC	000006	000006	000000	Period	Period	Period	Period
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY0_1	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY0_3	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY10_11	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY10_12	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY11_12	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY13_18	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY19_24	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY1_2	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY25	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY2_3	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY4_6	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY7_8	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY7_9	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	QTY8_9	A	Quantity 13 with sign	 	ZMENGE	ZMENGE	 	 	 	 	MSEG	MEINS	QUAN	000013	000013	000003	Quantity 13 with sign	Quantity	Quantity 13 with sig	Quantity 13 with sign
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	WAERS	A	Currency Key	 	WAERS	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	Crcy	Currency	Currency	Currency
+Makro	ZAGE_BW	Aged Stock Provisions for parallel run	WERKS	A	Site	 	WERKS_D	WERKS	X	*	X	 	 	 	CHAR	000004	000004	000000	Site	Site	Site	Site
