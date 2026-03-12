@@ -1,0 +1,11 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Makro	A018		DATAB	A	Validity start date of the condition record	 	KODATAB	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Valid From	Valid From	Valid From	Valid From
+Makro	A018		DATBI	A	Validity end date of the condition record	 	KODATBI	DATUM	X	 	X	 	 	 	DATS	000008	000008	000000	Valid to	Valid to	Valid to	Valid to
+Makro	A018		EKORG	A	Purchasing Organization	 	EKORG	EKORG	X	T024E	 	 	 	 	CHAR	000004	000004	000000	POrg	Purch.Org.	Purchasing Org.	Purch. Organization
+Makro	A018		ESOKZ	A	Purchasing info record category	 	ESOKZ	ESOKZ	X	 	 	 	 	 	CHAR	000001	000001	000000	Cat	Infotype	Infotype	Info record category
+Makro	A018		KAPPL	A	Application	 	KAPPL	KAPPL	X	T681A	X	 	 	 	CHAR	000002	000002	000000	App	Applicat.	Application	Application
+Makro	A018		KNUMH	A	Condition record number	 	KNUMH	KNUMB	 	 	X	 	 	 	CHAR	000010	000010	000000	CondRecNo.	CondRecNo.	Cond.record no.	Condition record no.
+Makro	A018		KSCHL	A	Condition Type	 	KSCHA	KSCHL	X	T685	X	 	 	 	CHAR	000004	000004	000000	CnTy	Cond. Type	Condition Type	Condition Type
+Makro	A018		LIFNR	A	Vendor's account number	 	ELIFN	LIFNR	X	LFA1	 	 	 	 	CHAR	000010	000010	000000	Supplier	Supplier	Supplier	Supplier
+Makro	A018		MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Makro	A018		MATNR	A	Article Number	 	MATNR	MATNR	X	MARA	 	 	 	 	CHAR	000018	000018	000000	Article	Article	Article	Article

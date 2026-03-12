@@ -1,0 +1,62 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Makro	KONBBYH	Bonus Buys: Header	.INCLU--AP	A		ZZKONBBYH	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	KONBBYH	Bonus Buys: Header	.INCLU--AP	A		RDM_BBY_KONBBYH_APP	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	KONBBYH	Bonus Buys: Header	AKTNR	A	Promotion	 	WAKTION	WAKTION	 	*	 	 	 	 	CHAR	000010	000010	000000	Promotion	Promotion	Promotion	Promotion
+Makro	KONBBYH	Bonus Buys: Header	ARTDESC1	A	Article Description	 	ZARTDESC	TEXT100	 	 	 	 	 	 	CHAR	000100	000100	000000	Article Description 1	Art Desc 1	Article Description	Article Description 1
+Makro	KONBBYH	Bonus Buys: Header	BBYCURH	A	Bonus buy currency	 	RDM_BBY_CUR	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	BBCur	Bonus Curr	Bonus Buy Currency	Bonus Buy Currency
+Makro	KONBBYH	Bonus Buys: Header	BBYNR	A	Bonus buy	 	BBYNR	BBYNR	X	 	X	 	 	 	CHAR	000012	000012	000000	Bonus buy	Bonus buy	Bonus buy	Bonus buy
+Makro	KONBBYH	Bonus Buys: Header	BLOGO	A	Advertising Article Brand Logo	 	ZBLOGO	CHAR100	 	ZMK_ADV_BRA_MAST	 	 	 	 	CHAR	000100	000100	000000	Brand Logo	Brand Lo	Brand Logo	Brand Logo
+Makro	KONBBYH	Bonus Buys: Header	BPROF	A	Bonus Buy: Bonus buy profile	 	RDM_BBY_BPROF	CHAR4	 	RDMT_BBY_PROF	 	 	 	 	CHAR	000004	000004	000000	BProf	BB Profile	Bonus buy  prof	Bonus buy profile
+Makro	KONBBYH	Bonus Buys: Header	BRAND	A	Long text - line width 72	 	CHAR72	CHAR72	 	 	 	 	 	 	CHAR	000072	000072	000000	 	 	 	 
+Makro	KONBBYH	Bonus Buys: Header	BRAND_ID	A	Brand	 	WRF_BRAND_ID	WRF_BRAND_ID	 	WRF_BRANDS	 	 	 	 	CHAR	000004	000004	000000	Brand	Brand	Brand	Brand
+Makro	KONBBYH	Bonus Buys: Header	BUYCON	A	"Link Category Line Items of ""Buy"" Side"	 	RDM_BBY_BUYCON	RDM_BBY_BGCON	 	 	 	 	 	 	CHAR	000001	000001	000000	Link Category for Bonus Buy Items	Link Cat.	Link Category	Link Category Bonus Buy
+Makro	KONBBYH	Bonus Buys: Header	BUY_PRQCUR	A	Prerequisite Currency	 	RDM_BBY_PRQCUR	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	Curr	Currency	Currency	Prerequisite Currency
+Makro	KONBBYH	Bonus Buys: Header	BUY_PRQVAL_MIN	A	Minimum Value	 	RDM_BBY_PRQVAL_MIN	RDM_BBY_PRQVAL	 	 	 	 	KONBBYH	BUY_PRQCUR	CURR	000015	000015	000002	Min.Value	Min.Value	Minimum Value	Minimum Value
+Makro	KONBBYH	Bonus Buys: Header	CATEG	A	Bonus buy category	 	BBYCATEG	BBYCATEG	 	 	 	 	 	 	CHAR	000001	000001	000000	BC	BBuy cat.	Bonus buy cat.	Bonus buy category
+Makro	KONBBYH	Bonus Buys: Header	CHDATE	A	Changed On	 	CHDATE	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Changed on	Changed on	Changed On	Changed On
+Makro	KONBBYH	Bonus Buys: Header	CHNAME	A	Name of Person Who Changed Object	 	AENAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Changed By	By	Changed By	Changed By
+Makro	KONBBYH	Bonus Buys: Header	CRAPPL	A	Bonus Buy: Application That Created the Bonus Buy	 	RDM_BBY_CRAPPL	RDM_BBY_CRAPPL	 	 	 	 	 	 	CHAR	000001	000001	000000	Application That Created the Bonus Buy	Crtg Appl.	Creating Applic.	Creating Application
+Makro	KONBBYH	Bonus Buys: Header	CRDATE	A	Created on	 	CRDATE	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Created on	Created on	Created on	Created on
+Makro	KONBBYH	Bonus Buys: Header	CRDOCN	A	Bonus Buy: Document That Created the Bonus Buy	 	RDM_BBY_CRDOCN	RDM_BBY_CRDOCN	 	 	 	 	 	 	CHAR	000010	000010	000000	Document That Created the Bonus Buy	Gen. Doc.	Generat. Doc.	Generating Document
+Makro	KONBBYH	Bonus Buys: Header	CRNAME	A	Name of Person Responsible for Creating the Object	 	ERNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Created By	Created	Created By	Created By
+Makro	KONBBYH	Bonus Buys: Header	DATAB	A	Valid-From Date	 	DATAB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid From	Valid From	Valid From	Valid From
+Makro	KONBBYH	Bonus Buys: Header	DATBI	A	Valid To Date	 	DATBI	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	to	to	Valid To	Valid To
+Makro	KONBBYH	Bonus Buys: Header	DIM	A	Dimensions	 	ZBD_DIM	TXLINE	 	 	 	 	 	 	CHAR	000072	000072	000000	Dimensions	Dimensions	Dimensions	Dimensions
+Makro	KONBBYH	Bonus Buys: Header	FAB1	A	Marketing Fab1	 	ZFAB1	ZZFAB	 	 	 	 	 	 	CHAR	000060	000060	000000	Marketing Fab1	Mkt Fab1	Marketing Fab1	Marketing Fab1
+Makro	KONBBYH	Bonus Buys: Header	FAB2	A	Marketing Fab1	 	ZFAB1	ZZFAB	 	 	 	 	 	 	CHAR	000060	000060	000000	Marketing Fab1	Mkt Fab1	Marketing Fab1	Marketing Fab1
+Makro	KONBBYH	Bonus Buys: Header	FAB3	A	Marketing Fab1	 	ZFAB1	ZZFAB	 	 	 	 	 	 	CHAR	000060	000060	000000	Marketing Fab1	Mkt Fab1	Marketing Fab1	Marketing Fab1
+Makro	KONBBYH	Bonus Buys: Header	FAB4	A	Marketing Fab1	 	ZFAB1	ZZFAB	 	 	 	 	 	 	CHAR	000060	000060	000000	Marketing Fab1	Mkt Fab1	Marketing Fab1	Marketing Fab1
+Makro	KONBBYH	Bonus Buys: Header	FAB5	A	Marketing Fab1	 	ZFAB1	ZZFAB	 	 	 	 	 	 	CHAR	000060	000060	000000	Marketing Fab1	Mkt Fab1	Marketing Fab1	Marketing Fab1
+Makro	KONBBYH	Bonus Buys: Header	FAB6	A	Marketing Fab1	 	ZFAB1	ZZFAB	 	 	 	 	 	 	CHAR	000060	000060	000000	Marketing Fab1	Mkt Fab1	Marketing Fab1	Marketing Fab1
+Makro	KONBBYH	Bonus Buys: Header	FAB7	A	Marketing Fab1	 	ZFAB1	ZZFAB	 	 	 	 	 	 	CHAR	000060	000060	000000	Marketing Fab1	Mkt Fab1	Marketing Fab1	Marketing Fab1
+Makro	KONBBYH	Bonus Buys: Header	GETCON	A	"Link Category for Line Items of ""Get"" Side"	 	RDM_BBY_GETCON	RDM_BBY_BGCON	 	 	 	 	 	 	CHAR	000001	000001	000000	Link Category for Bonus Buy Items	Link Cat.	Link Category	Link Category Bonus Buy
+Makro	KONBBYH	Bonus Buys: Header	LIMITNR	A	Bonus Buy - Limit Number	 	RDM_BBY_LIMITNR	DEC9	 	 	 	 	 	 	DEC	000009	000009	000000	LimitNr	LimitNr	Limit Number	Limit Number
+Makro	KONBBYH	Bonus Buys: Header	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Makro	KONBBYH	Bonus Buys: Header	MAXCOUNT	A	Indicates that condition is granted once only	 	BBYMAXCOUN	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	1	Once only	Once only	Once only
+Makro	KONBBYH	Bonus Buys: Header	NEWMAIN	A	"Bonus Buy: Flag for ""New Maintenance"""	 	RDM_BBY_NEWMAIN	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	New Main.	NewMain	New Mainten.	New Maintenance
+Makro	KONBBYH	Bonus Buys: Header	OFFER_ID	A	Offer ID for Promotion	 	WPM_OFFERID	WPM_OFFERID	 	 	 	 	 	 	CHAR	000036	000036	000000	Offer ID for Promotion	Offer ID	Offer ID	Offer ID
+Makro	KONBBYH	Bonus Buys: Header	POINT	A	Condition target type	 	BBYPT	BBYPT	 	 	 	 	 	 	CHAR	000001	000001	000000	CT	CondT type	Cond.targ. type	Conditon target type
+Makro	KONBBYH	Bonus Buys: Header	STATUS	A	Bonus Buy Status	 	RDM_BBY_STATUS	RDM_BBY_STATUS	 	 	 	 	 	 	CHAR	000001	000001	000000	Bonus Buy Status	BBStatus	Bonus Buy Status	Bonus Buy Status
+Makro	KONBBYH	Bonus Buys: Header	SYNCH_TO_PROMO	A	Synchronize Bonus Buy to Promotion	 	WPM_SYNCH_TO_PROMO	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Sync Bonus Buy Articles to Promotion	Sync	Sync to Promotion	Sync Bonus Buy Articles to Promotion
+Makro	KONBBYH	Bonus Buys: Header	TYPE	A	Bonus buy type	 	BBYTYPE	BBYTYPE	 	 	 	 	 	 	CHAR	000001	000001	000000	BT	BBuy type	Bonus buy type	Bonus buy type
+Makro	KONBBYH	Bonus Buys: Header	VAR1	A	Variant 1	 	ZBD_VAR1	TXLINE	 	 	 	 	 	 	CHAR	000072	000072	000000	Variant 1	Variant 1	Variant 1	Variant 1
+Makro	KONBBYH	Bonus Buys: Header	ZCOLOUR	A	Restrict to 18 characters	 	ZCHAR18	ZCHAR18	 	 	 	 	 	 	CHAR	000018	000018	000000	Restrict to 18 characters	18 Char	Restrict to 18 chara	Restrict to 18 characters
+Makro	KONBBYH	Bonus Buys: Header	ZFRAG_FLAV	A	Restrict to 18 characters	 	ZCHAR18	ZCHAR18	 	 	 	 	 	 	CHAR	000018	000018	000000	Restrict to 18 characters	18 Char	Restrict to 18 chara	Restrict to 18 characters
+Makro	KONBBYH	Bonus Buys: Header	ZM4L_TEXT1	A	BBY More for Less Text	 	ZM4L_TEXT	TEXT30	 	 	 	 	 	 	CHAR	000030	000030	000000	M4L TEXT	M4L TEXT	M4L TEXT	M4L TEXT
+Makro	KONBBYH	Bonus Buys: Header	ZM4L_TEXT2	A	BBY More for Less Text	 	ZM4L_TEXT	TEXT30	 	 	 	 	 	 	CHAR	000030	000030	000000	M4L TEXT	M4L TEXT	M4L TEXT	M4L TEXT
+Makro	KONBBYH	Bonus Buys: Header	ZM4L_TEXT3	A	BBY More for Less Text	 	ZM4L_TEXT	TEXT30	 	 	 	 	 	 	CHAR	000030	000030	000000	M4L TEXT	M4L TEXT	M4L TEXT	M4L TEXT
+Makro	KONBBYH	Bonus Buys: Header	ZMCARD_TEXT1	A	BBY mCard Text	 	ZMCARD_TEXT	TEXT40	 	 	 	 	 	 	CHAR	000040	000040	000000	mCard Text	mCard Text	mCard Text	mCard Text
+Makro	KONBBYH	Bonus Buys: Header	ZMCARD_TEXT2	A	BBY mCard Text	 	ZMCARD_TEXT	TEXT40	 	 	 	 	 	 	CHAR	000040	000040	000000	mCard Text	mCard Text	mCard Text	mCard Text
+Makro	KONBBYH	Bonus Buys: Header	ZMCARD_TEXT3	A	BBY mCard Text	 	ZMCARD_TEXT	TEXT40	 	 	 	 	 	 	CHAR	000040	000040	000000	mCard Text	mCard Text	mCard Text	mCard Text
+Makro	KONBBYH	Bonus Buys: Header	ZMODEL	A	Restrict to 18 characters	 	ZCHAR18	ZCHAR18	 	 	 	 	 	 	CHAR	000018	000018	000000	Restrict to 18 characters	18 Char	Restrict to 18 chara	Restrict to 18 characters
+Makro	KONBBYH	Bonus Buys: Header	ZONLINE_TEXT1	A	BBY Online Text	 	ZONLINE_TEXT	TEXT100	 	 	 	 	 	 	CHAR	000100	000100	000000	Online Text	Online Txt	Online Text	Online Text
+Makro	KONBBYH	Bonus Buys: Header	ZONLINE_TEXT2	A	BBY Online Text	 	ZONLINE_TEXT	TEXT100	 	 	 	 	 	 	CHAR	000100	000100	000000	Online Text	Online Txt	Online Text	Online Text
+Makro	KONBBYH	Bonus Buys: Header	ZONLINE_TEXT3	A	BBY Online Text	 	ZONLINE_TEXT	TEXT100	 	 	 	 	 	 	CHAR	000100	000100	000000	Online Text	Online Txt	Online Text	Online Text
+Makro	KONBBYH	Bonus Buys: Header	ZSHELF_TEXT1	A	BBY Shelf Edge Tickets Text	 	ZSHELF_TEXT	TEXT40	 	 	 	 	 	 	CHAR	000040	000040	000000	Shelf Edge Text	ShlfEdg Tx	Shelf Edge Text	Shelf Edge Tickets Text
+Makro	KONBBYH	Bonus Buys: Header	ZSHELF_TEXT2	A	BBY Shelf Edge Tickets Text	 	ZSHELF_TEXT	TEXT40	 	 	 	 	 	 	CHAR	000040	000040	000000	Shelf Edge Text	ShlfEdg Tx	Shelf Edge Text	Shelf Edge Tickets Text
+Makro	KONBBYH	Bonus Buys: Header	ZSHELF_TEXT3	A	BBY Shelf Edge Tickets Text	 	ZSHELF_TEXT	TEXT40	 	 	 	 	 	 	CHAR	000040	000040	000000	Shelf Edge Text	ShlfEdg Tx	Shelf Edge Text	Shelf Edge Tickets Text
+Makro	KONBBYH	Bonus Buys: Header	ZSIZE	A	Restrict to 18 characters	 	ZCHAR18	ZCHAR18	 	 	 	 	 	 	CHAR	000018	000018	000000	Restrict to 18 characters	18 Char	Restrict to 18 chara	Restrict to 18 characters
+Makro	KONBBYH	Bonus Buys: Header	ZTEXT1	A	Text - Char 40	 	ZTEXT	ZTEXT	 	 	 	 	 	 	CHAR	000040	000040	000000	Text - Char 40	Text	Text - Char 40	Text - Char 40
+Makro	KONBBYH	Bonus Buys: Header	ZTEXT2	A	Text - Char 40	 	ZTEXT	ZTEXT	 	 	 	 	 	 	CHAR	000040	000040	000000	Text - Char 40	Text	Text - Char 40	Text - Char 40
+Makro	KONBBYH	Bonus Buys: Header	ZTEXT3	A	Text - Char 40	 	ZTEXT	ZTEXT	 	 	 	 	 	 	CHAR	000040	000040	000000	Text - Char 40	Text	Text - Char 40	Text - Char 40
+Makro	KONBBYH	Bonus Buys: Header	ZTEXT4	A	Text - Char 40	 	ZTEXT	ZTEXT	 	 	 	 	 	 	CHAR	000040	000040	000000	Text - Char 40	Text	Text - Char 40	Text - Char 40

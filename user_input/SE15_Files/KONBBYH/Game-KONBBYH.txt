@@ -1,0 +1,36 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Game	KONBBYH	Bonus Buys: Header	.INCLU--AP	A		RDM_BBY_KONBBYH_APP	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	KONBBYH	Bonus Buys: Header	.INCLU--AP	A		ZMPM_KONBBYH	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	KONBBYH	Bonus Buys: Header	AKTNR	A	Retail Promotion	 	WAKTION	WAKTION	 	*	 	 	 	 	CHAR	000010	000010	000000	Promotion	Promotion	Promotion	Retail Promotion
+Game	KONBBYH	Bonus Buys: Header	BBYCURH	A	Bonus buy currency	 	RDM_BBY_CUR	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	BBCur	Bonus Curr	Bonus Buy Currency	Bonus Buy Currency
+Game	KONBBYH	Bonus Buys: Header	BBYNR	A	Bonus buy	 	BBYNR	BBYNR	X	 	X	 	 	 	CHAR	000012	000012	000000	Bonus buy	Bonus buy	Bonus buy	Bonus buy
+Game	KONBBYH	Bonus Buys: Header	BPROF	A	Bonus Buy: Bonus buy profile	 	RDM_BBY_BPROF	CHAR4	 	RDMT_BBY_PROF	 	 	 	 	CHAR	000004	000004	000000	BProf	BB Profile	Bonus buy  prof	Bonus buy profile
+Game	KONBBYH	Bonus Buys: Header	BUYCON	A	"Link Category Line Items of ""Buy"" Side"	 	RDM_BBY_BUYCON	RDM_BBY_BGCON	 	 	 	 	 	 	CHAR	000001	000001	000000	Link Category for Bonus Buy Items	Link Cat.	Link Category	Link Category Bonus Buy
+Game	KONBBYH	Bonus Buys: Header	BUY_PRQCUR	A	Prerequisite Currency	 	RDM_BBY_PRQCUR	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	Curr	Currency	Currency	Prerequisite Currency
+Game	KONBBYH	Bonus Buys: Header	BUY_PRQVAL_MIN	A	Minimum Value	 	RDM_BBY_PRQVAL_MIN	RDM_BBY_PRQVAL	 	 	 	 	KONBBYH	BUY_PRQCUR	CURR	000015	000015	000002	Min.Value	Min.Value	Minimum Value	Minimum Value
+Game	KONBBYH	Bonus Buys: Header	CATEG	A	Bonus buy category	 	BBYCATEG	BBYCATEG	 	 	 	 	 	 	CHAR	000001	000001	000000	BC	BBuy cat.	Bonus buy cat.	Bonus buy category
+Game	KONBBYH	Bonus Buys: Header	CHDATE	A	Changed On	 	CHDATE	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Changed On	Changed On	Changed On	Changed On
+Game	KONBBYH	Bonus Buys: Header	CHNAME	A	Name of Person Who Changed Object	 	AENAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Changed By	By	Changed By	Changed By
+Game	KONBBYH	Bonus Buys: Header	CRAPPL	A	Bonus Buy: Application That Created the Bonus Buy	 	RDM_BBY_CRAPPL	RDM_BBY_CRAPPL	 	 	 	 	 	 	CHAR	000001	000001	000000	Application That Created the Bonus Buy	Crtg Appl.	Creating Applic.	Creating Application
+Game	KONBBYH	Bonus Buys: Header	CRDATE	A	Created On	 	CRDATE	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Created On	Created On	Created On	Created On
+Game	KONBBYH	Bonus Buys: Header	CRDOCN	A	Bonus Buy: Document That Created the Bonus Buy	 	RDM_BBY_CRDOCN	RDM_BBY_CRDOCN	 	 	 	 	 	 	CHAR	000010	000010	000000	Document That Created the Bonus Buy	Gen. Doc.	Generat. Doc.	Generating Document
+Game	KONBBYH	Bonus Buys: Header	CRNAME	A	Name of Person Responsible for Creating the Object	 	ERNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Created By	Created	Created By	Created By
+Game	KONBBYH	Bonus Buys: Header	DATAB	A	Valid-From Date	 	DATAB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid From	Valid From	Valid From	Valid From
+Game	KONBBYH	Bonus Buys: Header	DATBI	A	Valid To Date	 	DATBI	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	to	to	Valid To	Valid To
+Game	KONBBYH	Bonus Buys: Header	GETCON	A	"Link Category for Line Items of ""Get"" Side"	 	RDM_BBY_GETCON	RDM_BBY_BGCON	 	 	 	 	 	 	CHAR	000001	000001	000000	Link Category for Bonus Buy Items	Link Cat.	Link Category	Link Category Bonus Buy
+Game	KONBBYH	Bonus Buys: Header	LIMITNR	A	Bonus Buy - Limit Number	 	RDM_BBY_LIMITNR	DEC9	 	 	 	 	 	 	DEC	000009	000009	000000	LimitNr	LimitNr	Limit Number	Limit Number
+Game	KONBBYH	Bonus Buys: Header	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Game	KONBBYH	Bonus Buys: Header	MAXCOUNT	A	Indicates that condition is granted once only	 	BBYMAXCOUN	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	1	Once only	Once only	Once only
+Game	KONBBYH	Bonus Buys: Header	NEWMAIN	A	"Bonus Buy: Flag for ""New Maintenance"""	 	RDM_BBY_NEWMAIN	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	New Main.	NewMain	New Mainten.	New Maintenance
+Game	KONBBYH	Bonus Buys: Header	OFFER_ID	A	Offer ID for Promotion	 	WPM_OFFERID	WPM_OFFERID	 	 	 	 	 	 	CHAR	000036	000036	000000	Offer ID for Promotion	Offer ID	Offer ID	Offer ID
+Game	KONBBYH	Bonus Buys: Header	POINT	A	Condition target type	 	BBYPT	BBYPT	 	 	 	 	 	 	CHAR	000001	000001	000000	CT	CondT type	Cond.targ. type	Conditon target type
+Game	KONBBYH	Bonus Buys: Header	STATUS	A	Bonus Buy Status	 	RDM_BBY_STATUS	RDM_BBY_STATUS	 	 	 	 	 	 	CHAR	000001	000001	000000	Bonus Buy Status	BBStatus	Bonus Buy Status	Bonus Buy Status
+Game	KONBBYH	Bonus Buys: Header	SYNCH_TO_PROMO	A	Synchronize Bonus Buy to Promotion	 	WPM_SYNCH_TO_PROMO	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Sync Bonus Buy Materials to Promotion	Sync	Sync to Promotion	Sync Bonus Buy Materials to Promotion
+Game	KONBBYH	Bonus Buys: Header	TYPE	A	Bonus buy type	 	BBYTYPE	BBYTYPE	 	 	 	 	 	 	CHAR	000001	000001	000000	BT	BBuy type	Bonus buy type	Bonus buy type
+Game	KONBBYH	Bonus Buys: Header	ZZHYB_BBREL	A	Hybris Relevent	 	ZMPM_ZHYB_BBREL	BOOLEAN_FLG	 	 	 	 	 	 	CHAR	000001	000001	000000	Hybris Relevent	Hybris Rel	Hybris Relevent	Hybris Relevent
+Game	KONBBYH	Bonus Buys: Header	ZZPOS_BBYCELLD	A	Cellular Description	 	ZZPOS_BBYCELLD	ZZPOS_BBYCELLD	 	 	 	 	 	 	CHAR	000040	000040	000000	Cellular Description	Cell Descr	Cellular Description	Cellular Description
+Game	KONBBYH	Bonus Buys: Header	ZZPOS_BBYSIGN1	A	Bonus Buy POS Sign	 	ZPOS_BBYSIGN1	ZPOS_BBYSIGN1	 	 	 	 	 	 	CHAR	000056	000056	000000	Bonus Buy POS Sign	BB POSSign	Bonus Buy POS Sign	Bonus Buy POS Sign
+Game	KONBBYH	Bonus Buys: Header	ZZPOS_BBYSIGN2	A	Bonus Buy POS Sign	 	ZPOS_BBYSIGN1	ZPOS_BBYSIGN1	 	 	 	 	 	 	CHAR	000056	000056	000000	Bonus Buy POS Sign	BB POSSign	Bonus Buy POS Sign	Bonus Buy POS Sign
+Game	KONBBYH	Bonus Buys: Header	ZZPOS_BBYSIGN3	A	Bonus Buy POS Sign	 	ZPOS_BBYSIGN1	ZPOS_BBYSIGN1	 	 	 	 	 	 	CHAR	000056	000056	000000	Bonus Buy POS Sign	BB POSSign	Bonus Buy POS Sign	Bonus Buy POS Sign
+Game	KONBBYH	Bonus Buys: Header	ZZPOS_ET	A	End Time	 	ZPOS_UZEIT_ET	UZEIT	 	 	 	 	 	 	TIMS	000006	000006	000000	End Time	End Time	End Time	End Time
+Game	KONBBYH	Bonus Buys: Header	ZZPOS_ST	A	Start Time	 	ZPOS_UZEIT_ST	UZEIT	 	 	 	 	 	 	TIMS	000006	000006	000000	Start Time	Start Time	Start Time	Start Time

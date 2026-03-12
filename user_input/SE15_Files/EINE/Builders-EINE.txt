@@ -1,0 +1,84 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Builders	EINE		.INCLU--AP	A		SGT_EINEDATA_APPEND	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EINE		.INCLU--AP	A		J_1IR_EINE_APPEND	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EINE		.INCLU--AP	A		WRF_EINE_APPEND	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EINE		.INCLUDE	A		INCO_L	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EINE		.INCLUDE	A		WRF_EINE_STY	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EINE		.INCLUDE	A		J_1IR_MRPIND_ST	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	EINE		ABSKZ	A	Rejection Indicator	 	ABSKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	R	Rej. Ind.	Rejection Ind.	Rejection Indicator
+Builders	EINE		AMOAM	A	Amortized actual quantity	 	AMOAM	MENG15	 	 	 	 	MT06E	MEINS	QUAN	000015	000015	000003	Amort.act.qty	Actual qty	Amort. act. qty	Amortized actual qty
+Builders	EINE		AMOAW	A	Amortized actual value	 	AMOAW	WERT15	 	 	 	 	EINE	WAERS	CURR	000015	000015	000002	Amort.act.value	Act. value	Amort.act.value	Amortized act. value
+Builders	EINE		AMOBM	A	Amortized planned quantity	 	AMOBM	MENG15	 	 	 	 	MT06E	MEINS	QUAN	000015	000015	000003	Amort.plan qty.	Plan qty.	Amort.plan.qty.	Amortized plan qty.
+Builders	EINE		AMOBW	A	Amortized planned value	 	AMOBW	WERT15	 	 	 	 	EINE	WAERS	CURR	000015	000015	000002	Amort.plan val.	Plan. val.	Amort.plan.val.	Amortized plan value
+Builders	EINE		AMODB	A	Amortization period to	 	AMODB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Amort. to	To	Period to	Amort. period to
+Builders	EINE		AMODV	A	Amortization period from	 	AMODV	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Amort.from	From	Period from	Amort. period from
+Builders	EINE		AMORS	A	Indicator: Amortization reset	 	AMORS	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	R	Reset	Amort. reset	Amortization reset
+Builders	EINE		ANFNR	A	RFQ Number	 	ANFNR	EBELN	 	EKKO	 	 	 	 	CHAR	000010	000010	000000	RFQ	RFQ	RFQ	RFQ
+Builders	EINE		ANFPS	A	Item Number of RFQ	 	ANFPS	EBELP	 	EKPO	 	 	 	 	NUMC	000005	000005	000000	Item	Item	Item	Item
+Builders	EINE		ANGDT	A	Quotation Validity Date	 	ANGDT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid from	Valid from	Quotation from	Quotation Valid from
+Builders	EINE		ANGNR	A	Quotation Number	 	ANGNR	ANGNR	 	 	 	 	 	 	CHAR	000010	000010	000000	Quotation	Quotation	Quotation	Quotation
+Builders	EINE		APLFZ	A	Planned Delivery Time in Days	 	PLIFZ	DEC3	 	 	 	 	 	 	DEC	000003	000003	000000	PDT	Plnd Dely	Pl. Deliv. Time	Planned Deliv. Time
+Builders	EINE		BONUS	A	Indicator: Volume-Based Rebate	 	WRBON	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	VRb	Rebate	V. Rebate Ind.	Volume Rebate Ind.
+Builders	EINE		BPRME	A	Order Price Unit (Purchasing)	 	BBPRM	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	OPU	OrderPr.Un	Order Price Un.	Order Price Unit
+Builders	EINE		BPUMN	A	Denominator for Conv. of Order Price Unit into Order Unit	 	BPUMN	UMBSN	 	 	 	 	 	 	DEC	000005	000005	000000	Conv.	Conversion	Qty Conversion	Quantity Conversion
+Builders	EINE		BPUMZ	A	Numerator for Conversion of Order Price Unit into Order Unit	 	BPUMZ	UMBSZ	 	 	 	 	 	 	DEC	000005	000005	000000	Conv.	Conversion	Qty Conversion	Quantity Conversion
+Builders	EINE		BSTAE	A	Confirmation Control Key	 	BSTAE	BSTAE	 	T163L	 	 	 	 	CHAR	000004	000004	000000	Ctr.	ConfContr.	Conf. Control	Confirmation Control
+Builders	EINE		BSTMA	A	Maximum Purchase Order Quantity	 	MAXBM	MENG13	 	 	 	 	EINA	MEINS	QUAN	000013	000013	000003	Maximum Quantity	Max. Qty	Max. Quantity	Max. Order Quantity
+Builders	EINE		BSTYP	A	Purchasing Document Category	 	BSTYP	BSTYP	 	 	 	 	 	 	CHAR	000001	000001	000000	Cat	Doc. Cat.	Doc. Category	Purch. Doc. Category
+Builders	EINE		BWTAR	A		 	BWTAR_D	BWTAR	 	T149D	 	 	 	 	CHAR	000010	000010	000000				
+Builders	EINE		CO_ORDER	A	Real-Time Consumption Posting of Subcontracting Components	 	ME_IR_CO_ORDER	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Real-Time Cons.Post.	RT Consum.	RT Consumption	Real-Time Cons.Post.
+Builders	EINE		DATLB	A	Date of Last PO or Sched. Agreement Document in Info Record	 	DATLB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Date	Date	Document Date	Date of Document
+Builders	EINE		DIFF_INVOICE	A	Differential Invoicing	 	DIFF_INVOICE	DIFF_INVOICE	 	 	 	 	 	 	CHAR	000002	000002	000000	Differential Invoicing	Diff. Inv.	Diff. Invoicing	Differential Invoicing
+Builders	EINE		EBELN	A	Purchasing Document Number	 	EBELN	EBELN	 	EKKO	 	 	 	 	CHAR	000010	000010	000000	Purch.Doc.	Purch.Doc.	Purchasing Doc.	Purchasing Document
+Builders	EINE		EBELP	A	Item Number of Purchasing Document	 	EBELP	EBELP	 	EKPO	 	 	 	 	NUMC	000005	000005	000000	Item	Item	Item	Item
+Builders	EINE		EBON2	A	"Settlement Group 2 (Rebate Settlement, Purchasing)"	 	EBON2	EBONU	 	 	 	 	 	 	CHAR	000002	000002	000000	Sett. Group 2	Sett. G. 2	Sett. Group 2	Settlement Group 2
+Builders	EINE		EBON3	A	"Settlement Group 3 (Rebate Settlement, Purchasing)"	 	EBON3	EBONU	 	 	 	 	 	 	CHAR	000002	000002	000000	Sett. Group 3	Sett. G. 3	Sett. Group 3	Settlement Group 3
+Builders	EINE		EBONF	A	Item Not Relevant to Subseq. (Period-End Rebate) Settlement	 	EBONF	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	NoSS	No S.Sett.	No Subs. Sett.	No Subsequent Sett.
+Builders	EINE		EBONU	A	Settlement Group 1 (Purchasing)	 	EBONU	EBONU	 	 	 	 	 	 	CHAR	000002	000002	000000	Sett. Group 1	Sett. G. 1	Sett. Group 1	Settlement Group 1
+Builders	EINE		EFFPR	A	Effective Price in Purchasing Info Record	 	EFFPR	WERT11	 	 	 	 	EINE	WAERS	CURR	000011	000011	000002	Effect. Price	Eff. Price	Effect. Price	Effective Price
+Builders	EINE		EKGRP	A	Purchasing Group	 	BKGRP	EKGRP	 	T024	 	 	 	 	CHAR	000003	000003	000000	PGr	Pur. Group	Purch. Group	Purchasing Group
+Builders	EINE		EKKOL	A	Condition Group with Vendor	 	EKKOG	CHAR4	 	 	 	 	 	 	CHAR	000004	000004	000000	CoGr	Cond. Grp	Condition Group	Condition Group
+Builders	EINE		EKORG	A	Purchasing Organization	 	EKORG	EKORG	X	T024E	X	 	 	 	CHAR	000004	000004	000000	POrg	Purch.Org.	Purchasing Org.	Purch. Organization
+Builders	EINE		ERDAT	A	Date on Which Record Was Created	 	ERDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Created on	On	Created on	Created on
+Builders	EINE		ERNAM	A	Name of Person who Created the Object	 	ERNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Created by	Created	Created by	Created by
+Builders	EINE		ESOKZ	A	Purchasing info record category	 	ESOKZ	ESOKZ	X	 	X	 	 	 	CHAR	000001	000001	000000	Cat	Infotype	Infotype	Info record category
+Builders	EINE		EVERS	A	Shipping Instructions	 	EVERS	EVERS	 	T027A	 	 	 	 	CHAR	000002	000002	000000	SI	Shipping	Shipping Instr.	Shipping Instr.
+Builders	EINE		EXPRF	A	Export/Import Procedure for Foreign Trade	 	EXPRF	EXPRF	 	T616	 	 	 	 	CHAR	000008	000008	000000	Procedure	Procedure	Procedure	Procedure
+Builders	EINE		INCO1	A	Incoterms (Part 1)	 	INCO1	INCO1	 	TINC	 	 	 	 	CHAR	000003	000003	000000	IncoT	Incoterms	Incoterms	Incoterms
+Builders	EINE		INCO2	A	Incoterms (Part 2)	 	INCO2	INCO2	 	 	 	 	 	 	CHAR	000028	000028	000000	 	Inco. 2	Incoterms 2	Incoterms (Part 2)
+Builders	EINE		INCO2_L	A		 	INCO2_L	INCO_L	 	 	 	 	 	 	CHAR	000070	000070	000000				
+Builders	EINE		INCO3_L	A		 	INCO3_L	INCO_L	 	 	 	 	 	 	CHAR	000070	000070	000000				
+Builders	EINE		INCOV	A		 	INCOV	INCOV	 	TINCV	 	 	 	 	CHAR	000004	000004	000000				
+Builders	EINE		INFNR	A	Number of Purchasing Info Record	 	INFNR	INFNR	X	EINA	X	 	 	 	CHAR	000010	000010	000000	Info Rec.	Info Rec.	Info Record	Purchasing Info Rec.
+Builders	EINE		IPRKZ	A	Period Indicator for Shelf Life Expiration Date	 	DATTP	DATTP	 	 	 	 	 	 	CHAR	000001	000001	000000	Per. Ind.	Per. Ind.	Period Ind.	Period Ind. for SLED
+Builders	EINE		J_1BNBM	A	Brazilian NCM Code	 	J_1BNBMCO1	STEUC	 	T604F	 	 	 	 	CHAR	000016	000016	000000	NCM Code	NCM Code	NCM Code	NCM Code
+Builders	EINE		KZABS	A	Order Acknowledgment Requirement	 	KZABS	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	ARq	Ackn. Reqd	Acknowl. Reqd	Acknowledgment Reqd
+Builders	EINE		LOEKZ	A	Purch. info: Purch. organization data flagged for deletion	 	ILOEE	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	P	P.org.data	Purch.org. data	Purch. org. data
+Builders	EINE		MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Builders	EINE		MEGRU	A	Unit of Measure Group	 	MEGRU	MEGRU	 	TWMEG	 	 	 	 	CHAR	000004	000004	000000	UnGr	UoM Group	UoM Group	Unit of Measure Grp
+Builders	EINE		MEPRF	A	Price Determination (Pricing) Date Control	 	MEPRF	MEPRF	 	 	 	 	 	 	CHAR	000001	000001	000000	C	PrDateCntr	Pr. Date Cat.	Pricing Date Control
+Builders	EINE		MGBON	A	Indicator: Quantity-Based Volume Rebate	 	MGBON	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	R	Qty Rebate	Quantity Rebate	Quantity Rebate Ind.
+Builders	EINE		MHDRZ	A	Minimum Remaining Shelf Life	 	MHDRZ	DEC4	 	 	 	 	 	 	DEC	000004	000004	000000	RShLi	Rem. Life	Rem. Shelf Life	Min. Rem. Shelf Life
+Builders	EINE		MINBM	A	Minimum Purchase Order Quantity	 	MINBM	MENG13	 	 	 	 	EINA	MEINS	QUAN	000013	000013	000003	Minimum Qty	Min. Qty	Minimum Qty	Minimum Order Qty
+Builders	EINE		MRPIND	A	Max. Retail Price Relevant	 	J_1IRMRPIND	J_1IRMRPIND	 	 	 	 	 	 	CHAR	000001	000001	000000	Max Retail Price  Relevance	MRPind	MRPind	Max Retail Price  Relevance
+Builders	EINE		MTXNO	A	Article Master Record PO Text Not Relevant	 	MTXNO	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	MTx	No Art. Tx	No Art. Text	No Article Text
+Builders	EINE		MWSKZ	A	Tax on sales/purchases code	 	MWSKZ	MWSKZ	 	T007A	 	 	 	 	CHAR	000002	000002	000000	Tx	Tax code	Tax code	Tax code
+Builders	EINE		NETPR	A	Net Price in Purchasing Info Record	 	IPREI	WERT11	 	 	 	 	EINE	WAERS	CURR	000011	000011	000002	Net Price	Net Price	Net Price	Net Price
+Builders	EINE		NORBM	A	Standard Purchase Order Quantity	 	NORBM	MENG13	 	 	 	 	EINA	MEINS	QUAN	000013	000013	000003	Standard Qty	Stand. Qty	Standard Qty	Standard PO Quantity
+Builders	EINE		PEINH	A	Price Unit	 	EPEIN	DEC5	 	 	 	 	 	 	DEC	000005	000005	000000	Per	Per	Price Unit	Price Unit
+Builders	EINE		PRDAT	A	Price Valid Until	 	PRGBI	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid to	Valid to	Valid to	Valid to
+Builders	EINE		RDPRF	A	Rounding Profile	 	RDPRF	RDPRF	 	RDPR	 	 	 	 	CHAR	000004	000004	000000	R. Profile	R. Profile	Rnding Profile	Rounding Profile
+Builders	EINE		SGT_SSREL	A	Stock Segment Relevant Indicator	 	SGT_SSREL	SGT_YNSI	 	 	 	 	 	 	CHAR	000001	000001	000000	Stock Segment Relevant Indicator	S Seg. Rel	Stock Seg. Rel. Ind.	Stock Segment Relevant Indicator
+Builders	EINE		SKTOF	A	Item Does Not Qualify for Cash Discount	 	ESKTOF	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	NoCD	No Disc.	No Cash Disc.	No Cash Discount
+Builders	EINE		SPE_CRE_REF_DOC	A	Create Purchase Order for Delivery Without Reference	 	/SPE/CRE_REF_DOC	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	 	Cre Refdoc	Create Ref Doc	New PO for inc. Del.
+Builders	EINE		STAGING_TIME	A	Staging Time in Days	 	WRF_PSCD_MST	WRF_PSCD_MST	 	 	 	 	 	 	DEC	000003	000003	000000	Staging Time	Stg Time	Staging Time	Staging Time
+Builders	EINE		TRANSPORT_CHAIN	A	Transportation Chain	 	WRF_PSCD_TC_ID	WRF_PSCD_TC_ID	 	WRF_PSCD_TCHAINH	 	 	 	 	CHAR	000010	000010	000000	Transportation Chain	TrChain	Transportation Chain	Transportation Chain
+Builders	EINE		UEBTK	A	Indicator: Unlimited Overdelivery Allowed	 	UEBTK	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Unlimited	Unlimited	Unlimited	Unltd Overdelivery
+Builders	EINE		UEBTO	A	Overdelivery Tolerance Limit	 	UEBTO	PRZ21	 	 	 	 	 	 	DEC	000003	000003	000001	Overdel. Tol.	Over. Tol.	Overdeliv. Tol.	Overdeliv. Tolerance
+Builders	EINE		UNTTO	A	Underdelivery Tolerance Limit	 	UNTTO	PRZ21	 	 	 	 	 	 	DEC	000003	000003	000001	Underdel.Tol.	Under.Tol.	Underdel. Tol.	Underdel. Tolerance
+Builders	EINE		VENDOR_RMA_REQ	A	Vendor RMA Number Required	 	MSR_VRMA_REQ_EINE	MSR_VRMA_REQ_EINE	 	 	 	 	 	 	CHAR	000001	000001	000000	Vendor RMA Number Required	RMA Req.	RMA Required	Vendor RMA Required
+Builders	EINE		VERID	A	Production Version	 	VERID	VERID	 	MKAL	 	 	 	 	CHAR	000004	000004	000000	Ver.	Version	Prod. Version	Production Version
+Builders	EINE		WAERS	A	Currency Key	 	WAERS	WAERS	 	TCURC	 	 	 	 	CUKY	000005	000005	000000	Crcy	Currency	Currency	Currency
+Builders	EINE		WEBRE	A	Indicator: GR-Based Invoice Verification	 	WEBRE	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	GR-IV	GR-BasedIV	GR-Based IV	GR-Based Inv. Verif.
+Builders	EINE		WERKS	A	Site	 	EWERK	WERKS	X	T001W	X	 	 	 	CHAR	000004	000004	000000	Site	Site	Site	Site
+Builders	EINE		XERSN	A	No Evaluated Receipt Settlement (ERS)	 	XERSN	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	N	No ERS	No ERS	No ERS

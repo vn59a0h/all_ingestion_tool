@@ -1,0 +1,102 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Makro	WAKH	"Promotion Header Data, IS-R"	.INCLU--AP	A		WAKT_WAKH_AP01	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	WAKH	"Promotion Header Data, IS-R"	.INCLU--AP	A		WPM_WAKH_EA_RET	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	WAKH	"Promotion Header Data, IS-R"	.INCLUDE	A		WAKTPP_PROMO_REF	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	WAKH	"Promotion Header Data, IS-R"	ADDIBELNR	A		 	ADDI_BELNR	ADDI_BELNR	 	 	 	 	 	 	CHAR	000010	000010	000000				
+Makro	WAKH	"Promotion Header Data, IS-R"	AEDAT	A	Last Changed On	 	AEDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Chngd on	Chngd	Changed on	Changed on
+Makro	WAKH	"Promotion Header Data, IS-R"	AENAM	A	Name of Person Who Changed Object	 	AENAM	USNAM	 	 	X	 	 	 	CHAR	000012	000012	000000	Changed By	By	Changed By	Changed By
+Makro	WAKH	"Promotion Header Data, IS-R"	AKART	A	Promotion Type	 	W_AKART	W_AKART	 	TWAA	X	 	 	 	CHAR	000004	000004	000000	ProT	Promo Type	Promotion Type	Promotion Type
+Makro	WAKH	"Promotion Header Data, IS-R"	AKAST	A	Allocation table status of the promotion	 	W_AKAST	AKAST	 	 	X	 	 	 	CHAR	000001	000001	000000	AS	AllocTbSta	Alloc. tbl stat	Alloc. table status
+Makro	WAKH	"Promotion Header Data, IS-R"	AKBST	A	Listing Status of the Promotion	 	W_AKBST	AKBST	 	 	X	 	 	 	CHAR	000001	000001	000000	LS	Listing	Listing	Listing
+Makro	WAKH	"Promotion Header Data, IS-R"	AKNBF	A	No. of module-site group assignments	 	W_AKNBF	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	NMPGp	No.Mod/PGr	No.Mod./Ste.Grp	No. modules/ste.grps
+Makro	WAKH	"Promotion Header Data, IS-R"	AKNBS	A	No. assigned listing modules	 	W_AKNBS	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	No.Mo	No.modules	No. of modules	No. of modules
+Makro	WAKH	"Promotion Header Data, IS-R"	AKNFG	A	Promotion: no. of site groups	 	W_AKNFG	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	PlnGp	No.Ste.Grp	No. site grps	No. of site groups
+Makro	WAKH	"Promotion Header Data, IS-R"	AKNPO	A	No. of items with allocation qty > 0	 	W_AKNPO	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	AllocItems	NoAllocItm	No. alloc. itms	No. allocation items
+Makro	WAKH	"Promotion Header Data, IS-R"	AKNTH	A	"Promotion, no. of themes"	 	W_AKNTH	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	Themes	No. themes	No. of themes	No. of themes
+Makro	WAKH	"Promotion Header Data, IS-R"	AKNTX	A	No. of foreign language texts	 	W_AKNTX	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	NoTxt	No. texts	No. texts	No. texts
+Makro	WAKH	"Promotion Header Data, IS-R"	AKNWM	A	No. of product catalogs in promotion	 	W_AKNWM	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	NoPrC	No.PrCats	No. prod. cats	No. of prod. catalogs
+Makro	WAKH	"Promotion Header Data, IS-R"	AKTNR	A	Promotion	 	WAKTION	WAKTION	X	 	X	 	 	 	CHAR	000010	000010	000000	Promotion	Promotion	Promotion	Promotion
+Makro	WAKH	"Promotion Header Data, IS-R"	AKTYP	A	Promotion Category	 	W_AKTYP	AKTTY	 	TWTY	X	 	 	 	CHAR	000004	000004	000000	PC	Promo Cat.	Promotion Cat.	Promotion Category
+Makro	WAKH	"Promotion Header Data, IS-R"	AKVST	A	Processing status of the promotion	 	W_AKVST	AKVST	 	 	X	 	 	 	CHAR	000001	000001	000000	PS	Subs. proc	Subseq. process	Subseq. processing
+Makro	WAKH	"Promotion Header Data, IS-R"	ALIBI	A	End of promotion listing	 	W_ALIBI	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Listing to	to	Listed to	Listed to
+Makro	WAKH	"Promotion Header Data, IS-R"	ALIVO	A	Start of promotion listing	 	W_ALIVO	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Listed fm	Listed fm	Listed from	Listed from
+Makro	WAKH	"Promotion Header Data, IS-R"	ALLOW_DISP_MAT	A	Addition of Display Articles Allowed	 	WPM_ALLOW_DISP_MAT	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Display Article Allowed as Additional Line Items	Disp. Art.	Display Article	Display Article Allowed
+Makro	WAKH	"Promotion Header Data, IS-R"	ALLOW_PMAT_IGNO	A	Variant Price Allowed (for Promotion Type)	 	WPM_ALLOW_PMAT_IGNO_PROMO	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Var.Pr.All	Var.Pr.All	Var. Price Allowed	Variant Price Allowed
+Makro	WAKH	"Promotion Header Data, IS-R"	ATNPO	A	Number of promo articles in generated allocation tables	 	W_ATNPO	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	AllMa	No.AllocTb	No.in alloc tbl	No.in alloc tables
+Makro	WAKH	"Promotion Header Data, IS-R"	AUFAR	A	Allocation Table Type	 	W_AUFAR	AUFAR	 	T620	 	 	 	 	CHAR	000004	000004	000000	Type	AT Type	Alloc. Tbl Type	Alloc. Table Type
+Makro	WAKH	"Promotion Header Data, IS-R"	BEKST	A	Promotion announcement status	 	W_STBEK	BEKST	 	 	 	 	 	 	CHAR	000001	000001	000000	Announcement	Announcem.	Announcement	Announcement status
+Makro	WAKH	"Promotion Header Data, IS-R"	BEKST2	A	Status of New Announcement	 	WAKTPP_STBEK2	WAKTPP_STBEK2	 	 	 	 	 	 	CHAR	000001	000001	000000	Status of New Announcement	NewAnncmnt	NewAnnouncement	New Announcement
+Makro	WAKH	"Promotion Header Data, IS-R"	BEKTY	A	Promotion announcement category	 	W_BEKTY	AAVIT	 	T626	 	 	 	 	CHAR	000004	000004	000000	Cat	Ann.cat.	Announce. cat.	Announcem. category
+Makro	WAKH	"Promotion Header Data, IS-R"	BPROF	A	Bonus Buy: Bonus buy profile	 	RDM_BBY_BPROF	CHAR4	 	 	 	 	 	 	CHAR	000004	000004	000000	BProf	BB Profile	Bonus buy  prof	Bonus buy profile
+Makro	WAKH	"Promotion Header Data, IS-R"	CGPL_GUID	A	CGPL Project GUID	 	WAKTPP_CGPL_GUID	WAKTPP_CGPL_GUID	 	 	 	 	 	 	RAW	000016	000016	000000	CGPL Project GUID	GUID	Project GUID	CGPL Project GUID
+Makro	WAKH	"Promotion Header Data, IS-R"	CUSTOMER_TYPE	A	Customer Type	 	RDM_CUSTOMER_TYPE	RDM_CUSTOMER_TYPE	 	RDMT_CUST_TYPE	 	 	 	 	CHAR	000004	000004	000000	Type	Cust. Type	Customer Type	Customer Type
+Makro	WAKH	"Promotion Header Data, IS-R"	EKDAB	A	Purchase price conditions valid from	 	W_EKDAB	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Purch.fr	Purch.from	Purchase from	Purchase from
+Makro	WAKH	"Promotion Header Data, IS-R"	EKDBI	A	Purchase price conditions valid to	 	W_EKDBI	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Prchs.To	-	to	Purchase to
+Makro	WAKH	"Promotion Header Data, IS-R"	EKERV	A	Promotion: Purchase price determination sequence	 	W_EKERV	EKERV	 	TWEV	 	 	 	 	CHAR	000002	000002	000000	PPDtSq	PP DetSeq	PP det. seq.	PP determ. sequence
+Makro	WAKH	"Promotion Header Data, IS-R"	EKGRP	A	Purchasing Group - Promotion Header	 	W_EKGRP	EKGRP	 	T024	X	 	 	 	CHAR	000003	000003	000000	PGr	Purch. grp	Purch. group	Purchasing group
+Makro	WAKH	"Promotion Header Data, IS-R"	EKGST	A	Purchase price activation status at promotion header level	 	W_EKKPSH	PREISSH	 	 	 	 	 	 	CHAR	000001	000001	000000	PPS	PP status	PPrice status	Purch. price status
+Makro	WAKH	"Promotion Header Data, IS-R"	EKKON	A	Create purchase price condition records	 	W_EKKON	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	PC	PP cond.	PP conditions	Create PP conditions
+Makro	WAKH	"Promotion Header Data, IS-R"	EKORG	A	Purchasing Organization	 	EKORG	EKORG	 	T024E	X	 	 	 	CHAR	000004	000004	000000	POrg	Purch.Org.	Purchasing Org.	Purch. Organization
+Makro	WAKH	"Promotion Header Data, IS-R"	ERAPPL	A	Application that Created the Promotion	 	W_ERAPPL	W_ERAPPL	 	 	 	 	 	 	CHAR	000001	000001	000000	Application that created the promotion	Appl.	Creating applic.	Creating application
+Makro	WAKH	"Promotion Header Data, IS-R"	ERDAT	A	Record Created On	 	ERDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Created On	On	Created On	Created On
+Makro	WAKH	"Promotion Header Data, IS-R"	ERDOCN	A	Document that Created the Retail Promotion	 	WAKTPP_ERDOCN	WAKTPP_ERDOCN	 	 	 	 	 	 	CHAR	000010	000010	000000	Document that Created the Promotion	Gen. Doc.	Generat. Doc.	Generating Document
+Makro	WAKH	"Promotion Header Data, IS-R"	ERNAM	A	Name of Person Responsible for Creating the Object	 	ERNAM	USNAM	 	 	X	 	 	 	CHAR	000012	000012	000000	Created By	Created	Created By	Created By
+Makro	WAKH	"Promotion Header Data, IS-R"	EXTERNAL_ID	A	CGPL Project External ID	 	WAKTPP_CGPL_EXTID	WAKTPP_CGPL_EXTID	 	 	 	 	 	 	CHAR	000024	000024	000000	Project External ID	Ext. ID	External Ident.	Project External ID
+Makro	WAKH	"Promotion Header Data, IS-R"	FADAT	A	Earliest Order Date	 	W_FADAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Order from	Order from	Sales ord. from	Sales order from
+Makro	WAKH	"Promotion Header Data, IS-R"	FLDAT	A	Earliest delivery date	 	W_FLDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Deliv.from	Deliv.from	Delivery from	Delivery from
+Makro	WAKH	"Promotion Header Data, IS-R"	HIER_ID	A	Hierarchy	 	WAKT_HIER_CNT	WAKT_HIERCNT	 	 	 	 	 	 	CHAR	000002	000002	000000	Hierarchy	Hierarchy	Hierarchy	Hierarchy
+Makro	WAKH	"Promotion Header Data, IS-R"	INIT_SLS_PRICE	A	Allow Initial Sales Price in Price Activation	 	WPM_ALLOW_INITIAL_SLS_PRICE	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Initial Sales Price Allowed in Price Activation	InitSlsPrc	Allow InitSlsPrc	Initial Sales Price Allowed
+Makro	WAKH	"Promotion Header Data, IS-R"	IS_REF_PROMO	A	Indicator: Higher-Level Promotion	 	WAKTPP_IS_REF_PROMO	WAKTPP_IS_REF_PROMO	 	 	 	 	 	 	CHAR	000001	000001	000000	Indicator: Higher-Level Promotion	HghPromoNo	Higher PromoNo.	Ind.: HigherLvlPromo
+Makro	WAKH	"Promotion Header Data, IS-R"	ITEMS_4_BBY	A	Control of Subsequent Processing of Bonus Buy Articles	 	WPM_ITEMS_4_BBYS	WPM_ITEMS_4_BBYS	 	 	 	 	 	 	CHAR	000001	000001	000000	Control of Subsequent Processing of Bonus Buy Articles	Sub. Proc.	Subsequent Process	Subsequent Processing of BBY Articles
+Makro	WAKH	"Promotion Header Data, IS-R"	KALKE	A	Activation type for sales prices	 	W_AKTARTH	AKTARTH	 	 	 	 	 	 	CHAR	000001	000001	000000	ActT	Activ.type	Activation Type	Price activat. type
+Makro	WAKH	"Promotion Header Data, IS-R"	KOBOG	A	Group of condition types/tables for purchasing conditions	 	W_KOBOG	CHAR4	 	 	 	 	 	 	CHAR	000004	000004	000000	CGrpPu	ConGr Pur.	Cond.grp pur.	Cond. group purch.
+Makro	WAKH	"Promotion Header Data, IS-R"	KOBVK	A	Group of condition types/tables for sales price conditions	 	W_KOBVK	CHAR4	 	 	 	 	 	 	CHAR	000004	000004	000000	CGr.SP	CondGrp.SP	Cond. group SP	Cond.type group SP
+Makro	WAKH	"Promotion Header Data, IS-R"	KSBEK	A	Message Schema	 	W_NACHSM	KALSM	 	T683	 	 	 	 	CHAR	000006	000006	000000	Schema	Schema	Message schema	Message schema
+Makro	WAKH	"Promotion Header Data, IS-R"	KSCHL_PERC	A	Condition Type Percentage Discount	 	KSCHL_PERC	KSCHL	 	T685	 	 	 	 	CHAR	000004	000004	000000	CondType %Disct	% CondType	CondType %Disct	CondType % Discount
+Makro	WAKH	"Promotion Header Data, IS-R"	KSCHL_VAL	A	Condition Type Absolute Discount	 	KSCHL_VAL	KSCHL	 	T685	 	 	 	 	CHAR	000004	000004	000000	CondTypeAbsDsct	CTypAbsDst	CondTypeAbsDsct	CondType Abs.Discnt
+Makro	WAKH	"Promotion Header Data, IS-R"	LISRE	A	Listing procedure for store or other assortment categories	 	LSTFL	LSTFL	 	TWLV	 	 	 	 	CHAR	000002	000002	000000	LS	LP stores	LP for stores	Stores Listing Procedure
+Makro	WAKH	"Promotion Header Data, IS-R"	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Makro	WAKH	"Promotion Header Data, IS-R"	MEDIA_TYPE	A	Media Type	 	RDM_MEDIA_TYPE	RDM_MEDIA_TYPE	 	RDMT_MED_TYPE	 	 	 	 	CHAR	000004	000004	000000	MTyp	Media Type	Media Type	Media Type
+Makro	WAKH	"Promotion Header Data, IS-R"	MELAK	A	"Logistics unit, promotion plan"	 	W_MELAK	MEINS	 	T006	X	 	 	 	UNIT	000003	000003	000000	LUn	Log. unit	Logistics unit	Logistics unit
+Makro	WAKH	"Promotion Header Data, IS-R"	MELRA	A	"Logistics units, reference promotion"	 	W_MELRA	MEINS	 	T006	X	 	 	 	UNIT	000003	000003	000000	LUn	Log. unit	Logistics unit	Logistics unit
+Makro	WAKH	"Promotion Header Data, IS-R"	NARTS	A	No. of blocked articles	 	W_NARTS	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	Bl.it	Block.item	Blocked items	Blocked items
+Makro	WAKH	"Promotion Header Data, IS-R"	NEKKO	A	No. of purchase prices maintained via price calcul. (KONP)	 	W_NEKKO	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	No.PP	No.pur.prs	No.pur.pr.maint	No.purch.pric.maint.
+Makro	WAKH	"Promotion Header Data, IS-R"	NO_KALK	A	Price Activation w/o Price Calculation	 	NO_KALK	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	w/o clc	w/o calc.	w/o calculation	Without calculation
+Makro	WAKH	"Promotion Header Data, IS-R"	NVKKO	A	No. of sales prices maintained via price calculation (KONP)	 	W_NVKKO	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	No.SP	No.SalesPr	No.SalesPr.main	No. sales pr. maint.
+Makro	WAKH	"Promotion Header Data, IS-R"	PDANZ	A	"Detailed Promotion Plan, Number of Articles"	 	W_PDANZ	NUMC6	 	 	X	 	 	 	NUMC	000006	000006	000000	No. Items	No. Items	No. Items	Number of items
+Makro	WAKH	"Promotion Header Data, IS-R"	PDMGE	A	"Detailed promotion plan, no. of logistics units"	 	W_PDMGE	MENGE	 	 	X	 	WAKH	MELAK	QUAN	000013	000013	000003	Qty log.units	Qty LUn	Qty log. units	Quantity log. units
+Makro	WAKH	"Promotion Header Data, IS-R"	PDUEN	A	Planned sales qty at delivered price (net/net)	 	W_PDUEN	WERT	 	 	 	 	WAKH	WAELA	CURR	000013	000013	000002	Sales PP NN	SalesPP-NN	SalesPP net/net	Sales vol.PP net/net
+Makro	WAKH	"Promotion Header Data, IS-R"	PDUEP	A	"Detailed promotion plan, sales volume at purchase price"	 	W_PDUEP	WERT	 	 	X	 	WAKH	WAELA	CURR	000013	000013	000002	Sales at PP	Sales a PP	Sales at PP	Sales at PP
+Makro	WAKH	"Promotion Header Data, IS-R"	PDUVP	A	Detailed Promotion Plan Sales Volume at Promo. Sales Price	 	W_PDUVP	WERT	 	 	X	 	WAKH	WAELA	CURR	000013	000013	000002	Sales vol. SP	Sales SP	Sales vol.at SP	Sales vol. at SP
+Makro	WAKH	"Promotion Header Data, IS-R"	PLANZ	A	"Promotion plan, no. of articles"	 	W_PLANZ	NUMC6	 	 	X	 	 	 	NUMC	000006	000006	000000	No. items	No. items	No. items	Number of items
+Makro	WAKH	"Promotion Header Data, IS-R"	PLMGE	A	"Promotion plan, no. logistics units"	 	W_PLMGE	MENGE	 	 	X	 	WAKH	MELAK	QUAN	000013	000013	000003	Qty log.units	Qty LUn	Qty log. units	Qty logistics units
+Makro	WAKH	"Promotion Header Data, IS-R"	PLTYP	A	Price list type: promotion header	 	W_PLTYP	PLTYP	 	T189	 	 	 	 	CHAR	000002	000002	000000	PL	Price list	Price list	Price list
+Makro	WAKH	"Promotion Header Data, IS-R"	PLUEN	A	Planned sales qty for promo at delivered price (net/net)	 	W_PLUEN	WERT	 	 	 	 	WAKH	WAELA	CURR	000013	000013	000002	Sales PP NN	SalesPP-NN	SalesPP net/net	Sales vol.PP net/net
+Makro	WAKH	"Promotion Header Data, IS-R"	PLUEP	A	"Promotion plan, sales at purchase price"	 	W_PLUEP	WERT	 	 	X	 	WAKH	WAELA	CURR	000013	000013	000002	Sales at PP	Sales a PP	Sales at PP	Sales at PP
+Makro	WAKH	"Promotion Header Data, IS-R"	PLULO	A	Promotion Plan Invoiced Lost Sales	 	W_PLULO	WERT	 	 	 	 	WAKH	WAELA	CURR	000013	000013	000002	Lost Sales	Lost Sales	Lost Sales	Lost Sales
+Makro	WAKH	"Promotion Header Data, IS-R"	PLUNP	A	Promotion Plan Invoiced Sales at Standard Sales Prices	 	W_PLUNP	WERT	 	 	 	 	WAKH	WAELA	CURR	000013	000013	000002	Standard SP	Stand. SP	Standard SP	Standard Sales Price
+Makro	WAKH	"Promotion Header Data, IS-R"	PLURE	A	Promotion Plan Gross Revenue	 	W_PLURE	WERT	 	 	 	 	WAKH	WAELA	CURR	000013	000013	000002	Gross Revenue	Gross Rev.	Gross Revenue	Gross Revenue
+Makro	WAKH	"Promotion Header Data, IS-R"	PLUVP	A	Promotion Plan Sales Volume at Promo. Sales Prices	 	W_PLUVP	WERT	 	 	X	 	WAKH	WAELA	CURR	000013	000013	000002	Sales vol. SP	Sales SP	Sales vol.at SP	Sales vol. at SP
+Makro	WAKH	"Promotion Header Data, IS-R"	REF_PROMO	A	Higher-Level Promotion	 	WAKTPP_REF_PROMO	WAKTION	 	WAKH	 	 	 	 	CHAR	000010	000010	000000	Higher-Level Promotion	HgLvlPromo	HigherLvl Promo	Higher-Level Promo
+Makro	WAKH	"Promotion Header Data, IS-R"	RFCDEST	A	Logical Destination (Specified in Function Call)	 	RFCDEST	RFCDEST	 	 	 	 	 	 	CHAR	000032	000032	000000	RFC Destination	Dest.	Destination	RFC Destination
+Makro	WAKH	"Promotion Header Data, IS-R"	RFIND	A	External description for agreement	 	ABREX	CHAR20	 	 	X	 	 	 	CHAR	000020	000020	000000	External description	Ext.descr.	Ext.description	External description
+Makro	WAKH	"Promotion Header Data, IS-R"	SADAT	A	Latest Order Date	 	W_SADAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Orders to	to	Sales order to	Sales order to
+Makro	WAKH	"Promotion Header Data, IS-R"	SLDAT	A	Latest delivery date	 	W_SLDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Del. to	to	Delivery to	Delivery to
+Makro	WAKH	"Promotion Header Data, IS-R"	SPDAB	A	Promotion blocked on	 	W_SPDAB	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	BlckDate	Block date	Pro.blocked on	Promotion blocked on
+Makro	WAKH	"Promotion Header Data, IS-R"	SPGRU	A	Reason for promotion block	 	W_SPGRU	SPGRU	 	 	X	 	 	 	CHAR	000001	000001	000000	BR	Blk.reason	Blocking reason	Blocking reason
+Makro	WAKH	"Promotion Header Data, IS-R"	VAANZ	A	No. of articles/units of measure in comparative promotion	 	W_VAANZ	NUMC6	 	 	X	 	 	 	NUMC	000006	000006	000000	No. items	No. items	No. items	Number of items
+Makro	WAKH	"Promotion Header Data, IS-R"	VAMGE	A	No. of log. units in comparative promotion	 	W_VAMGE	MENGE	 	 	X	 	WAKH	MELRA	QUAN	000013	000013	000003	Qty log.units	Qty LUn	Qty log. units	Quantity log. units
+Makro	WAKH	"Promotion Header Data, IS-R"	VAUEN	A	Comparative promotion: sales vol.at delivered price(net/net)	 	W_VAUEN	WERT	 	 	 	 	WAKH	WAERA	CURR	000013	000013	000002	Sales PP NN	SalesPP-NN	SalesPP net/net	Sales vol.PP net/net
+Makro	WAKH	"Promotion Header Data, IS-R"	VAUEP	A	Sales volume at purchase price for comparative promotion	 	W_VAUEP	WERT	 	 	X	 	WAKH	WAERA	CURR	000013	000013	000002	Sales at PP	Sales a PP	Sales at PP	Sales at PP
+Makro	WAKH	"Promotion Header Data, IS-R"	VAUVP	A	Sales volume of comparative promotion at sales prices	 	W_VAUVP	WERT	 	 	X	 	WAKH	WAERA	CURR	000013	000013	000002	Sales at rtl	Sales rtl	Sales at retail	Sales at retail
+Makro	WAKH	"Promotion Header Data, IS-R"	VGLAK	A	Comparative promotion	 	W_VGLAK	WAKTION	 	WAKH	X	 	 	 	CHAR	000010	000010	000000	Comp.Promo	Comp.Promo	Comp. promotion	Comparat. promotion
+Makro	WAKH	"Promotion Header Data, IS-R"	VKDAB	A	On Sale to Consumers From	 	W_VKDAB	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Sell frm	On sale fr	On sale from	On sale from
+Makro	WAKH	"Promotion Header Data, IS-R"	VKDBI	A	On Sale To Consumers To	 	W_VKDBI	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Sell to	-	to	On sale to
+Makro	WAKH	"Promotion Header Data, IS-R"	VKGST	A	Price activation status	 	W_VKKPSH	PREISSH	 	 	 	 	 	 	CHAR	000001	000001	000000	PS	Prices	Prices	Prices
+Makro	WAKH	"Promotion Header Data, IS-R"	VKKON	A	Create sales price condition records	 	W_VKKON	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	SC	SP cond.	SP conditions	Create SP conditions
+Makro	WAKH	"Promotion Header Data, IS-R"	VKORG	A	Sales Organization: Promotion Header	 	W_VKORG_HEADER	VKORG	 	TVKO	X	 	 	 	CHAR	000004	000004	000000	SOrg.	Sales Org.	Sales Organiz.	Sales Organization
+Makro	WAKH	"Promotion Header Data, IS-R"	VTART	A	Check Against Listing Rules/Listing Conditions	 	W_LCHECK	W_LCHECK	 	 	X	 	 	 	CHAR	000001	000001	000000	LCheck	List.Check	Listing Check	Listing Check
+Makro	WAKH	"Promotion Header Data, IS-R"	VTWEG	A	Distribution Channel: Promotion Header	 	W_VTWEG_HEADER	VTWEG	 	TVKOV	X	 	 	 	CHAR	000002	000002	000000	DChnl	Distr. Chl	Distrib.Channel	Distribution Channel
+Makro	WAKH	"Promotion Header Data, IS-R"	VZKON	A	Create DC condition records	 	W_VZKON	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	DC	DC cond.	DC conditions	Create DC conditions
+Makro	WAKH	"Promotion Header Data, IS-R"	WAELA	A	Currency current promotion - planning	 	W_WAELA	WAERS	 	TCURC	X	 	 	 	CUKY	000005	000005	000000	PlCny	Pln crrncy	Plnd crrncy	Plnd crrncy
+Makro	WAKH	"Promotion Header Data, IS-R"	WAERA	A	"Currency, reference promotion"	 	W_WAERA	WAERS	 	TCURC	X	 	 	 	CUKY	000005	000005	000000	SlCur	Sales cur.	Sales currency	Sales currency

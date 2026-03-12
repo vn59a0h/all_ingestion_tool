@@ -1,0 +1,94 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Game	WAKP	Promotion Item Data	.INCLU--AP	A		AUPO_ASTRAVAR	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	WAKP	Promotion Item Data	.INCLU--AP	A		ZMPM_S_WAKP	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	WAKP	Promotion Item Data	ABELN	A	Allocation Table	 	ABELN	ABELN	 	AUKO	X	 	 	 	CHAR	000010	000010	000000	Alloc.Tab.	Alloc.Tab.	Alloc. Table	Allocation Table
+Game	WAKP	Promotion Item Data	ABELP	A	Allocation Table Item	 	ABELP	ABELP	 	AUPO	 	 	 	 	NUMC	000005	000005	000000	Itm	Item	Item	Item
+Game	WAKP	Promotion Item Data	ACTIV	A	No. of successful price activations	 	W_ACTIV	INT1	 	 	 	 	 	 	INT1	000003	000003	000000	Act	Activat.	Activations	Activations
+Game	WAKP	Promotion Item Data	AEDAT	A	Last Changed On	 	AEDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Chngd On	Chngd	Changed On	Changed On
+Game	WAKP	Promotion Item Data	AENAM	A	Name of Person Who Changed Object	 	AENAM	USNAM	 	 	X	 	 	 	CHAR	000012	000012	000000	Changed By	By	Changed By	Changed By
+Game	WAKP	Promotion Item Data	AKBSP	A	"Item status, listing"	 	W_AKBSP	LISTSH	 	 	X	 	 	 	CHAR	000001	000001	000000	LS	Listing	Listing	Listing
+Game	WAKP	Promotion Item Data	AKLIZ	A	Planned delivery time for promotional goods	 	W_PLIFZ	DEC3	 	 	X	 	 	 	DEC	000003	000003	000000	PDT	Pl.delTime	Plnd del. time	Planned deliv. time
+Game	WAKP	Promotion Item Data	AKPOS	A	Promotion Item Number	 	W_AKPOS	NUMC6	 	 	X	 	 	 	NUMC	000006	000006	000000	Item	Item	Item Number	Item Number
+Game	WAKP	Promotion Item Data	AKTHE	A	Promotion theme	 	W_AKTHE	THEMA	 	TWAT	X	 	 	 	CHAR	000004	000004	000000	Thm	Theme	Theme	Theme
+Game	WAKP	Promotion Item Data	AKTNR	A	Retail Promotion	 	WAKTION	WAKTION	X	WAKH	X	 	 	 	CHAR	000010	000010	000000	Promotion	Promotion	Promotion	Retail Promotion
+Game	WAKP	Promotion Item Data	APSTP	A	Item category of allocation table	 	APSTP	APSTP	 	T621	X	 	 	 	CHAR	000004	000004	000000	I	ICat	Item category	Item category
+Game	WAKP	Promotion Item Data	ARTNR	A	Material Number	 	MATNR	MATNR	X	MARA	X	 	 	 	CHAR	000040	000040	000000	Material	Material	Material	Material
+Game	WAKP	Promotion Item Data	ASTRA	A	Retail Promotion: Allocation Strategy	 	W_ASTRA	ASTRA	 	T627	 	 	 	 	CHAR	000004	000004	000000	Strategy	Strategy	Alloc. Strategy	Allocation Strategy
+Game	WAKP	Promotion Item Data	ASTRA_VAR	A	Allocation Strategy Variant	 	ASTRA_VAR	VARIANT	 	*	 	 	 	 	CHAR	000014	000014	000000	Allocation Strategy Variant	Var.Strat.	Alloc.Strat.Variant	Allocation Strategy Variant
+Game	WAKP	Promotion Item Data	AUFME	A	Promotion plan: Material allocation table quantity	 	W_AUFME	MENGE	 	 	X	 	WAKP	MEAUF	QUAN	000013	000013	000003	Alloc. qnty	Alloc. qty	Alloc. tbl qty	Alloc. table qnty
+Game	WAKP	Promotion Item Data	BATNR	A	Allocation material number	 	BSTARTNR	MATNR	 	MARA	 	 	 	 	CHAR	000040	000040	000000	Allocation mat.	AllocMat.	Allocation mat.	Alloc. material no.
+Game	WAKP	Promotion Item Data	BEDAT	A	Order Date with Supplier	 	W_BEDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Ord. Dte	Order Date	Order Date Sup.	Order Date with Sup.
+Game	WAKP	Promotion Item Data	BEKTY	A	Promotion announcement category	 	W_BEKTY	AAVIT	 	T626	 	 	 	 	CHAR	000004	000004	000000	Cat	Ann.cat.	Announce. cat.	Announcem. category
+Game	WAKP	Promotion Item Data	BZQFI	A	Supply Source Determination Status	 	W_BZQFI	BZQFA	 	 	 	 	 	 	CHAR	000001	000001	000000	S	Srce	SupplySourceDet	Supply Source Deter.
+Game	WAKP	Promotion Item Data	ECKPKZ	A	Indicates whether price point tables should override price	 	F_VKPKZ	FLAG	 	 	 	 	 	 	CHAR	000001	000001	000000	PrPnt	Price pnt	Adjust pr. pnt	Adjust price points
+Game	WAKP	Promotion Item Data	EKERV	A	Promotion: Purchase price determination sequence	 	W_EKERV	EKERV	 	TWEV	 	 	 	 	CHAR	000002	000002	000000	PPDtSq	PP DetSeq	PP det. seq.	PP determ. sequence
+Game	WAKP	Promotion Item Data	EKGRP	A	Purchasing Group	 	EKGRP	EKGRP	 	T024	X	 	 	 	CHAR	000003	000003	000000	PGr	Purch. Grp	Purch. Group	Purchasing Group
+Game	WAKP	Promotion Item Data	EKKON	A	Create purchase price condition records	 	W_EKKON	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	PC	PP cond.	PP conditions	Create PP conditions
+Game	WAKP	Promotion Item Data	EKKPS	A	Maintenance status of purchase price conditions	 	W_EKKPS	EKKPS	 	 	X	 	 	 	CHAR	000001	000001	000000	Purch. pr.	Purch. pr.	Purchase prices	Purchase prices
+Game	WAKP	Promotion Item Data	EKORG	A	Purchasing Organization	 	EKORG	EKORG	 	T024E	X	 	 	 	CHAR	000004	000004	000000	POrg	Purch.Org.	Purchasing Org.	Purch. Organization
+Game	WAKP	Promotion Item Data	EPEIN	A	Price Unit	 	EPEIN	DEC5	 	 	X	 	 	 	DEC	000005	000005	000000	Per	Per	Price Unit	Price Unit
+Game	WAKP	Promotion Item Data	EPRGR	A	"Price Point Group, Promotion Item"	 	W_EPRGR	EPRGR	 	 	 	 	 	 	CHAR	000006	000006	000000	PrPnGrp	PrPnGrp	Price Pnt Group	Price Point Group
+Game	WAKP	Promotion Item Data	ERDAT	A	Record Creation Date	 	ERDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Created On	On	Created On	Created On
+Game	WAKP	Promotion Item Data	ERNAM	A	Name of Person Responsible for Creating the Object	 	ERNAM	USNAM	 	 	X	 	 	 	CHAR	000012	000012	000000	Created By	Created	Created By	Created By
+Game	WAKP	Promotion Item Data	ETIAG	A	IS-R Labeling: material grouping (deactivated in 4.0)	 	W_ETIAG	ETIAG	 	TWEA	X	 	 	 	CHAR	000018	000018	000000	Labeling matl grpg	LaMatGrpg	Label.matl grpg	Labeling matl grpg
+Game	WAKP	Promotion Item Data	FBDAT	A	Earliest Order Date	 	W_FADAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Order from	Order from	Sales ord. from	Sales order from
+Game	WAKP	Promotion Item Data	FLDAT	A	Earliest delivery date	 	W_FLDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Deliv.from	Deliv.from	Delivery from	Delivery from
+Game	WAKP	Promotion Item Data	ITEM_CREAT_INDIC	A	Promotion Item Indicator for Transferred Materials	 	WPM_PROMO_ITEM	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Promotion Item Indicator for Transferred Materials	Item Ind.	Promo Item Indicator	Promotion Item Indicator
+Game	WAKP	Promotion Item Data	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Game	WAKP	Promotion Item Data	MATKL	A	Material Group	 	MATKL	MATKL	 	T023	 	 	 	 	CHAR	000009	000009	000000	Matl Group	Matl Group	Material Group	Material Group
+Game	WAKP	Promotion Item Data	MEAUF	A	Allocation table unit	 	W_MEAUF	MEINS	 	T006	X	 	 	 	UNIT	000003	000003	000000	AUn	Alloc. un	Alloc. tbl unit	Allocation tble unit
+Game	WAKP	Promotion Item Data	MEBME	A	Sales unit	 	W_MEBME	MEINS	X	T006	X	 	 	 	UNIT	000003	000003	000000	SUn	Sales unit	Sales unit	Sales unit
+Game	WAKP	Promotion Item Data	MEBPR	A	Order Price Unit (Purchasing)	 	BBPRM	MEINS	 	T006	X	 	 	 	UNIT	000003	000003	000000	OPU	OrderPr.Un	Order Price Un.	Order Price Unit
+Game	WAKP	Promotion Item Data	MEINS	A	Base unit of measure	 	W_MEINS	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	BUn	Unit	Base unit	Base unit of measure
+Game	WAKP	Promotion Item Data	MELOG	A	Logistics unit	 	W_MELOG	MEINS	 	T006	X	 	 	 	UNIT	000003	000003	000000	Un	Log. unit	Logistics unit	Logistics unit
+Game	WAKP	Promotion Item Data	MIAMG	A	Minimum order qty for promotional material	 	W_MIAMG	MENGE	 	 	X	 	WAKP	MEBME	QUAN	000013	000013	000003	Min. ord. qty	MinOrd.Qty	Min. order qty	Minimum order qty
+Game	WAKP	Promotion Item Data	NBPOS	A	No. of modules with this material as an item	 	W_NBPOS	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	No.Mo	No.modules	No. of modules	No. of modules
+Game	WAKP	Promotion Item Data	NDISP	A	Replenishment indicator	 	W_NDISP	CHAR2	 	 	X	 	 	 	CHAR	000002	000002	000000	Re	Replenish	Replenish. ID	Replenishment ID
+Game	WAKP	Promotion Item Data	NO_KALK	A	Price Activation w/o Price Calculation	 	NO_KALK	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	w/o clc	w/o calc.	w/o calculation	Without calculation
+Game	WAKP	Promotion Item Data	NVKP	A	Standard sales price	 	W_NVKP	PREIS	 	 	 	 	WAKP	WAELA	CURR	000011	000011	000002	Stand.SP	Stand.SP	Standard SP	Standard sales price
+Game	WAKP	Promotion Item Data	OFFER_ID	A	Offer ID for Price	 	WPM_OFFERID_PRICE	WPM_OFFERID	 	 	 	 	 	 	CHAR	000036	000036	000000	Offer ID for Price	OfferID Pr	OfferID Price	Offer ID for Price
+Game	WAKP	Promotion Item Data	OFFER_ID_DSC	A	Offer ID for Discount	 	WPM_OFFERID_DISCOUNT	WPM_OFFERID	 	 	 	 	 	 	CHAR	000036	000036	000000	Offer ID for Discount	OfferID DC	OfferID Discnt	Offer ID for Discount
+Game	WAKP	Promotion Item Data	OFFER_PRDGRP	A	Product Group in Offer (Price)	 	WPM_OFFER_PRODUCT_GROUP_PRICE	WPM_OFFER_PRODUCT_GROUP	 	 	 	 	 	 	NUMC	000003	000003	000000	PG P	ProdGrp Pr	Prod. Grp Price	Product Group Price
+Game	WAKP	Promotion Item Data	OFFER_PRDGRP_DSC	A	Product Group in Offer (Discount)	 	WPM_OFFER_PRODUCT_GROUP_DSCNT	WPM_OFFER_PRODUCT_GROUP	 	 	 	 	 	 	NUMC	000003	000003	000000	PG D	ProdGrp D.	Prod. Grp Disc.	Prod. Group Discount
+Game	WAKP	Promotion Item Data	OFFER_TYPE	A	Offer Type Price	 	RDM_OFFER_TYPE_PRICE	RDM_OFFER_TYPE_PRICE	 	 	 	 	 	 	CHAR	000002	000002	000000	OP	Price Offr	Price Offer	Offer Type Price
+Game	WAKP	Promotion Item Data	OFFER_TYPE_DSC	A	Offer Type Discount	 	RDM_OFFER_TYPE_DISCOUNT	RDM_OFFER_TYPE_DISCOUNT	 	 	 	 	 	 	CHAR	000002	000002	000000	OD	Discnt Off	Discount Offer	Offer Type Discount
+Game	WAKP	Promotion Item Data	PABBM	A	Planned Sales Qty. of Promotion Material in Sales Units	 	W_PABBM	MENGE	 	 	X	 	WAKP	MEBME	QUAN	000013	000013	000003	Pld sales qty	Pl.sls qty	Pld sales qty	Planned sales qty
+Game	WAKP	Promotion Item Data	PABBM_OFFER_DSC	A	Planned sales qty in sales units of material in discnt offer	 	W_PABBM_OFFER_DSC	MENGE	 	 	 	 	WAKP	MEBME	QUAN	000013	000013	000003	Plnd Sales Qty of Discnt-Offer Matl	PlnSaleQty	Planned Sales Qty	Plnd Sales Qty of Discnt-Offer Matl
+Game	WAKP	Promotion Item Data	PABBM_OFFER_PRC	A	Planned sales qty in sales units for material in price offer	 	W_PABBM_OFFER_PRC	MENGE	 	 	 	 	WAKP	MEBME	QUAN	000013	000013	000003	Plnd Sales Qty of Price-Offer Matl	PlnSaleQty	Planned Sales Qty	Plnd Sales Qty of Price-Offer Matl
+Game	WAKP	Promotion Item Data	PABLM	A	Planned Sales Qty of Promotion Material in Logistics Units	 	W_PABLM	MENGE	 	 	X	 	WAKP	MELOG	QUAN	000013	000013	000003	Logistics qty	Log. qty	Logistics qty	Logistics quantity
+Game	WAKP	Promotion Item Data	PLEKN	A	Basic purchase price: net/net - promotion item	 	W_PLEKN	PREIS	 	 	 	 	WAKP	WAEEK	CURR	000011	000011	000002	PP net/net	PP net/net	PP net/net	PP net/net
+Game	WAKP	Promotion Item Data	PLEKP	A	Purchase price for promotion item	 	W_PLEKP	PREIS	 	 	X	 	WAKP	WAEEK	CURR	000011	000011	000002	Pur. price	Pur. price	Purchase Price	Purchase Price
+Game	WAKP	Promotion Item Data	PLVKP	A	Sales price for promotion item	 	W_PLVKP	PREIS	 	 	X	 	WAKP	WAELA	CURR	000011	000011	000002	Promo. SP	Promo. SP	Sales Price	Promotion sls price
+Game	WAKP	Promotion Item Data	PUMEN	A	Promotion plan: sales volume at purchase price (net/net)	 	W_PUMEN	WERT	 	 	 	 	WAKP	WAEEK	CURR	000013	000013	000002	Pl.salesPPNet	PlSls PP-N	Pl.sales PP-NN	Pl.sales PP net/net
+Game	WAKP	Promotion Item Data	PUMEP	A	Promotion plan: mat. sales at PP in sales currency	 	W_PUMEP	WERT	 	 	X	 	WAKPD	WAE_EKWVK	CURR	000013	000013	000002	PlSales PP	PlSales PP	Pld sales at PP	Pld sales at PP
+Game	WAKP	Promotion Item Data	PUMVP	A	Promotion Plan Mat. Sales Vol. at Promo. Sales Price	 	W_PUMVP	WERT	 	 	X	 	WAKPD	WAE_EKWVK	CURR	000013	000013	000002	Pld sales SP	Pl.SalesSP	Pld sales at SP	Pld sales at SP
+Game	WAKP	Promotion Item Data	REB_PERC	A	Percentage Discount	 	REB_PERC	REB_PERC	 	 	 	 	 	 	DEC	000005	000005	000002	% Discnt	% Discount	Percent.Discnt	Percentage Discount
+Game	WAKP	Promotion Item Data	REB_STATUS	A	Discount Status	 	REB_STATUS	REB_STATUS	 	 	 	 	 	 	CHAR	000001	000001	000000	Status	Status	Discount Status	Discount Status
+Game	WAKP	Promotion Item Data	REB_VALUE	A	Value of Absolute Discount	 	REB_VALUE	WERT6	 	 	 	 	WAKP	WAELA	CURR	000011	000011	000002	Abs.Discount	Abs.Discnt	Abs.Discount	Fixed discount
+Game	WAKP	Promotion Item Data	RESKZ	A	Check Against Listing Rules/Listing Conditions	 	W_LCHECK	W_LCHECK	 	 	 	 	 	 	CHAR	000001	000001	000000	LCheck	List.Check	Listing Check	Listing Check
+Game	WAKP	Promotion Item Data	RGART	A	Return type for promotional material	 	W_RGART	RGART	 	 	X	 	 	 	CHAR	000001	000001	000000	RT	ReturnType	Return type	Return type
+Game	WAKP	Promotion Item Data	SATNR	A	Cross-Plant Configurable Material	 	SATNR	MATNR	 	MARA	X	 	 	 	CHAR	000040	000040	000000	Cross-plant CM	Conf. matl	Cross-plant CM	Cross-plant CM
+Game	WAKP	Promotion Item Data	SBDAT	A	Latest Order Date	 	W_SADAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Orders to	to	Sales order to	Sales order to
+Game	WAKP	Promotion Item Data	SLDAT	A	Latest delivery date	 	W_SLDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Del. to	to	Delivery to	Delivery to
+Game	WAKP	Promotion Item Data	SPDAT	A	Date on which promotion material is blocked for promotion	 	W_SPDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Block date	Block date	Item blocked on	Item blocked on
+Game	WAKP	Promotion Item Data	SPGRU	A	Reason for promotion block	 	W_SPGRU	SPGRU	 	 	X	 	 	 	CHAR	000001	000001	000000	BR	Blk.reason	Blocking reason	Blocking reason
+Game	WAKP	Promotion Item Data	VKKON	A	Create sales price condition records	 	W_VKKON	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	SC	SP cond.	SP conditions	Create SP conditions
+Game	WAKP	Promotion Item Data	VKKPS	A	Maintenance status of sales price conditions	 	W_VKKPS	VKKPS	 	 	X	 	 	 	CHAR	000001	000001	000000	Sales pr.	Sales pr.	Sales prices	Sales prices
+Game	WAKP	Promotion Item Data	VKORG	A	Sales Organization	 	VKORG	VKORG	 	TVKO	X	 	 	 	CHAR	000004	000004	000000	SOrg.	Sales org.	Sales Org.	Sales Organization
+Game	WAKP	Promotion Item Data	VK_AKTIV_AB	A	Sales prices active from	 	W_VK_AKTIV_AB	DATS	 	 	 	 	 	 	DATS	000008	000008	000000	ActiveFr	SPActiveFr	SP active from	SPrice active from
+Game	WAKP	Promotion Item Data	VK_AKTIV_BI	A	Sales price active to	 	W_VK_AKTIV_BI	DATS	 	 	 	 	 	 	DATS	000008	000008	000000	To	To	Active to	Active to
+Game	WAKP	Promotion Item Data	VPEIN	A	Sales price unit	 	VPEIN	DEC5	 	 	X	 	 	 	DEC	000005	000005	000000	SPUnit	SalesPr.Un	Sales price un	Sales price unit
+Game	WAKP	Promotion Item Data	VREGE	A	Retail Promotion: Allocation Rule Number	 	VREGE	SBELN	 	SVKO	X	 	 	 	CHAR	000010	000010	000000	AllocRule	AllocRule	Allocation Rule	Allocation Rule
+Game	WAKP	Promotion Item Data	VTWEG	A	Distribution Channel	 	VTWEG	VTWEG	 	TVKOV	X	 	 	 	CHAR	000002	000002	000000	DChl	Distr. Chl	Distr. Channel	Distribution Channel
+Game	WAKP	Promotion Item Data	VZKON	A	Create DC condition records	 	W_VZKON	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	DC	DC cond.	DC conditions	Create DC conditions
+Game	WAKP	Promotion Item Data	VZKPS	A	Maintenance status of DC conditions	 	W_VZKPS	VZKPS	 	 	 	 	 	 	CHAR	000001	000001	000000	DC prices	DC prices	DC tran. prices	DC transfer prices
+Game	WAKP	Promotion Item Data	WAEEK	A	Purchase price currency	 	W_WAEEK	WAERS	 	TCURC	X	 	 	 	CUKY	000005	000005	000000	PuCur	Pur. curr.	Pur. curr.	Pur. curr.
+Game	WAKP	Promotion Item Data	WAELA	A	Currency Current Promotion - Planning	 	W_WAELA	WAERS	 	TCURC	X	 	 	 	CUKY	000005	000005	000000	PlCny	Pln crrncy	Plnd crrncy	Plnd crrncy
+Game	WAKP	Promotion Item Data	ZATTR	A	Attribute	 	ZATTR	ZATTR	 	 	 	 	 	 	CHAR	000020	000020	000000	Attribute	Attribute	Attribute	Attribute
+Game	WAKP	Promotion Item Data	ZCOMMENT	A	Comment for Advert	 	ZCOMMENT	CHAR100	 	 	 	 	 	 	CHAR	000100	000100	000000	Comment for Advert	Comment	Comment for Advert	Comment for Advert
+Game	WAKP	Promotion Item Data	ZFEATURE	A	Feature Product	 	ZFEATURE	ZDE_FEATURE	 	 	 	 	 	 	CHAR	000001	000001	000000	Feature Product	Feature	Feature Product	Feature Product
+Game	WAKP	Promotion Item Data	ZIMAGEST	A	Image status	 	ZIMAGEST	ZIMAGEST	 	 	 	 	 	 	CHAR	000050	000050	000000	Image Status	Image ST	Image Status	Image Status
+Game	WAKP	Promotion Item Data	ZPAGEN	A	Page Number	 	ZPAGEN	NUMC3	 	 	 	 	 	 	NUMC	000003	000003	000000	Page Number	Page No.	Page Number	Page Number
+Game	WAKP	Promotion Item Data	ZPAGET	A	Page Type	 	ZPAGET	CHAR20	 	 	 	 	 	 	CHAR	000020	000020	000000	Page Type	Page Type	Page Type	Page Type
+Game	WAKP	Promotion Item Data	ZPOSITION	A	promotion position	 	ZPOSITION	ZPOSITION	 	 	 	 	 	 	CHAR	000005	000005	000000	Position	Position	Position	Position
+Game	WAKP	Promotion Item Data	ZUPLIFTQTY	A	Uplift Qty	 	ZUPLIFTQTY	ZUPLIFTQTY	 	 	 	 	 	 	NUMC	000013	000013	000000	Uplift Qty	Uplift Qty	Uplift Qty	Uplift Qty

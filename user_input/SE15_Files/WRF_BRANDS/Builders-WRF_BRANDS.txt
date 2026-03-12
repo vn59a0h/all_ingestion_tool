@@ -1,0 +1,4 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Builders	WRF_BRANDS	Markers	BRAND_ID	A	Brand	 	WRF_BRAND_ID	WRF_BRAND_ID	X	 	X	 	 	 	CHAR	000004	000004	000000	Brand	Brand	Brand	Brand
+Builders	WRF_BRANDS	Markers	BRAND_TYPE	A	"Brand Type (In-House Brand, Manufacturer Brand)"	 	WRF_BRAND_TYPE	WRF_BRAND_TYPE	 	 	 	 	 	 	CHAR	000001	000001	000000	Brand Type	Brand Type	Brand Type	Brand Type
+Builders	WRF_BRANDS	Markers	MANDT	A	Client	 	MANDT	MANDT	X	*	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client

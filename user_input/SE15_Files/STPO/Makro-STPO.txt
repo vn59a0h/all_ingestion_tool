@@ -1,0 +1,135 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Makro	STPO	BOM item	.INCLU--AP	A		ISADEC_CC_STPO	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	STPO	BOM item	.INCLU--AP	A		/CUM/APP_STPON	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	STPO	BOM item	.INCLUDE	A		CI_STPO	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	STPO	BOM item	.INCLUDE	A		/CUM/APP_STPO	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	STPO	BOM item	ABLAD	A		 	ABLAD	TEXT25	 	 	 	 	 	 	CHAR	000025	000025	000000				
+Makro	STPO	BOM item	AEDAT	A	Last Changed On	 	AEDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Chngd on	Chngd	Changed on	Changed on
+Makro	STPO	BOM item	AEHLP	A	Date Shift Hierarchy Indicator	 	CC_AEHLP	CC_AEHLP	 	 	 	 	 	 	NUMC	000002	000002	000000	HFld	Work Field	Work Field	Work Field
+Makro	STPO	BOM item	AENAM	A	Name of Person Who Changed Object	 	AENAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Changed By	By	Changed By	Changed By
+Makro	STPO	BOM item	AENNR	A	Change Number	 	AENNR	AENNR	 	AENR	 	 	 	 	CHAR	000012	000012	000000	Change No.	Change No.	Change Number	Change Number
+Makro	STPO	BOM item	ALEKZ	A	ALE indicator	 	CS_ALEKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	ALE	ALE ind.	ALE indicator	ALE indicator
+Makro	STPO	BOM item	ALPGR	A	Alternative item: group	 	CS_ALPGR	CHAR2	 	 	 	 	 	 	CHAR	000002	000002	000000	Grp	AltItemGrp	AltItemGroup	AltItemGroup
+Makro	STPO	BOM item	ALPOS	A	Indicator: alternative item	 	ALPOS	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	AltItm	Alt item	Alternat. item	Alternative item
+Makro	STPO	BOM item	ALPRF	A	Alternative item: ranking order	 	CS_ALPRF	NUM2	 	 	 	 	 	 	NUMC	000002	000002	000000	Pr	Priority	Priority	Priority
+Makro	STPO	BOM item	ALPST	A	Alternative item: strategy	 	CS_ALPST	CS_ALPST	 	 	 	 	 	 	CHAR	000001	000001	000000	Str	Strategy	Strategy	Strategy
+Makro	STPO	BOM item	ANDAT	A	Date record created on	 	ANDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Created	Created on	Created on	Created on
+Makro	STPO	BOM item	ANNAM	A	User who created record	 	ANNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Created by	By	Created by	Created by
+Makro	STPO	BOM item	AUSCH	A	Component scrap in percent	 	KAUSF	DEC3_2	 	 	 	 	 	 	DEC	000005	000005	000002	C.scrap	Comp.scrap	Component Scrap	Component scrap (%)
+Makro	STPO	BOM item	AVOAU	A	Operation scrap	 	AVOAU	DEC3_2	 	 	 	 	 	 	DEC	000005	000005	000002	OpScrap	OpScrap	Operation scrap	Operation scrap in %
+Makro	STPO	BOM item	AWAKZ	A	Selection indicator for configurable BOMs	 	AWAKZ	AWAKZ	 	 	 	 	 	 	CHAR	000001	000001	000000	 	Sel. ind.	Sel. ind.	Selection indicator
+Makro	STPO	BOM item	BEIKZ	A	Article Provision Indicator	 	BEIKZ	BEIKZ	 	T417	 	 	 	 	CHAR	000001	000001	000000	MP Ind.	ArtProvInd	Art. Prov. Ind.	Art. Provision Ind.
+Makro	STPO	BOM item	CADPO	A	CAD Indicator	 	CADPO	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	CAD	CAD Ind.	CAD Indicator	CAD Indicator
+Makro	STPO	BOM item	CLALT	A	Alternative Display Format	 	CLALT	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	D	Alt. disp.	Altern. display	Alternative display
+Makro	STPO	BOM item	CLASS	A	Class number	 	KLASSE_D	KLASSE	 	 	 	 	 	 	CHAR	000018	000018	000000	Class	Class	Class	Class
+Makro	STPO	BOM item	CLMUL	A	Multiple Selection Allowed	 	CLMULT	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	M	Multiple	Multiple Sel.	Multiple Selection
+Makro	STPO	BOM item	CLOBK	A	Required Component	 	CLOBK	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	R	Reqd Comp.	Reqd Component	Required Component
+Makro	STPO	BOM item	CLSZU	A	Classification number	 	CS_CLSZU	NUM8	 	 	 	 	 	 	NUMC	000008	000008	000000	Class.	Classif.	Classification	Classification
+Makro	STPO	BOM item	CSSTR	A	Average article purity in %	 	CSSTR	DEC3_2	 	 	 	 	 	 	DEC	000005	000005	000002	Purity	Purity	Art. purity	Art. purity in %
+Makro	STPO	BOM item	CUFACTOR	A		 	/CUM/CUFACTOR	/CUM/CUFACTOR	 	*	 	 	 	 	NUMC	000006	000006	000000				
+Makro	STPO	BOM item	CVIEW	A		 	ABTEILUNG	CHAR10	 	 	 	 	 	 	CHAR	000010	000010	000000				
+Makro	STPO	BOM item	DATUV	A	Valid-From Date	 	DATUV	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid From	Valid From	Valid From	Valid From
+Makro	STPO	BOM item	DOKAR	A	Document Type	 	DOKAR	DOKAR	 	TDWA	 	 	 	 	CHAR	000003	000003	000000	Ty.	Type	Document Type	Document Type
+Makro	STPO	BOM item	DOKNR	A	Document number	 	DOKNR	DOKNR	 	 	 	 	 	 	CHAR	000025	000025	000000	Document	Document	Document	Document
+Makro	STPO	BOM item	DOKTL	A	Document Part	 	DOKTL_D	DOKTL	 	 	 	 	 	 	CHAR	000003	000003	000000	DPt	Part	Document Part	Document Part
+Makro	STPO	BOM item	DOKVR	A	Document Version	 	DOKVR	DOKVR	 	 	 	 	 	 	CHAR	000002	000002	000000	Vs	Version	Doc. Version	Document Version
+Makro	STPO	BOM item	DSPST	A	Explosion type	 	CS_DISPO	CS_DISPO	 	T414	 	 	 	 	CHAR	000002	000002	000000	ExplType	Expl. type	Explosion type	Explosion type
+Makro	STPO	BOM item	DVDAT	A	Date of last date shift	 	DVDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Sch. on	Sched. on	Scheduled on	Scheduled on
+Makro	STPO	BOM item	DVNAM	A	Name of the user who carried out the date shift	 	DVNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Shifted	By	Date shifted by	Date shifted by
+Makro	STPO	BOM item	ECN_TO	A	Change Number To	 	AENRA	AENNR	 	 	 	 	 	 	CHAR	000012	000012	000000	Chg No. To	Chg No. To	Change No. To	Change Number To
+Makro	STPO	BOM item	ECN_TO_RKEY	A	Change Number To	 	AENRA	AENNR	 	 	 	 	 	 	CHAR	000012	000012	000000	Chg No. To	Chg No. To	Change No. To	Change Number To
+Makro	STPO	BOM item	EKGRP	A	Purchasing Group	 	EKGRP	EKGRP	 	T024	 	 	 	 	CHAR	000003	000003	000000	PGr	Purch. Grp	Purch. Group	Purchasing Group
+Makro	STPO	BOM item	EKORG	A	Purchasing Organization	 	EKORG	EKORG	 	T024E	 	 	 	 	CHAR	000004	000004	000000	POrg	Purch.Org.	Purchasing Org.	Purch. Organization
+Makro	STPO	BOM item	ERSKZ	A	Indicator: spare part	 	ERSKZ	ERSKZ	 	T413	 	 	 	 	CHAR	000001	000001	000000	Spare	Spare	Spare part ID	Spare part indicator
+Makro	STPO	BOM item	EWAHR	A	Usage probability in % (alternative item)	 	EWAHR	DEC3	 	 	 	 	 	 	DEC	000003	000003	000000	UsagePr	Usage prob	Usage prob.	Usage probability
+Makro	STPO	BOM item	FMENG	A	Fixed qty	 	FMNGE	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Fix	Fixed qty	Fixed quantity	Fixed quantity
+Makro	STPO	BOM item	FUNCID	A	Function Identifier	 	CCC_FUNCID	CHAR40	 	 	 	 	 	 	CHAR	000040	000040	000000	Function Identifier	FID	Function ID	Function Identifier
+Makro	STPO	BOM item	GUID	A	Temporarily not used	 	CS_CHAR22	SYCHAR22	 	 	 	 	 	 	CHAR	000022	000022	000000	Temporarily not used	Inactive	Not used	Temporarily not used
+Makro	STPO	BOM item	GUIDX	A	Global identification of an item's change status	 	CS_GUID	SYSUUID	 	 	 	 	 	 	RAW	000016	000016	000000	ID item chge status	Guid	Guid	ID item chge status
+Makro	STPO	BOM item	IDHIS	A	History counter	 	CS_IDHIS	NUMC5	 	 	 	 	 	 	NUMC	000005	000005	000000	History counter	Hist. ctr	History counter	History counter
+Makro	STPO	BOM item	IDNRK	A	BOM component	 	IDNRK	MATNR	 	 	 	 	 	 	CHAR	000018	000018	000000	Component	Component	Component	Component
+Makro	STPO	BOM item	IDPOS	A	Item group	 	CS_IDPOS	CS_IDPOS	 	 	 	 	 	 	CHAR	000020	000020	000000	Group	Item group	Item group	Item group
+Makro	STPO	BOM item	IDVAR	A	Component Variant	 	CS_IDVAR	CS_IDVAR	 	 	 	 	 	 	CHAR	000005	000005	000000	CmpVar	Comp. Var.	Comp. Variant	Component Variant
+Makro	STPO	BOM item	INSKZ	A	Instance indicator	 	INSKZ	X	 	 	 	 	 	 	CHAR	000001	000001	000000	 	Instance	Instance	Instance
+Makro	STPO	BOM item	INTRM	A	Intra Article	 	INTRM	MATNR	 	 	 	 	 	 	CHAR	000018	000018	000000	Intra Article	Intra Art.	Intra Article	Intra Article
+Makro	STPO	BOM item	ITMID	A	External identification of an item	 	CS_ITMID	CHAR8	 	 	 	 	 	 	CHAR	000008	000008	000000	Item ID	Item ID	Item ID	Item identification
+Makro	STPO	BOM item	ITSOB	A	Special procurement type for BOM item	 	CS_SOBSL	SOBSL	 	 	 	 	 	 	CHAR	000002	000002	000000	SPT	SP type	SpecProcurement	Special procurement
+Makro	STPO	BOM item	KLART	A	Class Type	 	KLASSENART	KLASSENART	 	TCLA	 	 	 	 	CHAR	000003	000003	000000	Ty.	Class Type	Class Type	Class Type
+Makro	STPO	BOM item	KNDBZ	A	Indicator: BOM item changed/selected via obj. dependencies	 	CS_KNDBZ	CHAR1	 	 	 	 	 	 	CHAR	000001	000001	000000	Chg	Ob.dep.chg	Obj.dep.change	Obj. dependency chg
+Makro	STPO	BOM item	KNDVB	A	Indicator: manual change to sales order BOM	 	CS_KNDVB	CHAR1	 	 	 	 	 	 	CHAR	000001	000001	000000	M.chg	Manual chg	Manual change	Manual change indic.
+Makro	STPO	BOM item	KNOBJ	A	Number of Object with Assigned Dependencies	 	KNOBJ	KNOBJ	 	 	 	 	 	 	NUMC	000018	000018	000000	Object-to-dependency assignment number	Assgmt no.	Assgmt no.	Assignment number
+Makro	STPO	BOM item	KSTKN	A	Node number of original sales order BOM item	 	CS_KSTKN	KNTNR	 	 	 	 	 	 	NUMC	000008	000008	000000	Node	Node	Item node	Item node
+Makro	STPO	BOM item	KSTNR	A	Bill of material for original sales order BOM item	 	CS_KSTNR	STNUM	 	 	 	 	 	 	CHAR	000008	000008	000000	BOM	BOM	BOM	Bill of material
+Makro	STPO	BOM item	KSTPZ	A	Counter for original sales order BOM item	 	CS_KSTPZ	CIM_COUNT	 	 	 	 	 	 	NUMC	000008	000008	000000	Counter	Counter	Counter	Counter
+Makro	STPO	BOM item	KSTTY	A	BOM category of original sales order BOM item	 	CS_KSTTY	STLTY	 	 	 	 	 	 	CHAR	000001	000001	000000	BOMcat	BOM cat	BOM category	BOM category
+Makro	STPO	BOM item	KZCLB	A	Indicator: classification as selection condition	 	CS_KZCLB	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	SCon	Sel. cond.	as sel. cond.	as selection cond.
+Makro	STPO	BOM item	KZKUP	A	Indicator: co-product	 	KZKUP	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Co-pd	Co-product	Co-product	Co-product
+Makro	STPO	BOM item	KZNFP	A	Indicator: Follow-Up Item	 	CS_KZNFP	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Fol.	Follow-Up	Follow-Up Item	Follow-Up Item
+Makro	STPO	BOM item	LGORT	A	Issue location for production order	 	CSLGO	LGORT	 	T001L	 	 	 	 	CHAR	000004	000004	000000	IsLoc	Prod.SLoc.	Prod.stor.loc.	Prod. stor. location
+Makro	STPO	BOM item	LIFNR	A	Account Number of Supplier	 	LIFNR	LIFNR	 	LFA1	 	 	 	 	CHAR	000010	000010	000000	Supplier	Supplier	Supplier	Supplier
+Makro	STPO	BOM item	LIFZT	A	Delivery time in days	 	LIFZT	DEC3	 	 	 	 	 	 	DEC	000003	000003	000000	Del time	Del time	Del time (days)	Delivery time (days)
+Makro	STPO	BOM item	LKENZ	A	Deletion Indicator	 	LKENZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	DeID	Delet.Ind.	Deletion Ind.	Deletion Indicator
+Makro	STPO	BOM item	LTXSP	A	"Long Text Language, for Creation of a Change Document"	 	LTXSP_CP	SPRAS	 	T002	 	 	 	 	LANG	000001	000001	000000	Ltxt La.	Ltxt Lang.	Long Text Lang	Long Text Language
+Makro	STPO	BOM item	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Makro	STPO	BOM item	MATKL	A	Merchandise Category	 	MATKL	MATKL	 	T023	 	 	 	 	CHAR	000009	000009	000000	Mdse Cat.	Mdse Cat.	Mdse Catgry	Merchandise Category
+Makro	STPO	BOM item	MEINS	A	Component unit of measure	 	KMPME	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	Un	Comp unit	Component unit	Component unit
+Makro	STPO	BOM item	MENGE	A	Component quantity	 	KMPMG	MENGV13	 	 	 	 	STPO	MEINS	QUAN	000013	000013	000003	Quantity	Quantity	Quantity	Component quantity
+Makro	STPO	BOM item	NETAU	A	Indicator: Net scrap	 	NETAU	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Net ID	Net ID	Net indicator	Net indicator
+Makro	STPO	BOM item	NFEAG	A	Discontinuation group	 	CS_NFEAG	CHAR2	 	 	 	 	 	 	CHAR	000002	000002	000000	DisGp	Disc. grp	Discont. group	Discont. group
+Makro	STPO	BOM item	NFGRP	A	Follow-up group	 	CS_NFGRP	CHAR2	 	 	 	 	 	 	CHAR	000002	000002	000000	FolGp	Fol. group	Follow-up group	Follow-up group
+Makro	STPO	BOM item	NFMAT	A	Follow-up article in BOM item - NOT IN USE	 	CS_NFMAT	MATNR	 	MARA	 	 	 	 	CHAR	000018	000018	000000	Follow-Up Article	Fol-UpMatl	Follow-Up Artl	Follow-Up Article
+Makro	STPO	BOM item	NLFMV	A	Unit for lead-time offset for operation	 	CS_NLFMV	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	LTO unit	Un	Oper. LTO unit	Oper. LTO unit
+Makro	STPO	BOM item	NLFZT	A	Lead-time offset	 	NLFZT	NLFZT	 	 	 	 	 	 	DEC	000003	000003	000000	LTOffst	LT offset	Lead-tm offset	Lead-time offset
+Makro	STPO	BOM item	NLFZV	A	Lead-time offset for operation	 	CS_NLFZV	NLFZT	 	 	 	 	 	 	DEC	000003	000003	000000	Oper. LTO	Oper. LTO	Oper. LT offset	Oper. LT offset
+Makro	STPO	BOM item	OBJTY	A	Object type (BOM item)	 	OBJTY	OBJTY	 	 	 	 	 	 	CHAR	000001	000001	000000	OTp	Obj type	Object Type	Object Type
+Makro	STPO	BOM item	PEINH	A	Price Unit	 	PEINH	PACK3	 	 	 	 	 	 	DEC	000005	000005	000000	per	/	Price Unit	Price Unit
+Makro	STPO	BOM item	POSNR	A	BOM Item Number	 	SPOSN	SPOSN	 	 	 	 	 	 	CHAR	000004	000004	000000	Item	Item	Item	Item Number
+Makro	STPO	BOM item	POSTP	A	Item Category (Bill of Material)	 	POSTP	POSTP	 	T418	 	 	 	 	CHAR	000001	000001	000000	ICt	Item Cat.	Item Category	Item Category
+Makro	STPO	BOM item	POTPR	A	Resulting item category	 	POTPR	POSTP	 	T418	 	 	 	 	CHAR	000001	000001	000000	ResICt	Res. ICt	Res. item cat.	Res. item category
+Makro	STPO	BOM item	POTX1	A	BOM Item Text (Line 1)	 	POTX1	TEXT40	 	 	 	 	 	 	CHAR	000040	000040	000000	Item Text Line 1	Item Text	Item Text	Item Text
+Makro	STPO	BOM item	POTX2	A	BOM item text (line 2)	 	POTX2	TEXT40	 	 	 	 	 	 	CHAR	000040	000040	000000	Item text line 2	Item text	Item text	Item text 2
+Makro	STPO	BOM item	PREIS	A	Price	 	CPREI	WERT11	 	 	 	 	T001	WAERS	CURR	000011	000011	000002	Price	Price	Price	Price
+Makro	STPO	BOM item	PRVBE	A	Production Supply Area	 	PRVBE	PRVBE	 	PVBE	 	 	 	 	CHAR	000010	000010	000000	SupplyArea	SupplyArea	Supply Area	Prodn Supply Area
+Makro	STPO	BOM item	PSWRK	A	Issuing site	 	PSWRK	WERKS	 	T001W	 	 	 	 	CHAR	000004	000004	000000	Site	Site	Issuing site	Issuing site
+Makro	STPO	BOM item	REKRI	A	Indicator: BOM is recursive	 	REKRI	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Rec	Recursive	Recursive	Recursive
+Makro	STPO	BOM item	REKRS	A	Indicator: recursiveness allowed	 	REKRS	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Allowed	Rec allowd	Rec. allowed	Recurs. allowed
+Makro	STPO	BOM item	RFORM	A	Formula key	 	RFORM	RFORM	 	T418F	 	 	 	 	CHAR	000002	000002	000000	Formula	Formula	Formula key	Formula key
+Makro	STPO	BOM item	RFPNT	A	Reference point for BOM transfer	 	CN_RFPNT	CN_RFPNT	 	TCNRFP	 	 	 	 	CHAR	000020	000020	000000	Reference point	Ref. point	Reference point	Reference point
+Makro	STPO	BOM item	ROANZ	A	Number of variable-size items	 	ROANZ	MENG13	 	 	 	 	RC29P	ROAME	QUAN	000013	000013	000003	No of VS items	Number	Number	No of var-size items
+Makro	STPO	BOM item	ROMEI	A	Unit of measure for sizes 1 to 3	 	ROMEI	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	SzUn	Size unit	Size unit	Size unit
+Makro	STPO	BOM item	ROMEN	A	Quantity of variable-size item	 	ROMEN	MENG13	 	 	 	 	STPO	MEINS	QUAN	000013	000013	000003	Qty var-size item	Qty VSI	Qty Var-sz item	Qty of var-size item
+Makro	STPO	BOM item	ROMS1	A	Size 1	 	ROMS1	MENG13	 	 	 	 	STPO	ROMEI	QUAN	000013	000013	000003	Size 1	Size 1	Size 1	Size 1
+Makro	STPO	BOM item	ROMS2	A	Size 2	 	ROMS2	MENG13	 	 	 	 	STPO	ROMEI	QUAN	000013	000013	000003	Size 2	Size 2	Size 2	Size 2
+Makro	STPO	BOM item	ROMS3	A	Size 3	 	ROMS3	MENG13	 	 	 	 	STPO	ROMEI	QUAN	000013	000013	000003	Size 3	Size 3	Size 3	Size 3
+Makro	STPO	BOM item	RVREL	A	Indicator: item relevant to sales	 	RVREL	RVREL	 	TVRL	 	 	 	 	CHAR	000001	000001	000000	Sales	Sales	Sales	Relevant to sales
+Makro	STPO	BOM item	SAKTO	A	Cost element	 	SAKTO	SAKNR	 	 	 	 	 	 	CHAR	000010	000010	000000	Cost elem.	Cost elem.	Cost element	Cost element
+Makro	STPO	BOM item	SANFE	A	Indicator: item relevant to production	 	SANFE	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Prod.	Production	Production	Production relevant
+Makro	STPO	BOM item	SANIN	A	Indicator: item relevant to site maintenance	 	SANIN	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	PM	PM	Site maint.	Site maintenance
+Makro	STPO	BOM item	SANKA	A	Indicator for relevancy to costing	 	CS_SANKA	CK_SELKZ	 	TCK08	 	 	 	 	CHAR	000001	000001	000000	Costing	Costing	CostingRelevncy	Relevancy to costing
+Makro	STPO	BOM item	SANKO	A	Indicator: item relevant to engineering	 	SANKO	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Eng/des.	Engineer.	Engineering	Engineering/design
+Makro	STPO	BOM item	SANVS	A	Indicator: high-level configuration	 	SANVS	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	HL conf	HL conf.	HL confign	HL configuration
+Makro	STPO	BOM item	SCHGT	A	Indicator: Bulk Article	 	SCHGT	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Bulk	Bulk Artl	Bulk Article	Bulk Article
+Makro	STPO	BOM item	SGT_CATV	A	Segmentation Value	 	SGT_CATV	SGT_SRCA	 	 	 	 	 	 	CHAR	000016	000016	000000	Segmentation Value	Seg. Value	Seg. Value	Segmentation Value
+Makro	STPO	BOM item	SGT_CMKZ	A	Segmentation Maintained for BOM Components	 	SGT_CMKZ	CHAR1	 	 	 	 	 	 	CHAR	000001	000001	000000	SM	Seg. maint	Seg. maintained	Segment maintained
+Makro	STPO	BOM item	SORTF	A	Sort String	 	SORTP	CHAR10	 	 	 	 	 	 	CHAR	000010	000010	000000	SortStrng	SortStrng	Sort String	Sort String
+Makro	STPO	BOM item	STKKZ	A	PM assembly indicator	 	STKKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	PMAssm	PM assm	PM assembly	PM assembly
+Makro	STPO	BOM item	STLKN	A	BOM item node number	 	STLKN	KNTNR	X	 	X	 	 	 	NUMC	000008	000008	000000	Node	Nodes	Item node	Item node
+Makro	STPO	BOM item	STLNR	A	Bill of material	 	STNUM	STNUM	X	 	X	 	 	 	CHAR	000008	000008	000000	BOM	BOM	BOM	Bill of material
+Makro	STPO	BOM item	STLTY	A	BOM category	 	STLTY	STLTY	X	 	X	 	 	 	CHAR	000001	000001	000000	BOMcat	BOM cat	BOM category	BOM category
+Makro	STPO	BOM item	STPOZ	A	Internal counter	 	CIM_COUNT	CIM_COUNT	X	 	X	 	 	 	NUMC	000008	000008	000000	Counter	Counter	Counter	Counter
+Makro	STPO	BOM item	STVKN	A	Inherited node number of BOM item	 	STVKN	KNTNR	 	 	 	 	 	 	NUMC	000008	000008	000000	Node	Node	Item node	Item node
+Makro	STPO	BOM item	TECHV	A	Technical status from	 	TECHV	TECHS	 	 	 	 	 	 	CHAR	000012	000012	000000	Tech st from	T st from	Tech st from	Tech status from
+Makro	STPO	BOM item	TPEKZ	A	Indicator: restrictions exist	 	TPEKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Res	Restr.	Restr.	Restrictions exist
+Makro	STPO	BOM item	UPSKZ	A	Indicator: sub-items exist	 	UPSKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	SIs	Sub-itm ID	Sub-item ID	Sub-item indicator
+Makro	STPO	BOM item	VACKZ	A	Indicator: not displayed in automatic configuration	 	VACKZ	X	 	 	 	 	 	 	CHAR	000001	000001	000000	 	N.Dis.AC	N.Dis.AC	N.Dis.AC
+Makro	STPO	BOM item	VALID_TO	A	Valid-to date	 	DATUB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid to	-	to	Valid to
+Makro	STPO	BOM item	VALID_TO_RKEY	A	Valid-to date	 	DATUB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid to	-	to	Valid to
+Makro	STPO	BOM item	VALKZ	A	Indicator: item in more than one alternative	 	VALKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	AltID	Alt ID	Alt ID	Alt ID
+Makro	STPO	BOM item	VCEKZ	A	Indicator: not displayed in configuration editor	 	VCEKZ	X	 	 	 	 	 	 	CHAR	000001	000001	000000	 	N.Dis.CE	N.Dis.CE	N.Dis.CE
+Makro	STPO	BOM item	VERTI	A	Distribution key for component consumption	 	SA_VERTI	SA_VERTL	 	T437V	 	 	 	 	CHAR	000004	000004	000000	DKey	Distribut.	Distribution	Distribution key
+Makro	STPO	BOM item	VGKNT	A	Predecessor Node	 	VGKNT	KNTNR	 	 	 	 	 	 	NUMC	000008	000008	000000	Pre node	Pre node	Previous node	Predecessor Node
+Makro	STPO	BOM item	VGPZL	A	Previous item counter	 	VGPZL	CIM_COUNT	 	 	 	 	 	 	NUMC	000008	000008	000000	Prev itm ct	Counter	Prev item count	Prev item counter
+Makro	STPO	BOM item	VSTKZ	A	Indicator: not displayed in single-level configuration	 	VSTKZ	X	 	 	 	 	 	 	CHAR	000001	000001	000000	N.Dis	N.Dis.ST	N.Dis.ST	N.Dis.ST
+Makro	STPO	BOM item	WAERS	A	Currency Key	 	WAERS	WAERS	 	TCURC	 	 	 	 	CUKY	000005	000005	000000	Crcy	Currency	Currency	Currency
+Makro	STPO	BOM item	WEBAZ	A	Goods Receipt Processing Time in Days	 	WEBAZ	DEC3	 	 	 	 	 	 	DEC	000003	000003	000000	GRT	GR ProcTme	GR Proc. Time	GR Processing Time
+Makro	STPO	BOM item	WEMPF	A	Goods Recipient/Ship-To Party	 	WEMPF	WEMPF	 	 	 	 	 	 	CHAR	000012	000012	000000	Recipient	Recipient	Recipient	Goods recipient

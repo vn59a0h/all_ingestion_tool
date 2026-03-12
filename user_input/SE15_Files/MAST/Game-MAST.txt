@@ -1,0 +1,15 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Game	MAST	Material to BOM Link	AEDAT	A	Last Changed On	 	AEDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Chngd On	Chngd	Changed On	Changed On
+Game	MAST	Material to BOM Link	AENAM	A	Name of Person Who Changed Object	 	AENAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Changed By	By	Changed By	Changed By
+Game	MAST	Material to BOM Link	ANDAT	A	Date Record Created On	 	ANDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Created	Created On	Created On	Created On
+Game	MAST	Material to BOM Link	ANNAM	A	User who created record	 	ANNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Created by	By	Created by	Created by
+Game	MAST	Material to BOM Link	CSLTY	A	Indicator: configured material (material variant)	 	CSLTY	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Cfg.mat	Conf. matl	Configured matl	Configured material
+Game	MAST	Material to BOM Link	LOSBS	A	To Lot Size	 	LOSBS	MENG13	 	 	 	 	STKO	BMEIN	QUAN	000013	000013	000003	To Lot Size	To	To Lot Size	To Lot Size
+Game	MAST	Material to BOM Link	LOSVN	A	From Lot Size	 	LOSVN	MENG13	 	 	 	 	STKO	BMEIN	QUAN	000013	000013	000003	From Lot Size	Frm Lot Sz	From Lot Size	From Lot Size
+Game	MAST	Material to BOM Link	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Game	MAST	Material to BOM Link	MATERIAL_BOM_KEY	A	Material BOM Concatenated Key	 	CS_MATBOM_KEY	 	 	 	 	 	 	 	CHAR	000090	000090	000000	Material BOM concatenated key	MBOM key	MBOM key	Material BOM concatenated key
+Game	MAST	Material to BOM Link	MATNR	A	Material Number	 	MATNR	MATNR	X	MARA	X	 	 	 	CHAR	000040	000040	000000	Material	Material	Material	Material
+Game	MAST	Material to BOM Link	STLAL	A	Alternative BOM	 	STALT	ALTNR	X	 	X	 	 	 	CHAR	000002	000002	000000	AltBOM	Alt. BOM	Alternative	Alternative BOM
+Game	MAST	Material to BOM Link	STLAN	A	BOM Usage	 	STLAN	STLAN	X	T416	X	 	 	 	CHAR	000001	000001	000000	BOM Usg	BOM Usage	Usage	BOM Usage
+Game	MAST	Material to BOM Link	STLNR	A	Bill of Material	 	STNUM	STNUM	X	 	X	 	 	 	CHAR	000008	000008	000000	BOM	BOM	BOM	Bill of Material
+Game	MAST	Material to BOM Link	WERKS	A	Plant	 	WERKS_D	WERKS	X	T001W	X	 	 	 	CHAR	000004	000004	000000	Plnt	Plant	Plant	Plant

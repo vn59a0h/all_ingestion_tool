@@ -1,0 +1,102 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Makro	WAKP	Promotion Item Data	.INCLU--AP	A		ZAWAKP	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	WAKP	Promotion Item Data	.INCLU--AP	A		AUPO_ASTRAVAR	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	WAKP	Promotion Item Data	ABELN	A		 	ABELN	ABELN	 	AUKO	X	 	 	 	CHAR	000010	000010	000000				
+Makro	WAKP	Promotion Item Data	ABELP	A		 	ABELP	ABELP	 	AUPO	 	 	 	 	NUMC	000005	000005	000000				
+Makro	WAKP	Promotion Item Data	ACTIV	A	No. of successful price activations	 	W_ACTIV	INT1	 	 	 	 	 	 	INT1	000003	000003	000000	Act	Activat.	Activations	Activations
+Makro	WAKP	Promotion Item Data	AEDAT	A	Last Changed On	 	AEDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Chngd on	Chngd	Changed on	Changed on
+Makro	WAKP	Promotion Item Data	AENAM	A	Name of Person Who Changed Object	 	AENAM	USNAM	 	 	X	 	 	 	CHAR	000012	000012	000000	Changed By	By	Changed By	Changed By
+Makro	WAKP	Promotion Item Data	AKBSP	A	"Item status, listing"	 	W_AKBSP	LISTSH	 	 	X	 	 	 	CHAR	000001	000001	000000	LS	Listing	Listing	Listing
+Makro	WAKP	Promotion Item Data	AKLIZ	A	Planned delivery time for promotional goods	 	W_PLIFZ	DEC3	 	 	X	 	 	 	DEC	000003	000003	000000	PDT	Pl.delTime	Plnd del. time	Planned deliv. time
+Makro	WAKP	Promotion Item Data	AKPOS	A	Promotion Item Number	 	W_AKPOS	NUMC6	 	 	X	 	 	 	NUMC	000006	000006	000000	Item	Item	Item Number	Item Number
+Makro	WAKP	Promotion Item Data	AKTHE	A	Promotion theme	 	W_AKTHE	THEMA	 	TWAT	X	 	 	 	CHAR	000004	000004	000000	Thm	Theme	Theme	Theme
+Makro	WAKP	Promotion Item Data	AKTNR	A	Promotion	 	WAKTION	WAKTION	X	WAKH	X	 	 	 	CHAR	000010	000010	000000	Promotion	Promotion	Promotion	Promotion
+Makro	WAKP	Promotion Item Data	APSTP	A	Item category of allocation table	 	APSTP	APSTP	 	T621	X	 	 	 	CHAR	000004	000004	000000	I	ICat	Item category	Item category
+Makro	WAKP	Promotion Item Data	ARTNR	A	Article Number	 	MATNR	MATNR	X	MARA	X	 	 	 	CHAR	000018	000018	000000	Article	Article	Article	Article
+Makro	WAKP	Promotion Item Data	ASTRA	A	Retail Promotion: Allocation Strategy	 	W_ASTRA	ASTRA	 	T627	 	 	 	 	CHAR	000004	000004	000000	Strategy	Strategy	Alloc. Strategy	Allocation Strategy
+Makro	WAKP	Promotion Item Data	ASTRA_VAR	A	Allocation Strategy Variant	 	ASTRA_VAR	VARIANT	 	*	 	 	 	 	CHAR	000014	000014	000000	Allocation Strategy Variant	Var.Strat.	Alloc.Strat.Variant	Allocation Strategy Variant
+Makro	WAKP	Promotion Item Data	AUFME	A	Promotion plan: Article allocation table quantity	 	W_AUFME	MENGE	 	 	X	 	WAKP	MEAUF	QUAN	000013	000013	000003	Alloc. qnty	Alloc. qty	Alloc. tbl qty	Alloc. table qnty
+Makro	WAKP	Promotion Item Data	BATNR	A	Allocation article number	 	BSTARTNR	MATNR	 	MARA	 	 	 	 	CHAR	000018	000018	000000	Allocation art.	AllocArt.	Allocation art.	Alloc. article no.
+Makro	WAKP	Promotion Item Data	BEDAT	A	Order date with vendor	 	W_BEDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	OrDteVen	OrDateVend	Order date vend	Order date with vend
+Makro	WAKP	Promotion Item Data	BEKTY	A	Promotion announcement category	 	W_BEKTY	AAVIT	 	T626	 	 	 	 	CHAR	000004	000004	000000	Cat	Ann.cat.	Announce. cat.	Announcem. category
+Makro	WAKP	Promotion Item Data	BZQFI	A	Supply Source Determination Status	 	W_BZQFI	BZQFA	 	 	 	 	 	 	CHAR	000001	000001	000000	S	Srce	SupplySourceDet	Supply Source Deter.
+Makro	WAKP	Promotion Item Data	ECKPKZ	A	Indicates whether price point tables should override price	 	F_VKPKZ	FLAG	 	 	 	 	 	 	CHAR	000001	000001	000000	PrPnt	Price pnt	Adjust pr. pnt	Adjust price points
+Makro	WAKP	Promotion Item Data	EKERV	A	Promotion: Purchase price determination sequence	 	W_EKERV	EKERV	 	TWEV	 	 	 	 	CHAR	000002	000002	000000	PPDtSq	PP DetSeq	PP det. seq.	PP determ. sequence
+Makro	WAKP	Promotion Item Data	EKGRP	A	Purchasing Group	 	EKGRP	EKGRP	 	T024	X	 	 	 	CHAR	000003	000003	000000	PGr	Purch. Grp	Purch. Group	Purchasing Group
+Makro	WAKP	Promotion Item Data	EKKON	A	Create purchase price condition records	 	W_EKKON	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	PC	PP cond.	PP conditions	Create PP conditions
+Makro	WAKP	Promotion Item Data	EKKPS	A	Maintenance status of purchase price conditions	 	W_EKKPS	EKKPS	 	 	X	 	 	 	CHAR	000001	000001	000000	Purch. pr.	Purch. pr.	Purchase prices	Purchase prices
+Makro	WAKP	Promotion Item Data	EKORG	A	Purchasing Organization	 	EKORG	EKORG	 	T024E	X	 	 	 	CHAR	000004	000004	000000	POrg	Purch.Org.	Purchasing Org.	Purch. Organization
+Makro	WAKP	Promotion Item Data	EPEIN	A	Price Unit	 	EPEIN	DEC5	 	 	X	 	 	 	DEC	000005	000005	000000	Per	Per	Price Unit	Price Unit
+Makro	WAKP	Promotion Item Data	EPRGR	A	"Price Point Group, Promotion Item"	 	W_EPRGR	EPRGR	 	 	 	 	 	 	CHAR	000006	000006	000000	PrPnGrp	PrPnGrp	Price Pnt Group	Price Point Group
+Makro	WAKP	Promotion Item Data	ERDAT	A	Record Created On	 	ERDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Created On	On	Created On	Created On
+Makro	WAKP	Promotion Item Data	ERNAM	A	Name of Person Responsible for Creating the Object	 	ERNAM	USNAM	 	 	X	 	 	 	CHAR	000012	000012	000000	Created By	Created	Created By	Created By
+Makro	WAKP	Promotion Item Data	ETIAG	A	IS-R Labeling: article grouping (deactivated in 4.0)	 	W_ETIAG	ETIAG	 	TWEA	X	 	 	 	CHAR	000018	000018	000000	Labeling artl grpg	LaMatGrpg	Label.artl grpg	Labeling artl grpg
+Makro	WAKP	Promotion Item Data	FBDAT	A	Earliest Order Date	 	W_FADAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Order from	Order from	Sales ord. from	Sales order from
+Makro	WAKP	Promotion Item Data	FLDAT	A	Earliest delivery date	 	W_FLDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Deliv.from	Deliv.from	Delivery from	Delivery from
+Makro	WAKP	Promotion Item Data	ITEM_CREAT_INDIC	A	Promotion Item Indicator for Transferred Articles	 	WPM_PROMO_ITEM	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Promotion Item Indicator for Transferred Articles	Item Ind.	Promo Item Indicator	Promotion Item Indicator
+Makro	WAKP	Promotion Item Data	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Makro	WAKP	Promotion Item Data	MATKL	A	Merchandise Category	 	MATKL	MATKL	 	T023	 	 	 	 	CHAR	000009	000009	000000	Mdse Cat.	Mdse Cat.	Mdse Catgry	Merchandise Category
+Makro	WAKP	Promotion Item Data	MEAUF	A	Allocation table unit	 	W_MEAUF	MEINS	 	T006	X	 	 	 	UNIT	000003	000003	000000	AUn	Alloc. un	Alloc. tbl unit	Allocation tble unit
+Makro	WAKP	Promotion Item Data	MEBME	A	Sales unit	 	W_MEBME	MEINS	X	T006	X	 	 	 	UNIT	000003	000003	000000	SUn	Sales unit	Sales unit	Sales unit
+Makro	WAKP	Promotion Item Data	MEBPR	A	Order Price Unit (Purchasing)	 	BBPRM	MEINS	 	T006	X	 	 	 	UNIT	000003	000003	000000	OPU	OrderPr.Un	Order Price Un.	Order Price Unit
+Makro	WAKP	Promotion Item Data	MEINS	A	Base unit of measure	 	W_MEINS	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	BUn	Unit	Base unit	Base unit of measure
+Makro	WAKP	Promotion Item Data	MELOG	A	Logistics unit	 	W_MELOG	MEINS	 	T006	X	 	 	 	UNIT	000003	000003	000000	Un	Log. unit	Logistics unit	Logistics unit
+Makro	WAKP	Promotion Item Data	MIAMG	A	Minimum order qty for promotional article	 	W_MIAMG	MENGE	 	 	X	 	WAKP	MEBME	QUAN	000013	000013	000003	Min. ord. qty	MinOrd.Qty	Min. order qty	Minimum order qty
+Makro	WAKP	Promotion Item Data	NBPOS	A	No. of modules with this article as an item	 	W_NBPOS	INT2	 	 	X	 	 	 	INT2	000005	000005	000000	No.Mo	No.modules	No. of modules	No. of modules
+Makro	WAKP	Promotion Item Data	NDISP	A	Replenishment indicator	 	W_NDISP	CHAR2	 	 	X	 	 	 	CHAR	000002	000002	000000	Re	Replenish	Replenish. ID	Replenishment ID
+Makro	WAKP	Promotion Item Data	NO_KALK	A	Price Activation w/o Price Calculation	 	NO_KALK	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	w/o clc	w/o calc.	w/o calculation	Without calculation
+Makro	WAKP	Promotion Item Data	NVKP	A	Standard sales price	 	W_NVKP	PREIS	 	 	 	 	WAKP	WAELA	CURR	000011	000011	000002	Stand.SP	Stand.SP	Standard SP	Standard sales price
+Makro	WAKP	Promotion Item Data	OFFER_ID	A	Offer ID for Price	 	WPM_OFFERID_PRICE	WPM_OFFERID	 	 	 	 	 	 	CHAR	000036	000036	000000	Offer ID for Price	OfferID Pr	OfferID Price	Offer ID for Price
+Makro	WAKP	Promotion Item Data	OFFER_ID_DSC	A	Offer ID for Discount	 	WPM_OFFERID_DISCOUNT	WPM_OFFERID	 	 	 	 	 	 	CHAR	000036	000036	000000	Offer ID for Discount	OfferID DC	OfferID Discnt	Offer ID for Discount
+Makro	WAKP	Promotion Item Data	OFFER_PRDGRP	A	Product Group in Offer (Price)	 	WPM_OFFER_PRODUCT_GROUP_PRICE	WPM_OFFER_PRODUCT_GROUP	 	 	 	 	 	 	NUMC	000003	000003	000000	SG P	ProdGrp Pr	Prod. Grp Price	Product Group Price
+Makro	WAKP	Promotion Item Data	OFFER_PRDGRP_DSC	A	Product Group in Offer (Discount)	 	WPM_OFFER_PRODUCT_GROUP_DSCNT	WPM_OFFER_PRODUCT_GROUP	 	 	 	 	 	 	NUMC	000003	000003	000000	SG D	ProdGrp D.	Prod. Grp Disc.	Prod. Group Discount
+Makro	WAKP	Promotion Item Data	OFFER_TYPE	A	Offer Type Price	 	RDM_OFFER_TYPE_PRICE	RDM_OFFER_TYPE_PRICE	 	 	 	 	 	 	CHAR	000002	000002	000000	OP	Price Offr	Price Offer	Offer Type Price
+Makro	WAKP	Promotion Item Data	OFFER_TYPE_DSC	A	Offer Type Discount	 	RDM_OFFER_TYPE_DISCOUNT	RDM_OFFER_TYPE_DISCOUNT	 	 	 	 	 	 	CHAR	000002	000002	000000	OD	Discnt Off	Discount Offer	Offer Type Discount
+Makro	WAKP	Promotion Item Data	PABBM	A	Planned Sales Qty. of Promotion Article in Sales Units	 	W_PABBM	MENGE	 	 	X	 	WAKP	MEBME	QUAN	000013	000013	000003	Pld sales qty	Pl.sls qty	Pld sales qty	Planned sales qty
+Makro	WAKP	Promotion Item Data	PABBM_OFFER_DSC	A	Planned sales qty in sales units of article in discnt offer	 	W_PABBM_OFFER_DSC	MENGE	 	 	 	 	WAKP	MEBME	QUAN	000013	000013	000003	Plnd Sales Qty of Discnt-Offer Artl	PlnSaleQty	Planned Sales Qty	Plnd Sales Qty of Discnt-Offer Artl
+Makro	WAKP	Promotion Item Data	PABBM_OFFER_PRC	A	Planned sales qty in sales units for article in price offer	 	W_PABBM_OFFER_PRC	MENGE	 	 	 	 	WAKP	MEBME	QUAN	000013	000013	000003	Plnd Sales Qty of Price-Offer Artl	PlnSaleQty	Planned Sales Qty	Plnd Sales Qty of Price-Offer Artl
+Makro	WAKP	Promotion Item Data	PABLM	A	Planned Sales Qty of Promotion Article in Logistics Units	 	W_PABLM	MENGE	 	 	X	 	WAKP	MELOG	QUAN	000013	000013	000003	Logistics qty	Log. qty	Logistics qty	Logistics quantity
+Makro	WAKP	Promotion Item Data	PLEKN	A	Basic purchase price: net/net - promotion item	 	W_PLEKN	PREIS	 	 	 	 	WAKP	WAEEK	CURR	000011	000011	000002	PP net/net	PP net/net	PP net/net	PP net/net
+Makro	WAKP	Promotion Item Data	PLEKP	A	Purchase price for promotion item	 	W_PLEKP	PREIS	 	 	X	 	WAKP	WAEEK	CURR	000011	000011	000002	Pur. price	Pur. price	Purchase Price	Purchase Price
+Makro	WAKP	Promotion Item Data	PLVKP	A	Sales price for promotion item	 	W_PLVKP	PREIS	 	 	X	 	WAKP	WAELA	CURR	000011	000011	000002	Promo. SP	Promo. SP	Sales Price	Promotion sls price
+Makro	WAKP	Promotion Item Data	PUMEN	A	Promotion plan: sales volume at purchase price (net/net)	 	W_PUMEN	WERT	 	 	 	 	WAKP	WAEEK	CURR	000013	000013	000002	Pl.salesPPNet	PlSls PP-N	Pl.sales PP-NN	Pl.sales PP net/net
+Makro	WAKP	Promotion Item Data	PUMEP	A	Promotion plan: art. sales at PP in sales currency	 	W_PUMEP	WERT	 	 	X	 	WAKPD	WAE_EKWVK	CURR	000013	000013	000002	PlSales PP	PlSales PP	Pld sales at PP	Pld sales at PP
+Makro	WAKP	Promotion Item Data	PUMVP	A	Promotion Plan Art. Sales Vol. at Promo. Sales Price	 	W_PUMVP	WERT	 	 	X	 	WAKPD	WAE_EKWVK	CURR	000013	000013	000002	Pld sales SP	Pl.SalesSP	Pld sales at SP	Pld sales at SP
+Makro	WAKP	Promotion Item Data	REB_PERC	A	Percentage Discount	 	REB_PERC	REB_PERC	 	 	 	 	 	 	DEC	000005	000005	000002	% Discnt	% Discount	Percent.Discnt	Percentage Discount
+Makro	WAKP	Promotion Item Data	REB_STATUS	A	Discount Status	 	REB_STATUS	REB_STATUS	 	 	 	 	 	 	CHAR	000001	000001	000000	Status	Status	Discount Status	Discount Status
+Makro	WAKP	Promotion Item Data	REB_VALUE	A	Value of Absolute Discount	 	REB_VALUE	WERT6	 	 	 	 	WAKP	WAELA	CURR	000011	000011	000002	Abs.Discount	Abs.Discnt	Abs.Discount	Fixed discount
+Makro	WAKP	Promotion Item Data	RESKZ	A	Check Against Listing Rules/Listing Conditions	 	W_LCHECK	W_LCHECK	 	 	 	 	 	 	CHAR	000001	000001	000000	LCheck	List.Check	Listing Check	Listing Check
+Makro	WAKP	Promotion Item Data	RGART	A	Return type for promotional article	 	W_RGART	RGART	 	 	X	 	 	 	CHAR	000001	000001	000000	RT	ReturnType	Return type	Return type
+Makro	WAKP	Promotion Item Data	SATNR	A	Cross-Site Configurable Article	 	SATNR	MATNR	 	MARA	X	 	 	 	CHAR	000018	000018	000000	Cross-site CM	Conf. artl	Cross-site CM	Cross-site CM
+Makro	WAKP	Promotion Item Data	SBDAT	A	Latest Order Date	 	W_SADAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Orders to	to	Sales order to	Sales order to
+Makro	WAKP	Promotion Item Data	SLDAT	A	Latest delivery date	 	W_SLDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Del. to	to	Delivery to	Delivery to
+Makro	WAKP	Promotion Item Data	SPDAT	A	Date on which promotion article is blocked for promotion	 	W_SPDAT	DATUM	 	 	X	 	 	 	DATS	000008	000008	000000	Block date	Block date	Item blocked on	Item blocked on
+Makro	WAKP	Promotion Item Data	SPGRU	A	Reason for promotion block	 	W_SPGRU	SPGRU	 	 	X	 	 	 	CHAR	000001	000001	000000	BR	Blk.reason	Blocking reason	Blocking reason
+Makro	WAKP	Promotion Item Data	VKKON	A	Create sales price condition records	 	W_VKKON	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	SC	SP cond.	SP conditions	Create SP conditions
+Makro	WAKP	Promotion Item Data	VKKPS	A	Maintenance status of sales price conditions	 	W_VKKPS	VKKPS	 	 	X	 	 	 	CHAR	000001	000001	000000	Sales pr.	Sales pr.	Sales prices	Sales prices
+Makro	WAKP	Promotion Item Data	VKORG	A	Sales Organization	 	VKORG	VKORG	 	TVKO	X	 	 	 	CHAR	000004	000004	000000	SOrg.	Sales org.	Sales Org.	Sales Organization
+Makro	WAKP	Promotion Item Data	VK_AKTIV_AB	A	Sales prices active from	 	W_VK_AKTIV_AB	DATS	 	 	 	 	 	 	DATS	000008	000008	000000	ActiveFr	SPActiveFr	SP active from	SPrice active from
+Makro	WAKP	Promotion Item Data	VK_AKTIV_BI	A	Sales price active to	 	W_VK_AKTIV_BI	DATS	 	 	 	 	 	 	DATS	000008	000008	000000	To	To	Active to	Active to
+Makro	WAKP	Promotion Item Data	VPEIN	A	Sales price unit	 	VPEIN	DEC5	 	 	X	 	 	 	DEC	000005	000005	000000	SPUnit	SalesPr.Un	Sales price un	Sales price unit
+Makro	WAKP	Promotion Item Data	VREGE	A	Retail Promotion: Allocation Rule Number	 	VREGE	SBELN	 	SVKO	X	 	 	 	CHAR	000010	000010	000000	AllocRule	AllocRule	Allocation Rule	Allocation Rule
+Makro	WAKP	Promotion Item Data	VTWEG	A	Distribution Channel	 	VTWEG	VTWEG	 	TVKOV	X	 	 	 	CHAR	000002	000002	000000	DChl	Distr. Chl	Distr. Channel	Distribution Channel
+Makro	WAKP	Promotion Item Data	VZKON	A	Create DC condition records	 	W_VZKON	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	DC	DC cond.	DC conditions	Create DC conditions
+Makro	WAKP	Promotion Item Data	VZKPS	A	Maintenance status of DC conditions	 	W_VZKPS	VZKPS	 	 	 	 	 	 	CHAR	000001	000001	000000	DC prices	DC prices	DC tran. prices	DC transfer prices
+Makro	WAKP	Promotion Item Data	WAEEK	A	Purchase price currency	 	W_WAEEK	WAERS	 	TCURC	X	 	 	 	CUKY	000005	000005	000000	PuCur	Pur. curr.	Pur. curr.	Pur. curr.
+Makro	WAKP	Promotion Item Data	WAELA	A	Currency current promotion - planning	 	W_WAELA	WAERS	 	TCURC	X	 	 	 	CUKY	000005	000005	000000	PlCny	Pln crrncy	Plnd crrncy	Plnd crrncy
+Makro	WAKP	Promotion Item Data	ZCONTRACT	A	Contract Value	 	ZCONTRACT	ZCONTRACT	 	 	 	 	 	 	CHAR	000150	000150	000000	Contract Value	Contract V	Contract Value	Contract Value
+Makro	WAKP	Promotion Item Data	ZPRITEM	A	Promoted Item	 	ZPRITEM	CHAR1	 	 	 	 	 	 	CHAR	000001	000001	000000	Promoted Item	Promo Item	Promoted Item	Promoted Item
+Makro	WAKP	Promotion Item Data	ZZBBIND	A	Bonus Buy Indicator	 	ZBBIND	CHAR1	 	 	 	 	 	 	CHAR	000001	000001	000000	BB Indicator	BB Ind	BB Indicator	Bonus Buy Indicator
+Makro	WAKP	Promotion Item Data	ZZBBTXT	A	Bonus Buy Text	 	ZBBTXT	ZBBTXT	 	 	 	 	 	 	CHAR	000150	000150	000000	Bonus Buy Text	BB Txt	BB Text	Bonus Buy Text
+Makro	WAKP	Promotion Item Data	ZZCAM1B	A	Cameo 1 (Blue)	 	ZCAM1B	CHAR10	 	 	 	 	 	 	CHAR	000010	000010	000000	Cameo 1 (Blue)	CAM 1 B	Cameo 1 (Blue)	Cameo 1 (Blue)
+Makro	WAKP	Promotion Item Data	ZZCAM1G	A	Cameo 3 (Green)	 	ZCAM3G	CHAR10	 	 	 	 	 	 	CHAR	000010	000010	000000	Cameo 3 (Green)	CAM 3 G	Cameo 3 (Green)	Cameo 3 (Green)
+Makro	WAKP	Promotion Item Data	ZZCAM2B	A	Cameo 2 (Blue)	 	ZCAM2B	CHAR10	 	 	 	 	 	 	CHAR	000010	000010	000000	Cameo 2 (Blue)	CAM 2 B	Cameo 2 (Blue)	Cameo 2 (Blue)
+Makro	WAKP	Promotion Item Data	ZZCAMD1B	A	Cameo  Description	 	ZCAMD	ZCAMEO	 	 	 	 	 	 	CHAR	000050	000050	000000	Cameo Description	CAM Des	Cameo Description	Cameo Description
+Makro	WAKP	Promotion Item Data	ZZCAMD1G	A	Cameo  Description	 	ZCAMD	ZCAMEO	 	 	 	 	 	 	CHAR	000050	000050	000000	Cameo Description	CAM Des	Cameo Description	Cameo Description
+Makro	WAKP	Promotion Item Data	ZZCAMD2B	A	Cameo  Description	 	ZCAMD	ZCAMEO	 	 	 	 	 	 	CHAR	000050	000050	000000	Cameo Description	CAM Des	Cameo Description	Cameo Description
+Makro	WAKP	Promotion Item Data	ZZIMG	A	Image status	 	ZZIMGST	ZZIMGST	 	ZZIMGSTATUS	 	 	 	 	CHAR	000001	000001	000000	Promotion Image Status	Img	Image	Image Status
+Makro	WAKP	Promotion Item Data	ZZMARGIN	A	Manual Margin	 	ZMARGIN	DEC3_2	 	 	 	 	 	 	DEC	000005	000005	000002	 	Margin	Manual Margin	Manual Margin
+Makro	WAKP	Promotion Item Data	ZZPG	A	Page number	 	ZZPAG	ZZPAG	 	 	 	 	 	 	CHAR	000010	000010	000000	 	 	 	 
+Makro	WAKP	Promotion Item Data	ZZPS	A	Position of the space allocation	 	ZZPOS	ZZPOS	 	 	 	 	 	 	CHAR	000004	000004	000000	Positioning of Promotion Space Allocation	Pos	Position	Positioning of Space Allocation
+Makro	WAKP	Promotion Item Data	ZZSP	A	3 digit indication of amount of space taken	 	ZZSPACE	ZZSPACE	 	 	 	 	 	 	DEC	000003	000003	000000	Promotion Space Allocation	Space	Space	Space Allocation
+Makro	WAKP	Promotion Item Data	ZZWAS_PRICE	A	Was Price	 	ZZWAS_PRICE	WERT13N	 	 	 	 	RV13A	KONWA	CURR	000013	000013	000002	WAS Price	WAS Price	WAS Price	WAS Price

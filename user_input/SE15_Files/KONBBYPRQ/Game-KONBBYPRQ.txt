@@ -1,0 +1,16 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	.INCLU--AP	A		RDM_BBY_KONBBYPRQ_APP	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	BBYNR	A	Bonus buy	 	BBYNR	BBYNR	X	KONBBYH	X	 	 	 	CHAR	000012	000012	000000	Bonus buy	Bonus buy	Bonus buy	Bonus buy
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	DISCTYPE	A	Discount Type	 	RDM_BBY_DISCTYPE	RDM_BBY_DISCTYPE	 	 	 	 	 	 	CHAR	000001	000001	000000	DiscType	DiscType	Discount Type	Discount Type
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	GRPGNR	A	Material grouping	 	GRPGNR	GRPGNR	 	KONMATGRP	 	 	 	 	CHAR	000012	000012	000000	Material grouping	Matl grpg	Matlgrouping	Material grouping
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	MATNR	A	Material Number	 	MATNR	MATNR	 	MARA	 	 	 	 	CHAR	000040	000040	000000	Material	Material	Material	Material
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	MATPOSNR	A	Material Item	 	MATPOSNR6	NUM06	X	 	X	 	 	 	NUMC	000006	000006	000000	MaIm	Mat. Item	Material Item	Material Item
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	MATQUAN	A	Material Quantity	 	MATQUAN	MENG10	 	 	 	 	KONBBYPRQ	MATUNIT	QUAN	000010	000010	000003	Qty	Quantity	Quantity	Quantity
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	MATUNIT	A	Unit of material	 	MATUNIT	MEINS	 	MARM	 	 	 	 	UNIT	000003	000003	000000	UnM	Mat. unit	Material unit	Unit of material
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	PRQCUR	A	Prerequisite Currency	 	RDM_BBY_PRQCUR	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	Curr	Currency	Currency	Prerequisite Currency
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	PRQNR	A	Prerequisite number	 	PRQNR	NUM04	X	 	X	 	 	 	NUMC	000004	000004	000000	Pre	Prereq.	Prerequisite	Prerequisite
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	PRQTYPE	A	Prerequisite Type	 	PRQTYPE	PRQTYPE	 	 	 	 	 	 	CHAR	000003	000003	000000	PrT	Preq. Type	Prereq. Type	Prerequisite Type
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	PRQVAL_MIN	A	Minimum Value	 	RDM_BBY_PRQVAL_MIN	RDM_BBY_PRQVAL	 	 	 	 	KONBBYPRQ	PRQCUR	CURR	000015	000015	000002	Min.Value	Min.Value	Minimum Value	Minimum Value
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	STGRP	A	Status Material Grouping within Bonus Buy	 	RDM_BBY_MATGRP_STATUS	RDM_BBY_MATGRP_STATUS	 	 	 	 	 	 	CHAR	000001	000001	000000	Status	Status	Mat.Grp.Status	Material Grp. Status
+Game	KONBBYPRQ	Bonus Buys: Prerequisites	SUMFLAG	A	Indicates number as total	 	SUMFLAG	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	To	Total	Total	No. as total

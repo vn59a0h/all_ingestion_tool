@@ -1,0 +1,28 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Builders	KONBBYH	Bonus Buys: Header	.INCLU--AP	A		RDM_BBY_KONBBYH_APP	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	KONBBYH	Bonus Buys: Header	AKTNR	A	Promotion	 	WAKTION	WAKTION	 	*	 	 	 	 	CHAR	000010	000010	000000	Promotion	Promotion	Promotion	Promotion
+Builders	KONBBYH	Bonus Buys: Header	BBYCURH	A	Bonus buy currency	 	RDM_BBY_CUR	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	BBCur	Bonus Curr	Bonus Buy Currency	Bonus Buy Currency
+Builders	KONBBYH	Bonus Buys: Header	BBYNR	A	Bonus buy	 	BBYNR	BBYNR	X	 	X	 	 	 	CHAR	000012	000012	000000	Bonus buy	Bonus buy	Bonus buy	Bonus buy
+Builders	KONBBYH	Bonus Buys: Header	BPROF	A	Bonus Buy: Bonus buy profile	 	RDM_BBY_BPROF	CHAR4	 	RDMT_BBY_PROF	 	 	 	 	CHAR	000004	000004	000000	BProf	BB Profile	Bonus buy  prof	Bonus buy profile
+Builders	KONBBYH	Bonus Buys: Header	BUYCON	A	"Link Category Line Items of ""Buy"" Side"	 	RDM_BBY_BUYCON	RDM_BBY_BGCON	 	 	 	 	 	 	CHAR	000001	000001	000000	Link Category for Bonus Buy Items	Link Cat.	Link Category	Link Category Bonus Buy
+Builders	KONBBYH	Bonus Buys: Header	BUY_PRQCUR	A	Prerequisite Currency	 	RDM_BBY_PRQCUR	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	Curr	Currency	Currency	Prerequisite Currency
+Builders	KONBBYH	Bonus Buys: Header	BUY_PRQVAL_MIN	A	Minimum Value	 	RDM_BBY_PRQVAL_MIN	RDM_BBY_PRQVAL	 	 	 	 	KONBBYH	BUY_PRQCUR	CURR	000015	000015	000002	Min.Value	Min.Value	Minimum Value	Minimum Value
+Builders	KONBBYH	Bonus Buys: Header	CATEG	A	Bonus buy category	 	BBYCATEG	BBYCATEG	 	 	 	 	 	 	CHAR	000001	000001	000000	BC	BBuy cat.	Bonus buy cat.	Bonus buy category
+Builders	KONBBYH	Bonus Buys: Header	CHDATE	A	Changed On	 	CHDATE	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Changed on	Changed on	Changed On	Changed On
+Builders	KONBBYH	Bonus Buys: Header	CHNAME	A	Name of Person Who Changed Object	 	AENAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Changed by	By	Changed by	Changed by
+Builders	KONBBYH	Bonus Buys: Header	CRAPPL	A	Bonus Buy: Application That Created the Bonus Buy	 	RDM_BBY_CRAPPL	RDM_BBY_CRAPPL	 	 	 	 	 	 	CHAR	000001	000001	000000	Application That Created the Bonus Buy	Crtg Appl.	Creating Applic.	Creating Application
+Builders	KONBBYH	Bonus Buys: Header	CRDATE	A	Created on	 	CRDATE	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Created on	Created on	Created on	Created on
+Builders	KONBBYH	Bonus Buys: Header	CRDOCN	A	Bonus Buy: Document That Created the Bonus Buy	 	RDM_BBY_CRDOCN	RDM_BBY_CRDOCN	 	 	 	 	 	 	CHAR	000010	000010	000000	Document That Created the Bonus Buy	Gen. Doc.	Generat. Doc.	Generating Document
+Builders	KONBBYH	Bonus Buys: Header	CRNAME	A	Name of Person who Created the Object	 	ERNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Created by	Created	Created by	Created by
+Builders	KONBBYH	Bonus Buys: Header	DATAB	A	Valid-From Date	 	DATAB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid From	Valid From	Valid From	Valid From
+Builders	KONBBYH	Bonus Buys: Header	DATBI	A	Valid To Date	 	DATBI	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	to	to	Valid To	Valid To
+Builders	KONBBYH	Bonus Buys: Header	GETCON	A	"Link Category for Line Items of ""Get"" Side"	 	RDM_BBY_GETCON	RDM_BBY_BGCON	 	 	 	 	 	 	CHAR	000001	000001	000000	Link Category for Bonus Buy Items	Link Cat.	Link Category	Link Category Bonus Buy
+Builders	KONBBYH	Bonus Buys: Header	LIMITNR	A	Bonus Buy - Limit Number	 	RDM_BBY_LIMITNR	DEC9	 	 	 	 	 	 	DEC	000009	000009	000000	LimitNr	LimitNr	Limit Number	Limit Number
+Builders	KONBBYH	Bonus Buys: Header	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Builders	KONBBYH	Bonus Buys: Header	MAXCOUNT	A	Indicates that condition is granted once only	 	BBYMAXCOUN	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	1	Once only	Once only	Once only
+Builders	KONBBYH	Bonus Buys: Header	NEWMAIN	A	"Bonus Buy: Flag for ""New Maintenance"""	 	RDM_BBY_NEWMAIN	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	New Main.	NewMain	New Mainten.	New Maintenance
+Builders	KONBBYH	Bonus Buys: Header	OFFER_ID	A	Offer ID for Promotion	 	WPM_OFFERID	WPM_OFFERID	 	 	 	 	 	 	CHAR	000036	000036	000000	Offer ID for Promotion	Offer ID	Offer ID	Offer ID
+Builders	KONBBYH	Bonus Buys: Header	POINT	A	Condition target type	 	BBYPT	BBYPT	 	 	 	 	 	 	CHAR	000001	000001	000000	CT	CondT type	Cond.targ. type	Conditon target type
+Builders	KONBBYH	Bonus Buys: Header	STATUS	A	Bonus Buy Status	 	RDM_BBY_STATUS	RDM_BBY_STATUS	 	 	 	 	 	 	CHAR	000001	000001	000000	Bonus Buy Status	BBStatus	Bonus Buy Status	Bonus Buy Status
+Builders	KONBBYH	Bonus Buys: Header	SYNCH_TO_PROMO	A	Synchronize Bonus Buy to Promotion	 	WPM_SYNCH_TO_PROMO	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Sync Bonus Buy Articles to Promotion	Sync	Sync to Promotion	Sync Bonus Buy Articles to Promotion
+Builders	KONBBYH	Bonus Buys: Header	TYPE	A	Bonus buy type	 	BBYTYPE	BBYTYPE	 	 	 	 	 	 	CHAR	000001	000001	000000	BT	BBuy type	Bonus buy type	Bonus buy type

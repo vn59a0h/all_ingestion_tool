@@ -1,0 +1,130 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Builders	STPO		.INCLU--AP	A		ISADEC_CC_STPO	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	STPO		.INCLUDE	A		CI_STPO	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Builders	STPO		AEDAT	A	Changed On	 	AEDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Chngd on	Chngd	Changed on	Changed on
+Builders	STPO		AEHLP	A	Date Shift Hierarchy Indicator	 	CC_AEHLP	CC_AEHLP	 	 	 	 	 	 	NUMC	000002	000002	000000	HFld	Work Field	Work Field	Work Field
+Builders	STPO		AENAM	A	Name of Person Who Changed Object	 	AENAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Changed by	By	Changed by	Changed by
+Builders	STPO		AENNR	A	Change Number	 	AENNR	AENNR	 	AENR	 	 	 	 	CHAR	000012	000012	000000	Change No.	Change No.	Change Number	Change Number
+Builders	STPO		ALEKZ	A	ALE indicator	 	CS_ALEKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	ALE	ALE ind.	ALE indicator	ALE indicator
+Builders	STPO		ALPGR	A	Alternative item: group	 	CS_ALPGR	CHAR2	 	 	 	 	 	 	CHAR	000002	000002	000000	Grp	AltItemGrp	AltItemGroup	AltItemGroup
+Builders	STPO		ALPOS	A	Indicator: alternative item	 	ALPOS	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	AltItm	Alt item	Alternat. item	Alternative item
+Builders	STPO		ALPRF	A	Alternative item: ranking order	 	CS_ALPRF	NUM2	 	 	 	 	 	 	NUMC	000002	000002	000000	Pr	Priority	Priority	Priority
+Builders	STPO		ALPST	A	Alternative item: strategy	 	CS_ALPST	CS_ALPST	 	 	 	 	 	 	CHAR	000001	000001	000000	Str	Strategy	Strategy	Strategy
+Builders	STPO		ANDAT	A	Date record created on	 	ANDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Created	Created on	Created on	Created on
+Builders	STPO		ANNAM	A	User who created record	 	ANNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Created by	By	Created by	Created by
+Builders	STPO		AUSCH	A	Component scrap in percent	 	KAUSF	DEC3_2	 	 	 	 	 	 	DEC	000005	000005	000002	C.scrap	Comp.scrap	Component Scrap	Component scrap (%)
+Builders	STPO		AVOAU	A	Operation scrap	 	AVOAU	DEC3_2	 	 	 	 	 	 	DEC	000005	000005	000002	OpScrap	OpScrap	Operation scrap	Operation scrap in %
+Builders	STPO		AWAKZ	A	Selection indicator for configurable BOMs	 	AWAKZ	AWAKZ	 	 	 	 	 	 	CHAR	000001	000001	000000	 	Sel. ind.	Sel. ind.	Selection indicator
+Builders	STPO		BEIKZ	A	Article Provision Indicator	 	BEIKZ	BEIKZ	 	T417	 	 	 	 	CHAR	000001	000001	000000	MP Ind.	ArtProvInd	Art. Prov. Ind.	Art. Provision Ind.
+Builders	STPO		CADPO	A	CAD Indicator	 	CADPO	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	CAD	CAD Ind.	CAD Indicator	CAD Indicator
+Builders	STPO		CLALT	A	Alternative Display Format	 	CLALT	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	D	Alt. disp.	Altern. display	Alternative display
+Builders	STPO		CLASS	A	Class number	 	KLASSE_D	KLASSE	 	 	 	 	 	 	CHAR	000018	000018	000000	Class	Class	Class	Class
+Builders	STPO		CLMUL	A	Multiple Selection Allowed	 	CLMULT	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	M	Multiple	Multiple Sel.	Multiple Selection
+Builders	STPO		CLOBK	A	Required Component	 	CLOBK	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	R	Reqd Comp.	Reqd Component	Required Component
+Builders	STPO		CLSZU	A	Classification number	 	CS_CLSZU	NUM8	 	 	 	 	 	 	NUMC	000008	000008	000000	Class.	Classif.	Classification	Classification
+Builders	STPO		CSSTR	A	Average article purity in %	 	CSSTR	DEC3_2	 	 	 	 	 	 	DEC	000005	000005	000002	Purity	Purity	Art. purity	Art. purity in %
+Builders	STPO		CVIEW	A	Organizational Area	 	ABTEILUNG	CHAR10	 	 	 	 	 	 	CHAR	000010	000010	000000	Org.area	Org.area	Org.area	Organizational area
+Builders	STPO		DATUV	A	Valid-From Date	 	DATUV	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid From	Valid From	Valid From	Valid From
+Builders	STPO		DOKAR	A	Document Type	 	DOKAR	DOKAR	 	TDWA	 	 	 	 	CHAR	000003	000003	000000	Ty.	Type	Document Type	Document Type
+Builders	STPO		DOKNR	A	Document number	 	DOKNR	DOKNR	 	*	 	 	 	 	CHAR	000025	000025	000000	Document	Document	Document	Document
+Builders	STPO		DOKTL	A	Document Part	 	DOKTL_D	DOKTL	 	 	 	 	 	 	CHAR	000003	000003	000000	DPt	Part	Document Part	Document Part
+Builders	STPO		DOKVR	A	Document Version	 	DOKVR	DOKVR	 	 	 	 	 	 	CHAR	000002	000002	000000	Vr	Version	Doc. Version	Document version
+Builders	STPO		DSPST	A	Explosion type	 	CS_DISPO	CS_DISPO	 	T414	 	 	 	 	CHAR	000002	000002	000000	ExplType	Expl. type	Explosion type	Explosion type
+Builders	STPO		DVDAT	A	Date of last date shift	 	DVDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Sch. on	Sched. on	Scheduled on	Scheduled on
+Builders	STPO		DVNAM	A	Name of the user who carried out the date shift	 	DVNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Shifted	By	Date shifted by	Date shifted by
+Builders	STPO		ECN_TO	A	Change Number To	 	AENRA	AENNR	 	*	 	 	 	 	CHAR	000012	000012	000000	Chg No. To	Chg No. To	Change No. To	Change Number To
+Builders	STPO		ECN_TO_RKEY	A	Change Number To	 	AENRA	AENNR	 	*	 	 	 	 	CHAR	000012	000012	000000	Chg No. To	Chg No. To	Change No. To	Change Number To
+Builders	STPO		EKGRP	A	Purchasing Group	 	EKGRP	EKGRP	 	T024	 	 	 	 	CHAR	000003	000003	000000	PGr	Purch. Grp	Purch. Group	Purchasing Group
+Builders	STPO		EKORG	A	Purchasing Organization	 	EKORG	EKORG	 	T024E	 	 	 	 	CHAR	000004	000004	000000	POrg	Purch.Org.	Purchasing Org.	Purch. Organization
+Builders	STPO		ERSKZ	A	Indicator: spare part	 	ERSKZ	ERSKZ	 	T413	 	 	 	 	CHAR	000001	000001	000000	Spare	Spare	Spare part ID	Spare part indicator
+Builders	STPO		EWAHR	A	Usage probability in % (alternative item)	 	EWAHR	DEC3	 	 	 	 	 	 	DEC	000003	000003	000000	UsagePr	Usage prob	Usage prob.	Usage probability
+Builders	STPO		FMENG	A	Fixed qty	 	FMNGE	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Fix	Fixed qty	Fixed quantity	Fixed quantity
+Builders	STPO		FUNCID	A	Function Identifier	 	CCC_FUNCID	CHAR40	 	 	 	 	 	 	CHAR	000040	000040	000000	Function Identifier	FID	Function ID	Function Identifier
+Builders	STPO		GUID	A	Temporarily not used	 	CS_CHAR22	SYCHAR22	 	 	 	 	 	 	CHAR	000022	000022	000000	Temporarily not used	Inactive	Not used	Temporarily not used
+Builders	STPO		GUIDX	A	Global identification of an item's change status	 	CS_GUID	SYSUUID	 	 	 	 	 	 	RAW	000016	000016	000000	ID item chge status	Guid	Guid	ID item chge status
+Builders	STPO		IDHIS	A	History counter	 	CS_IDHIS	NUMC5	 	 	 	 	 	 	NUMC	000005	000005	000000	History counter	Hist. ctr	History counter	History counter
+Builders	STPO		IDNRK	A	BOM component	 	IDNRK	MATNR	 	*	 	 	 	 	CHAR	000018	000018	000000	Component	Component	Component	Component
+Builders	STPO		IDPOS	A	Item group	 	CS_IDPOS	CS_IDPOS	 	 	 	 	 	 	CHAR	000020	000020	000000	Group	Item group	Item group	Item group
+Builders	STPO		IDVAR	A	Component Variant	 	CS_IDVAR	CS_IDVAR	 	 	 	 	 	 	CHAR	000005	000005	000000	CmpVar	Comp. Var.	Comp. Variant	Component Variant
+Builders	STPO		INSKZ	A	Instance indicator	 	INSKZ	X	 	 	 	 	 	 	CHAR	000001	000001	000000	 	Instance	Instance	Instance
+Builders	STPO		INTRM	A	Intra Article	 	INTRM	MATNR	 	*	 	 	 	 	CHAR	000018	000018	000000	Intra Article	Intra Art.	Intra Article	Intra Article
+Builders	STPO		ITMID	A	External identification of an item	 	CS_ITMID	CHAR8	 	 	 	 	 	 	CHAR	000008	000008	000000	Item ID	Item ID	Item ID	Item identification
+Builders	STPO		ITSOB	A	Special procurement type for BOM item	 	CS_SOBSL	SOBSL	 	*	 	 	 	 	CHAR	000002	000002	000000	SPT	SP type	SpecProcurement	Special procurement
+Builders	STPO		KLART	A	Class Type	 	KLASSENART	KLASSENART	 	TCLA	 	 	 	 	CHAR	000003	000003	000000	Ty.	Class Type	Class Type	Class Type
+Builders	STPO		KNDBZ	A	Indicator: BOM item changed/selected via obj. dependencies	 	CS_KNDBZ	CHAR1	 	 	 	 	 	 	CHAR	000001	000001	000000	Chg	Ob.dep.chg	Obj.dep.change	Obj. dependency chg
+Builders	STPO		KNDVB	A	Indicator: manual change to sales order BOM	 	CS_KNDVB	CHAR1	 	 	 	 	 	 	CHAR	000001	000001	000000	M.chg	Manual chg	Manual change	Manual change indic.
+Builders	STPO		KNOBJ	A	Number of Object with Assigned Dependencies	 	KNOBJ	KNOBJ	 	 	 	 	 	 	NUMC	000018	000018	000000	Object-to-dependency assignment number	Assgmt no.	Assgmt no.	Assignment number
+Builders	STPO		KSTKN	A	Node number of original sales order BOM item	 	CS_KSTKN	KNTNR	 	 	 	 	 	 	NUMC	000008	000008	000000	Node	Node	Item node	Item node
+Builders	STPO		KSTNR	A	Bill of material for original sales order BOM item	 	CS_KSTNR	STNUM	 	 	 	 	 	 	CHAR	000008	000008	000000	BOM	BOM	BOM	Bill of material
+Builders	STPO		KSTPZ	A	Counter for original sales order BOM item	 	CS_KSTPZ	CIM_COUNT	 	 	 	 	 	 	NUMC	000008	000008	000000	Counter	Counter	Counter	Counter
+Builders	STPO		KSTTY	A	BOM category of original sales order BOM item	 	CS_KSTTY	STLTY	 	 	 	 	 	 	CHAR	000001	000001	000000	BOMcat	BOM cat	BOM category	BOM category
+Builders	STPO		KZCLB	A	Indicator: classification as selection condition	 	CS_KZCLB	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	SCon	Sel. cond.	as sel. cond.	as selection cond.
+Builders	STPO		KZKUP	A	Indicator: co-product	 	KZKUP	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Co-pd	Co-product	Co-product	Co-product
+Builders	STPO		KZNFP	A	Indicator: Follow-Up Item	 	CS_KZNFP	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Fol.	Follow-Up	Follow-Up Item	Follow-Up Item
+Builders	STPO		LGORT	A	Issue location for production order	 	CSLGO	LGORT	 	T001L	 	 	 	 	CHAR	000004	000004	000000	IsLoc	Prod.SLoc.	Prod.stor.loc.	Prod. stor. location
+Builders	STPO		LIFNR	A	Account Number of Vendor or Creditor	 	LIFNR	LIFNR	 	LFA1	 	 	 	 	CHAR	000010	000010	000000	Vendor	Vendor	Vendor	Vendor
+Builders	STPO		LIFZT	A	Delivery time in days	 	LIFZT	DEC3	 	 	 	 	 	 	DEC	000003	000003	000000	Del time	Del time	Del time (days)	Delivery time (days)
+Builders	STPO		LKENZ	A	Deletion Indicator	 	LKENZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	DeID	Delet.Ind.	Deletion Ind.	Deletion Indicator
+Builders	STPO		LTXSP	A	"Long Text Language, for Creation of a Change Document"	 	LTXSP_CP	SPRAS	 	T002	 	 	 	 	LANG	000001	000001	000000	Ltxt La.	Ltxt Lang.	Long Text Lang	Long Text Language
+Builders	STPO		MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Builders	STPO		MATKL	A	Merchandise Category	 	MATKL	MATKL	 	T023	 	 	 	 	CHAR	000009	000009	000000	Mdse Cat.	Mdse Cat.	Mdse Catgry	Merchandise Category
+Builders	STPO		MEINS	A	Component unit of measure	 	KMPME	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	Un	Comp unit	Component unit	Component unit
+Builders	STPO		MENGE	A	Component quantity	 	KMPMG	MENGV13	 	 	 	 	STPO	MEINS	QUAN	000013	000013	000003	Quantity	Quantity	Quantity	Component quantity
+Builders	STPO		NETAU	A	Indicator: Net scrap	 	NETAU	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Net ID	Net ID	Net indicator	Net indicator
+Builders	STPO		NFEAG	A	Discontinuation group	 	CS_NFEAG	CHAR2	 	 	 	 	 	 	CHAR	000002	000002	000000	DisGp	Disc. grp	Discont. group	Discont. group
+Builders	STPO		NFGRP	A	Follow-up group	 	CS_NFGRP	CHAR2	 	 	 	 	 	 	CHAR	000002	000002	000000	FolGp	Fol. group	Follow-up group	Follow-up group
+Builders	STPO		NFMAT	A	Follow-up article in BOM item - NOT IN USE	 	CS_NFMAT	MATNR	 	MARA	 	 	 	 	CHAR	000018	000018	000000	Follow-Up Article	Fol-UpMatl	Follow-Up Artl	Follow-Up Article
+Builders	STPO		NLFMV	A	Unit for lead-time offset for operation	 	CS_NLFMV	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	LTO unit	Un	Oper. LTO unit	Oper. LTO unit
+Builders	STPO		NLFZT	A	Lead-time offset	 	NLFZT	NLFZT	 	 	 	 	 	 	DEC	000003	000003	000000	LTOffst	LT offset	Lead-tm offset	Lead-time offset
+Builders	STPO		NLFZV	A	Lead-time offset for operation	 	CS_NLFZV	NLFZT	 	 	 	 	 	 	DEC	000003	000003	000000	Oper. LTO	Oper. LTO	Oper. LT offset	Oper. LT offset
+Builders	STPO		OBJTY	A	Object type (BOM item)	 	OBJTY	OBJTY	 	*	 	 	 	 	CHAR	000001	000001	000000	OTp	Obj type	Object Type	Object Type
+Builders	STPO		PEINH	A	Price Unit	 	PEINH	PACK3	 	 	 	 	 	 	DEC	000005	000005	000000	per	/	Price Unit	Price Unit
+Builders	STPO		POSNR	A	BOM Item Number	 	SPOSN	SPOSN	 	 	 	 	 	 	CHAR	000004	000004	000000	Item	Item	Item	Item Number
+Builders	STPO		POSTP	A	Item Category (Bill of Material)	 	POSTP	POSTP	 	T418	 	 	 	 	CHAR	000001	000001	000000	ICt	Item Cat.	Item Category	Item Category
+Builders	STPO		POTPR	A	Resulting item category	 	POTPR	POSTP	 	T418	 	 	 	 	CHAR	000001	000001	000000	ResICt	Res. ICt	Res. item cat.	Res. item category
+Builders	STPO		POTX1	A	BOM Item Text (Line 1)	 	POTX1	TEXT40	 	 	 	 	 	 	CHAR	000040	000040	000000	Item Text Line 1	Item Text	Item Text	Item Text
+Builders	STPO		POTX2	A	BOM item text (line 2)	 	POTX2	TEXT40	 	 	 	 	 	 	CHAR	000040	000040	000000	Item text line 2	Item text	Item text	Item text 2
+Builders	STPO		PREIS	A	Price	 	CPREI	WERT11	 	 	 	 	T001	WAERS	CURR	000011	000011	000002	Price	Price	Price	Price
+Builders	STPO		PRVBE	A	Production Supply Area	 	PRVBE	PRVBE	 	PVBE	 	 	 	 	CHAR	000010	000010	000000	SupplyArea	SupplyArea	Supply Area	Prodn Supply Area
+Builders	STPO		PSWRK	A	Issuing site	 	PSWRK	WERKS	 	T001W	 	 	 	 	CHAR	000004	000004	000000	Site	Site	Issuing site	Issuing site
+Builders	STPO		REKRI	A	Indicator: BOM is recursive	 	REKRI	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Rec	Recursive	Recursive	Recursive
+Builders	STPO		REKRS	A	Indicator: recursiveness allowed	 	REKRS	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Allowed	Rec allowd	Rec. allowed	Recurs. allowed
+Builders	STPO		RFORM	A	Formula key	 	RFORM	RFORM	 	T418F	 	 	 	 	CHAR	000002	000002	000000	Formula	Formula	Formula key	Formula key
+Builders	STPO		RFPNT	A	Reference point for BOM transfer	 	CN_RFPNT	CN_RFPNT	 	TCNRFP	 	 	 	 	CHAR	000020	000020	000000	Reference point	Ref. point	Reference point	Reference point
+Builders	STPO		ROANZ	A	Number of variable-size items	 	ROANZ	MENG13	 	 	 	 	RC29P	ROAME	QUAN	000013	000013	000003	No of VS items	Number	Number	No of var-size items
+Builders	STPO		ROMEI	A	Unit of measure for sizes 1 to 3	 	ROMEI	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	SzUn	Size unit	Size unit	Size unit
+Builders	STPO		ROMEN	A	Quantity of variable-size item	 	ROMEN	MENG13	 	 	 	 	STPO	MEINS	QUAN	000013	000013	000003	Qty var-size item	Qty VSI	Qty Var-sz item	Qty of var-size item
+Builders	STPO		ROMS1	A	Size 1	 	ROMS1	MENG13	 	 	 	 	STPO	ROMEI	QUAN	000013	000013	000003	Size 1	Size 1	Size 1	Size 1
+Builders	STPO		ROMS2	A	Size 2	 	ROMS2	MENG13	 	 	 	 	STPO	ROMEI	QUAN	000013	000013	000003	Size 2	Size 2	Size 2	Size 2
+Builders	STPO		ROMS3	A	Size 3	 	ROMS3	MENG13	 	 	 	 	STPO	ROMEI	QUAN	000013	000013	000003	Size 3	Size 3	Size 3	Size 3
+Builders	STPO		RVREL	A	Indicator: item relevant to sales	 	RVREL	RVREL	 	TVRL	 	 	 	 	CHAR	000001	000001	000000	Sales	Sales	Sales	Relevant to sales
+Builders	STPO		SAKTO	A	Cost element	 	SAKTO	SAKNR	 	*	 	 	 	 	CHAR	000010	000010	000000	Cost elem.	Cost elem.	Cost element	Cost element
+Builders	STPO		SANFE	A	Indicator: item relevant to production	 	SANFE	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Prod.	Production	Production	Production relevant
+Builders	STPO		SANIN	A	Indicator: item relevant to site maintenance	 	SANIN	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	PM	PM	Site maint.	Site maintenance
+Builders	STPO		SANKA	A	Indicator for relevancy to costing	 	CS_SANKA	CK_SELKZ	 	TCK08	 	 	 	 	CHAR	000001	000001	000000	Costing	Costing	CostingRelevncy	Relevancy to costing
+Builders	STPO		SANKO	A	Indicator: item relevant to engineering	 	SANKO	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Eng/des.	Engineer.	Engineering	Engineering/design
+Builders	STPO		SANVS	A	Indicator: high-level configuration	 	SANVS	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	HL conf	HL conf.	HL confign	HL configuration
+Builders	STPO		SCHGT	A	Indicator: Bulk Article	 	SCHGT	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Bulk	Bulk Artl	Bulk Article	Bulk Article
+Builders	STPO		SGT_CATV	A		 	SGT_CATV	SGT_SRCA	 	 	 	 	 	 	CHAR	000016	000016	000000				
+Builders	STPO		SGT_CMKZ	A		 	SGT_CMKZ	CHAR1	 	 	 	 	 	 	CHAR	000001	000001	000000				
+Builders	STPO		SORTF	A	Sort String	 	SORTP	CHAR10	 	 	 	 	 	 	CHAR	000010	000010	000000	SortStrng	SortStrng	Sort String	Sort String
+Builders	STPO		STKKZ	A	PM assembly indicator	 	STKKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	PMAssm	PM assm	PM assembly	PM assembly
+Builders	STPO		STLKN	A	BOM item node number	 	STLKN	KNTNR	X	 	X	 	 	 	NUMC	000008	000008	000000	Node	Nodes	Item node	Item node
+Builders	STPO		STLNR	A	Bill of material	 	STNUM	STNUM	X	 	X	 	 	 	CHAR	000008	000008	000000	BOM	BOM	BOM	Bill of material
+Builders	STPO		STLTY	A	BOM category	 	STLTY	STLTY	X	 	X	 	 	 	CHAR	000001	000001	000000	BOMcat	BOM cat	BOM category	BOM category
+Builders	STPO		STPOZ	A	Internal counter	 	CIM_COUNT	CIM_COUNT	X	 	X	 	 	 	NUMC	000008	000008	000000	Counter	Counter	Counter	Counter
+Builders	STPO		STVKN	A	Inherited node number of BOM item	 	STVKN	KNTNR	 	 	 	 	 	 	NUMC	000008	000008	000000	Node	Node	Item node	Item node
+Builders	STPO		TECHV	A	Technical status from	 	TECHV	TECHS	 	 	 	 	 	 	CHAR	000012	000012	000000	Tech st from	T st from	Tech st from	Tech status from
+Builders	STPO		TPEKZ	A	Indicator: restrictions exist	 	TPEKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Res	Restr.	Restr.	Restrictions exist
+Builders	STPO		UPSKZ	A	Indicator: sub-items exist	 	UPSKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	SIs	Sub-itm ID	Sub-item ID	Sub-item indicator
+Builders	STPO		VACKZ	A	Indicator: not displayed in automatic configuration	 	VACKZ	X	 	 	 	 	 	 	CHAR	000001	000001	000000	 	N.Dis.AC	N.Dis.AC	N.Dis.AC
+Builders	STPO		VALID_TO	A	Valid-to date	 	DATUB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid to	-	to	Valid to
+Builders	STPO		VALID_TO_RKEY	A	Valid-to date	 	DATUB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid to	-	to	Valid to
+Builders	STPO		VALKZ	A	Indicator: item in more than one alternative	 	VALKZ	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	AltID	Alt ID	Alt ID	Alt ID
+Builders	STPO		VCEKZ	A	Indicator: not displayed in configuration editor	 	VCEKZ	X	 	 	 	 	 	 	CHAR	000001	000001	000000	 	N.Dis.CE	N.Dis.CE	N.Dis.CE
+Builders	STPO		VERTI	A	Distribution key for component consumption	 	SA_VERTI	SA_VERTL	 	T437V	 	 	 	 	CHAR	000004	000004	000000	DKey	Distribut.	Distribution	Distribution key
+Builders	STPO		VGKNT	A	Predecessor Node	 	VGKNT	KNTNR	 	 	 	 	 	 	NUMC	000008	000008	000000	Pre node	Pre node	Previous node	Predecessor Node
+Builders	STPO		VGPZL	A	Previous item counter	 	VGPZL	CIM_COUNT	 	 	 	 	 	 	NUMC	000008	000008	000000	Prev itm ct	Counter	Prev item count	Prev item counter
+Builders	STPO		VSTKZ	A	Indicator: not displayed in single-level configuration	 	VSTKZ	X	 	 	 	 	 	 	CHAR	000001	000001	000000	N.Dis	N.Dis.ST	N.Dis.ST	N.Dis.ST
+Builders	STPO		WAERS	A	Currency Key	 	WAERS	WAERS	 	TCURC	 	 	 	 	CUKY	000005	000005	000000	Crcy	Currency	Currency	Currency
+Builders	STPO		WEBAZ	A	Goods Receipt Processing Time in Days	 	WEBAZ	DEC3	 	 	 	 	 	 	DEC	000003	000003	000000	GRT	GR ProcTme	GR Proc. Time	GR Processing Time

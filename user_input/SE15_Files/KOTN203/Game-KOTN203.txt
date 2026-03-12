@@ -1,0 +1,13 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	BBYNR	A	Bonus buy	 	BBYNR	BBYNR	X	KONBBYH	X	 	 	 	CHAR	000012	000012	000000	Bonus buy	Bonus buy	Bonus buy	Bonus buy
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	DATAB	A	Validity start date of the condition record	 	KODATAB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid From	Valid From	Valid From	Valid From
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	DATBI	A	Validity end date of the condition record	 	KODATBI	DATUM	X	 	X	 	 	 	DATS	000008	000008	000000	Valid To	Valid To	Valid To	Valid To
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	KAPPL	A	Application	 	KAPPL	KAPPL	X	T681A	X	 	 	 	CHAR	000002	000002	000000	App	Applicat.	Application	Application
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	KNUMH	A	Number of Condition Record	 	KNUMH	KNUMH	 	 	 	 	 	 	CHAR	000010	000010	000000	CondRecNo.	CondRecNo.	Cond.Record No.	Condition Record No.
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	KSCHL	A	Discount Type	 	KSCHN	KSCHL	X	T685	X	 	 	 	CHAR	000004	000004	000000	Discount Type	Disc. Type	Discount Type	Discount Type
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	MATNR	A	Material Number	 	MATNR	MATNR	X	MARA	X	 	 	 	CHAR	000040	000040	000000	Material	Material	Material	Material
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	VKORG	A	Sales Organization	 	VKORG	VKORG	X	TVKO	X	 	 	 	CHAR	000004	000004	000000	SOrg.	Sales org.	Sales Org.	Sales Organization
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	VRKME	A	Sales Unit	 	VRKME	MEINS	X	T006	X	 	 	 	UNIT	000003	000003	000000	SU	Sales Unit	Sales Unit	Sales Unit
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	VTWEG	A	Distribution Channel	 	VTWEG	VTWEG	X	TVTW	X	 	 	 	CHAR	000002	000002	000000	DChl	Distr. Chl	Distr. Channel	Distribution Channel
+Game	KOTN203	SalesOrg./SalesChan/Plant/BonusBuy/Material/SalesUnit	WERKS	A	Plant	 	WERKS_D	WERKS	X	T001W	X	 	 	 	CHAR	000004	000004	000000	Plnt	Plant	Plant	Plant

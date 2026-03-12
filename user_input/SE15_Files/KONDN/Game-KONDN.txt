@@ -1,0 +1,47 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Game	KONDN	Conditions: Free goods - Data section	.INCLU--AP	A		RDM_BBY_KONBBY_KONDN_APP	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	KONDN	Conditions: Free goods - Data section	.INCLUDE	A		KONBBY_KONDN	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Game	KONDN	Conditions: Free goods - Data section	BBYCUR	A	Currency of bonus buy condition	 	BBYCUR	WAERS	 	TCURC	 	 	 	 	CUKY	000005	000005	000000	BbCur	Bonus curr	Bonus buy crncy	Bonus buy currency
+Game	KONDN	Conditions: Free goods - Data section	BBYCUSCARD	A	Bonus buy requirement: customer card	 	BBYCUSCARD	CHAR25	 	 	 	 	 	 	CHAR	000025	000025	000000	Customer card	Cust.card	Customer card	Customer card
+Game	KONDN	Conditions: Free goods - Data section	BBYNR	A	Bonus buy	 	BBYNR	BBYNR	 	KONBBYH	 	 	 	 	CHAR	000012	000012	000000	Bonus buy	Bonus buy	Bonus buy	Bonus buy
+Game	KONDN	Conditions: Free goods - Data section	BBYPER	A	Bonus buy condition value (percentage)	 	BBYPER	DEC3_3	 	 	 	 	 	 	DEC	000006	000006	000003	Condition value	Cond.value	Condition value	Condition value
+Game	KONDN	Conditions: Free goods - Data section	BBYREQNR	A	Requirement number	 	REQNR	BEDNG	 	 	 	 	 	 	NUMC	000003	000003	000000	Reqt	Requiremnt	Requirement	Requirement
+Game	KONDN	Conditions: Free goods - Data section	BBYRQCUR	A	Bonus Buy Currency	 	BBYCUR2	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	BbCur	Bonus Crcy	Bonus Buy Crcy	Bonus Buy Currency
+Game	KONDN	Conditions: Free goods - Data section	BBYRQMAX	A	Bonus buy requirement: maximum value	 	BBYRQMAX	WERT8	 	 	 	 	KONDN	BBYRQCUR	CURR	000015	000015	000002	Req. maximum value	Rqmt max.	Req. max. value	Req. maximum value
+Game	KONDN	Conditions: Free goods - Data section	BBYRQMIN	A	Bonus buy requirement: miminum value	 	BBYRQMIN	WERT8	 	 	 	 	KONDN	BBYRQCUR	CURR	000015	000015	000002	Req. minimum value	Rqmt min.	Req. min. value	Req. minimum value
+Game	KONDN	Conditions: Free goods - Data section	BBYSCALETYPE	A	Scale Base Type	 	KZBZG	KZBZG	 	 	 	 	 	 	CHAR	000001	000001	000000	ScBas	ScalBseTyp	Scale Base Type	Scale Base Type
+Game	KONDN	Conditions: Free goods - Data section	BBYTYPE	A	Bonus buy type	 	BBYTYPE	BBYTYPE	 	 	 	 	 	 	CHAR	000001	000001	000000	BT	BBuy type	Bonus buy type	Bonus buy type
+Game	KONDN	Conditions: Free goods - Data section	BBYVAL	A	Bonus buy condition value (fixed)	 	BBYVAL	WERT8	 	 	 	 	KONDN	BBYCUR	CURR	000015	000015	000002	Condition value	Cond.value	Condition value	Condition value
+Game	KONDN	Conditions: Free goods - Data section	BGINT	A	Internal Class Number	 	CLINT	CLINT	 	*	 	 	 	 	NUMC	000010	000010	000000	IntClassNo	IntClassNo	Int class no.	Internal class no.
+Game	KONDN	Conditions: Free goods - Data section	FILGR	A	Class number	 	KLASSE_D	KLASSE	 	 	 	 	 	 	CHAR	000018	000018	000000	Class	Class	Class	Class
+Game	KONDN	Conditions: Free goods - Data section	GRPNR	A	Material grouping	 	GRPGNR	GRPGNR	 	 	 	 	 	 	CHAR	000012	000012	000000	Material grouping	Matl grpg	Matlgrouping	Material grouping
+Game	KONDN	Conditions: Free goods - Data section	KAPPL	A	Application	 	KAPPL	KAPPL	 	T681A	 	 	 	 	CHAR	000002	000002	000000	App	Applicat.	Application	Application
+Game	KONDN	Conditions: Free goods - Data section	KMEIN	A	Condition Unit	 	KMEIN	MEINS	 	*	 	 	 	 	UNIT	000003	000003	000000	UoM	Unit	Unit of Measure	Unit of Measure
+Game	KONDN	Conditions: Free goods - Data section	KNRDD	A	Free Goods Category	 	KNRDD	KNRDD	 	 	 	 	 	 	CHAR	000001	000001	000000	T	FreeGoods	FreeGoodsCat.	Free Goods Category
+Game	KONDN	Conditions: Free goods - Data section	KNREZ	A	Quantity Unit for Free Goods Additional Quantity	 	KNREZ	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	AQU	AddQtyUnit	Add. Qty Unit	Add. Qty Unit
+Game	KONDN	Conditions: Free goods - Data section	KNRMAT	A	Additional Material for Free Goods	 	KNRMAT	MATNR	 	MARA	 	 	 	 	CHAR	000040	000040	000000	Add. Material	AddMatFG	AddMat FrGd	Add. Mat. Free Goods
+Game	KONDN	Conditions: Free goods - Data section	KNRME	A	Quantity Unit for Minimum Quantity and Free Goods Quantity	 	KNRME	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	FGQ	UnitFG	UnitFG	QuantityUnit FG
+Game	KONDN	Conditions: Free goods - Data section	KNRMM	A	Minimum Quantity	 	KNRMM	MENG13	 	 	 	 	KONDN	KNRME	QUAN	000013	000013	000003	Minimum Qty	Min. Qty	Minimum Qty	Minimum Quantity
+Game	KONDN	Conditions: Free goods - Data section	KNRNM	A	Free Goods Quantity	 	KNRNM	MENG13	 	 	 	 	KONDN	KNRME	QUAN	000013	000013	000003	Free Goods Qty	FrGdsQty	FreeGdsQty	Free Goods Qty
+Game	KONDN	Conditions: Free goods - Data section	KNRRR	A	Calculation Type for Determining Free Goods Quantity	 	KNRRR	KOFRM	 	 	 	 	 	 	NUMC	000003	000003	000000	Cal	Calc.Rule	CalculType	CaculTypeFreeGoods
+Game	KONDN	Conditions: Free goods - Data section	KNRZM	A	Additional Quantity for Free Goods	 	KNRZM	MENG13	 	 	 	 	KONDN	KNREZ	QUAN	000013	000013	000003	Addit. Qty	AdQtyFGds	Add. Quantity	Add. Qty Free Goods
+Game	KONDN	Conditions: Free goods - Data section	KNR_AG	A	Sales Deal	 	KNUMA_AG	KNUMA	 	KONA	 	 	 	 	CHAR	000010	000010	000000	Sales Deal	Sales Deal	Sales Deal	Sales Deal
+Game	KONDN	Conditions: Free goods - Data section	KNR_AK	A	Retail Promotion	 	WAKTION	WAKTION	 	WAKH	 	 	 	 	CHAR	000010	000010	000000	Promotion	Promotion	Promotion	Retail Promotion
+Game	KONDN	Conditions: Free goods - Data section	KNR_PI	A	Promotion	 	KNUMA_PI	KNUMA	 	KONA	 	 	 	 	CHAR	000010	000010	000000	Promotion	Promotion	Promotion	Promotion
+Game	KONDN	Conditions: Free goods - Data section	KNR_SQ	A	Sales quote	 	KNUMA_SQ	KNUMA	 	KONA	 	 	 	 	CHAR	000010	000010	000000	SalesQuote	SalesQuote	Sales quote	Sales quote
+Game	KONDN	Conditions: Free goods - Data section	KNUMH	A	Number of Condition Record	 	KNUMH	KNUMH	X	 	X	 	 	 	CHAR	000010	000010	000000	CondRecNo.	CondRecNo.	Cond.Record No.	Condition Record No.
+Game	KONDN	Conditions: Free goods - Data section	KOTABNR	A	Number of the Condition Table	 	KOTABNR	KOTABNR	 	T681	 	 	 	 	CHAR	000003	000003	000000	Tab	Table No.	Table Number	Table Number
+Game	KONDN	Conditions: Free goods - Data section	KPEIN	A	Condition Pricing Unit	 	KPEIN	KPEIN	 	 	 	 	 	 	DEC	000005	000005	000000	per	Unit	Pricing Unit	Pricing Unit
+Game	KONDN	Conditions: Free goods - Data section	KSCHL	A	Discount Type	 	KSCHN	KSCHL	 	T685	 	 	 	 	CHAR	000004	000004	000000	Discount Type	Disc. Type	Discount Type	Discount Type
+Game	KONDN	Conditions: Free goods - Data section	KVEWE	A	Usage of the condition table	 	KVEWE	KVEWE	 	T681V	 	 	 	 	CHAR	000001	000001	000000	U	Usage	Usage	Usage
+Game	KONDN	Conditions: Free goods - Data section	LSTANR	A	Free goods delivery control	 	LSTANR	STATVNR	 	 	 	 	 	 	CHAR	000001	000001	000000	D	FGDelyCont	FreeGoods DelyContrl	Free goods delivery control
+Game	KONDN	Conditions: Free goods - Data section	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Game	KONDN	Conditions: Free goods - Data section	MQUAN	A	Material Quantity	 	MATQUAN	MENG10	 	 	 	 	KONDN	VRKME	QUAN	000010	000010	000003	Qty	Quantity	Quantity	Quantity
+Game	KONDN	Conditions: Free goods - Data section	REWREF	A	Bonus Buy - Condition Reference	 	RDM_BBY_REWREF	RDM_BBY_REWREF	 	 	 	 	 	 	CHAR	000001	000001	000000	CondRef	CondRef	Condition Ref.	Condition Reference
+Game	KONDN	Conditions: Free goods - Data section	STFKZ	A	Scale Type line item bonus buy	 	RDM_BBY_STFKZ	RDM_BBY_STFKZ	 	 	 	 	 	 	CHAR	000001	000001	000000	Scale Type	Scale Type	Scale Type	Scale Type
+Game	KONDN	Conditions: Free goods - Data section	STGRP	A	Status Material Grouping within Bonus Buy	 	RDM_BBY_MATGRP_STATUS	RDM_BBY_MATGRP_STATUS	 	 	 	 	 	 	CHAR	000001	000001	000000	Status	Status	Mat.Grp.Status	Material Grp. Status
+Game	KONDN	Conditions: Free goods - Data section	STPLGR	A	Status of Plant Group within Bonus Buy	 	RDM_BBY_STPLGR	RDM_BBY_STPLGR	 	 	 	 	 	 	CHAR	000001	000001	000000	Status	Status	Plant Group Status	Plant Group Status
+Game	KONDN	Conditions: Free goods - Data section	SUMFLAG	A	Indicates number as total	 	SUMFLAG	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	To	Total	Total	No. as total
+Game	KONDN	Conditions: Free goods - Data section	VKORG	A	Sales Organization	 	VKORG	VKORG	 	 	 	 	 	 	CHAR	000004	000004	000000	SOrg.	Sales org.	Sales Org.	Sales Organization
+Game	KONDN	Conditions: Free goods - Data section	VRKME	A	Sales Unit	 	VRKME	MEINS	 	*	 	 	 	 	UNIT	000003	000003	000000	SU	Sales Unit	Sales Unit	Sales Unit
+Game	KONDN	Conditions: Free goods - Data section	VTWEG	A	Distribution Channel	 	VTWEG	VTWEG	 	 	 	 	 	 	CHAR	000002	000002	000000	DChl	Distr. Chl	Distr. Channel	Distribution Channel
