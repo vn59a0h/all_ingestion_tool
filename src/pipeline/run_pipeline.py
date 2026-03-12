@@ -235,7 +235,7 @@ def run(environment='dev'):
         summary['buckets_created'] = sum(1 for v in bucket_results.values() if 'Created' in v)
 
         # Step 4b: Attach bucket IDs from FinalBucketInfo.csv (if available) and update CCMs
-        df = attach_bucket_info(df, search_dir=str(PATHS.bucket))
+        df = attach_bucket_info(df, search_dir=str(PATHS.bucket), environment=environment)
         bucket_update_results = update_ccm_bucket_ids(df, ccm_base_dir=str(PATHS.ccm_config))
         summary['buckets_mapped'] = sum(1 for v in bucket_update_results.values() if 'Updated' in v)
         
