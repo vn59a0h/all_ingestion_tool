@@ -115,6 +115,18 @@ def run(environment='dev'):
             log_hs_reasons=True
         )
         summary['sensitivities_detected'] = len(table_sensitivities)
+
+        # Override with user-provided Sensitivity from CSV (if present)
+        if 'Sensitivity' in df.columns:
+            for table in df['SAP Table Name'].unique():
+                user_vals = df.loc[df['SAP Table Name'] == table, 'Sensitivity'].dropna()
+                user_vals = user_vals[user_vals.astype(str).str.strip() != '']
+                if not user_vals.empty:
+                    user_sens = str(user_vals.iloc[0]).strip().lower()
+                    if user_sens in ('hs', 'se', 'ns'):
+                        if table_sensitivities.get(table) != user_sens:
+                            print(f"[OVERRIDE] {table}: auto-detected '{table_sensitivities.get(table, 'N/A')}' → user-provided '{user_sens}'")
+                        table_sensitivities[table] = user_sens
         generate_ccm_configs(mapping_dir=str(PATHS.parsed_se15), output_dir=str(PATHS.ccm_config))
         
         # Generate YAML files from JSON configs

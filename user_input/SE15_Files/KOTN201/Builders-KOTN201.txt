@@ -1,12 +1,12 @@
 Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
-Builders	KOTN201	Sales Org./Distr.Channel/Bonus Buy/Article/Sales Unit	BBYNR	A	Bonus buy	 	BBYNR	BBYNR	X	KONBBYH	X	 	 	 	CHAR	000012	000012	000000	Bonus buy	Bonus buy	Bonus buy	Bonus buy
-Builders	KOTN201	Sales Org./Distr.Channel/Bonus Buy/Article/Sales Unit	DATAB	A	Validity start date of the condition record	 	KODATAB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid From	Valid From	Valid From	Valid From
-Builders	KOTN201	Sales Org./Distr.Channel/Bonus Buy/Article/Sales Unit	DATBI	A	Validity end date of the condition record	 	KODATBI	DATUM	X	 	X	 	 	 	DATS	000008	000008	000000	Valid to	Valid to	Valid to	Valid to
-Builders	KOTN201	Sales Org./Distr.Channel/Bonus Buy/Article/Sales Unit	KAPPL	A	Application	 	KAPPL	KAPPL	X	T681A	X	 	 	 	CHAR	000002	000002	000000	App	Applicat.	Application	Application
-Builders	KOTN201	Sales Org./Distr.Channel/Bonus Buy/Article/Sales Unit	KNUMH	A	Condition record number	 	KNUMH	KNUMB	 	 	 	 	 	 	CHAR	000010	000010	000000	CondRecNo.	CondRecNo.	Cond.record no.	Condition record no.
-Builders	KOTN201	Sales Org./Distr.Channel/Bonus Buy/Article/Sales Unit	KSCHL	A	Discount type	 	KSCHN	KSCHL	X	T685	X	 	 	 	CHAR	000004	000004	000000	Discount type	Disc. type	Discount type	Discount type
-Builders	KOTN201	Sales Org./Distr.Channel/Bonus Buy/Article/Sales Unit	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
-Builders	KOTN201	Sales Org./Distr.Channel/Bonus Buy/Article/Sales Unit	MATNR	A	Article Number	 	MATNR	MATNR	X	MARA	X	 	 	 	CHAR	000018	000018	000000	Article	Article	Article	Article
-Builders	KOTN201	Sales Org./Distr.Channel/Bonus Buy/Article/Sales Unit	VKORG	A	Sales Organization	 	VKORG	VKORG	X	TVKO	X	 	 	 	CHAR	000004	000004	000000	SOrg.	Sales org.	Sales Org.	Sales Organization
-Builders	KOTN201	Sales Org./Distr.Channel/Bonus Buy/Article/Sales Unit	VRKME	A	Sales unit	 	VRKME	MEINS	X	T006	X	 	 	 	UNIT	000003	000003	000000	SU	Sales unit	Sales unit	Sales unit
-Builders	KOTN201	Sales Org./Distr.Channel/Bonus Buy/Article/Sales Unit	VTWEG	A	Distribution Channel	 	VTWEG	VTWEG	X	TVTW	X	 	 	 	CHAR	000002	000002	000000	DChl	Distr. Chl	Distr. Channel	Distribution Channel
+Builders	KOTN201	Bonus Buy Promotions by Material	BBYNR	A	Bonus buy	 	BBYNR	BBYNR	X	KONBBYH	X	 	 	 	CHAR	000012	000012	000000	Bonus buy	Bonus buy	Bonus buy	Bonus buy
+Builders	KOTN201	Bonus Buy Promotions by Material	DATAB	A	Validity start date of the condition record	 	KODATAB	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Valid From	Valid From	Valid From	Valid From
+Builders	KOTN201	Bonus Buy Promotions by Material	DATBI	A	Validity end date of the condition record	 	KODATBI	DATUM	X	 	X	 	 	 	DATS	000008	000008	000000	Valid to	Valid to	Valid to	Valid to
+Builders	KOTN201	Bonus Buy Promotions by Material	KAPPL	A	Application	 	KAPPL	KAPPL	X	T681A	X	 	 	 	CHAR	000002	000002	000000	App	Applicat.	Application	Application
+Builders	KOTN201	Bonus Buy Promotions by Material	KNUMH	A	Condition record number	 	KNUMH	KNUMB	 	 	 	 	 	 	CHAR	000010	000010	000000	CondRecNo.	CondRecNo.	Cond.record no.	Condition record no.
+Builders	KOTN201	Bonus Buy Promotions by Material	KSCHL	A	Discount type	 	KSCHN	KSCHL	X	T685	X	 	 	 	CHAR	000004	000004	000000	Discount type	Disc. type	Discount type	Discount type
+Builders	KOTN201	Bonus Buy Promotions by Material	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Builders	KOTN201	Bonus Buy Promotions by Material	MATNR	A	Article Number	 	MATNR	MATNR	X	MARA	X	 	 	 	CHAR	000018	000018	000000	Article	Article	Article	Article
+Builders	KOTN201	Bonus Buy Promotions by Material	VKORG	A	Sales Organization	 	VKORG	VKORG	X	TVKO	X	 	 	 	CHAR	000004	000004	000000	SOrg.	Sales org.	Sales Org.	Sales Organization
+Builders	KOTN201	Bonus Buy Promotions by Material	VRKME	A	Sales unit	 	VRKME	MEINS	X	T006	X	 	 	 	UNIT	000003	000003	000000	SU	Sales unit	Sales unit	Sales unit
+Builders	KOTN201	Bonus Buy Promotions by Material	VTWEG	A	Distribution Channel	 	VTWEG	VTWEG	X	TVTW	X	 	 	 	CHAR	000002	000002	000000	DChl	Distr. Chl	Distr. Channel	Distribution Channel
