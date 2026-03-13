@@ -1,0 +1,241 @@
+bucketNameType	bucket_name	bucket_given_name	olm_policy_applied	autoclass_enabled	soft_delete_period	zone	databaseName	tableName	opCmpnyCd	refreshMode	isDevBigLake	location	labels	wmt.storage_uploader	wmt.storage_viewer	env	resourceBucketType	updateSoftDelete
+hash	78a92ebf6dd261e7ce3413863efd752acb7a5b90d90a0aa0f71d1c4b9c6aa1	prod--sa-mdse-dl-secure--mdd-artcl-info-rec-plant--sa-mdd	-	True	7 days	catalog	sa_mdse_dl_secure	mdd_artcl_info_rec_plant	sa-mdd	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mdd",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mdd_artcl_info_rec_plant",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "78a92ebf6dd261e7ce3413863efd752acb7a5b90d90a0aa0f71d1c4b9c6aa1",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	2907c166bc04cc5a6d5793c533ed9f28f7dbdcd657181408daba785676bf5e	prod--sa-mdse-dl-secure--mak-artcl-info-rec-plant--sa-mak	-	True	7 days	catalog	sa_mdse_dl_secure	mak_artcl_info_rec_plant	sa-mak	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mak",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mak_artcl_info_rec_plant",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "2907c166bc04cc5a6d5793c533ed9f28f7dbdcd657181408daba785676bf5e",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	2105c8995fa6f739a93933a0ae21cfbda3b73d07604e11b82113f0daac9fe4	prod--sa-mdse-dl-secure--msb-artcl-info-rec-plant--sa-msb	-	True	7 days	catalog	sa_mdse_dl_secure	msb_artcl_info_rec_plant	sa-msb	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-msb",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "msb_artcl_info_rec_plant",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "2105c8995fa6f739a93933a0ae21cfbda3b73d07604e11b82113f0daac9fe4",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	7aa1a18ce92a8cea993c5fa2af1ec5444d07c86faf70a33323c0ee34572824	prod--sa-mdse-dl-secure--mdd-matl-info-rec--sa-mdd	-	True	7 days	catalog	sa_mdse_dl_secure	mdd_matl_info_rec	sa-mdd	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mdd",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mdd_matl_info_rec",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "7aa1a18ce92a8cea993c5fa2af1ec5444d07c86faf70a33323c0ee34572824",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	466b2422ee055a4f14709d3348d5a7b4bcf0dd2d36577eb9dca48e049f0e4f	prod--sa-mdse-dl-secure--mak-matl-info-rec--sa-mak	-	True	7 days	catalog	sa_mdse_dl_secure	mak_matl_info_rec	sa-mak	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mak",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mak_matl_info_rec",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "466b2422ee055a4f14709d3348d5a7b4bcf0dd2d36577eb9dca48e049f0e4f",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	471007399185c2b9cd6d0234d26575979b5d0d2aefa330bd2a790d574c8c23	prod--sa-mdse-dl-secure--msb-matl-info-rec--sa-msb	-	True	7 days	catalog	sa_mdse_dl_secure	msb_matl_info_rec	sa-msb	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-msb",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "msb_matl_info_rec",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "471007399185c2b9cd6d0234d26575979b5d0d2aefa330bd2a790d574c8c23",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	9c07e059ba1c9070b24056bbc658ecf8b72209f8d7fc64c150c96b47b3f16a	prod--sa-mdse-dl-secure--mdd-prchd-info-rec--sa-mdd	-	True	7 days	catalog	sa_mdse_dl_secure	mdd_prchd_info_rec	sa-mdd	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mdd",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mdd_prchd_info_rec",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "9c07e059ba1c9070b24056bbc658ecf8b72209f8d7fc64c150c96b47b3f16a",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	b45283a6b2a607cb911b64e12c403479a0909890d47d921cd37ea3135a5afa	prod--sa-mdse-dl-secure--mak-prchd-info-rec--sa-mak	-	True	7 days	catalog	sa_mdse_dl_secure	mak_prchd_info_rec	sa-mak	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mak",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mak_prchd_info_rec",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "b45283a6b2a607cb911b64e12c403479a0909890d47d921cd37ea3135a5afa",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	cb284a4cdaca1cf06025ffed51196c22581df48f85645a463d1a1b20ba2f8c	prod--sa-mdse-dl-secure--msb-prchd-info-rec--sa-msb	-	True	7 days	catalog	sa_mdse_dl_secure	msb_prchd_info_rec	sa-msb	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-msb",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "msb_prchd_info_rec",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "cb284a4cdaca1cf06025ffed51196c22581df48f85645a463d1a1b20ba2f8c",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	e9225bc8fd33431323dd1682904e8b93fbd7ca6fa88886abe998ce6fb23a1a	prod--sa-mdse-dl-secure--mdd-bonus-buy-promo-site--sa-mdd	-	True	7 days	catalog	sa_mdse_dl_secure	mdd_bonus_buy_promo_site	sa-mdd	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mdd",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mdd_bonus_buy_promo_site",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "e9225bc8fd33431323dd1682904e8b93fbd7ca6fa88886abe998ce6fb23a1a",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	e6a51079eec1bce26103fef54676d8e9e795ef0c47846d319903341ddf0eed	prod--sa-mdse-dl-secure--mak-bonus-buy-promo-site--sa-mak	-	True	7 days	catalog	sa_mdse_dl_secure	mak_bonus_buy_promo_site	sa-mak	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mak",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mak_bonus_buy_promo_site",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "e6a51079eec1bce26103fef54676d8e9e795ef0c47846d319903341ddf0eed",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	56e7933474f52da41a89f0a4845c4316b1ffdac8043e6bf8903228f56f28cd	prod--sa-mdse-dl-secure--msb-bonus-buy-promo-site--sa-msb	-	True	7 days	catalog	sa_mdse_dl_secure	msb_bonus_buy_promo_site	sa-msb	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-msb",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "msb_bonus_buy_promo_site",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "56e7933474f52da41a89f0a4845c4316b1ffdac8043e6bf8903228f56f28cd",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	39a9efbc0ce9d0df6111a4cb558609697ba0b4f5a0219790f95d474a0fd741	prod--sa-mdse-dl-secure--mdd-bonus-buy-promo-matl--sa-mdd	-	True	7 days	catalog	sa_mdse_dl_secure	mdd_bonus_buy_promo_matl	sa-mdd	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mdd",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mdd_bonus_buy_promo_matl",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "39a9efbc0ce9d0df6111a4cb558609697ba0b4f5a0219790f95d474a0fd741",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	96be9d47b27363309ff039882aaeccb1fa92e99cb9f40273df7f9eeb97b35b	prod--sa-mdse-dl-secure--mak-bonus-buy-promo-matl--sa-mak	-	True	7 days	catalog	sa_mdse_dl_secure	mak_bonus_buy_promo_matl	sa-mak	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mak",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mak_bonus_buy_promo_matl",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "96be9d47b27363309ff039882aaeccb1fa92e99cb9f40273df7f9eeb97b35b",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	6072b0db60c5afb2ebec2d462afdd789b472d69c9a19ad6a8fde8529f4035d	prod--sa-mdse-dl-secure--msb-bonus-buy-promo-matl--sa-msb	-	True	7 days	catalog	sa_mdse_dl_secure	msb_bonus_buy_promo_matl	sa-msb	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-msb",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "msb_bonus_buy_promo_matl",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "6072b0db60c5afb2ebec2d462afdd789b472d69c9a19ad6a8fde8529f4035d",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	700c31ce7b0d16001e5c4c8928ba3702dc23a605d50bb2f0b8365b9fe48505	prod--sa-mdse-dl-secure--mdd-bonus-buy-promo-pric--sa-mdd	-	True	7 days	catalog	sa_mdse_dl_secure	mdd_bonus_buy_promo_pric	sa-mdd	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mdd",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mdd_bonus_buy_promo_pric",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "700c31ce7b0d16001e5c4c8928ba3702dc23a605d50bb2f0b8365b9fe48505",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	74920c6c5012ee314cfef2763b99fa14905e032e98b9fe7ac77e898e2d1205	prod--sa-mdse-dl-secure--mak-bonus-buy-promo-pric--sa-mak	-	True	7 days	catalog	sa_mdse_dl_secure	mak_bonus_buy_promo_pric	sa-mak	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mak",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mak_bonus_buy_promo_pric",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "74920c6c5012ee314cfef2763b99fa14905e032e98b9fe7ac77e898e2d1205",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	4d0924296ea72848c4ca92f25a4fb0d594e08a60b4fcc50d87f2d0eaff595b	prod--sa-mdse-dl-secure--msb-bonus-buy-promo-pric--sa-msb	-	True	7 days	catalog	sa_mdse_dl_secure	msb_bonus_buy_promo_pric	sa-msb	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-msb",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "msb_bonus_buy_promo_pric",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "4d0924296ea72848c4ca92f25a4fb0d594e08a60b4fcc50d87f2d0eaff595b",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	26f88b1214ca98c4324a271facdffaa3c4f2cc76faabf61c3dab74a141e6ae	prod--sa-mdse-dl-secure--mak-gap-scan-item-dtls--sa-mak	-	True	7 days	catalog	sa_mdse_dl_secure	mak_gap_scan_item_dtls	sa-mak	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mak",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mak_gap_scan_item_dtls",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "26f88b1214ca98c4324a271facdffaa3c4f2cc76faabf61c3dab74a141e6ae",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
+hash	b4561502a9fa2ef9b35e67613d7e070d57b0e244f664713aff4d070253728e	prod--sa-mdse-dl-secure--mak-gap-scan-hdr-dtls--sa-mak	-	True	7 days	catalog	sa_mdse_dl_secure	mak_gap_scan_hdr_dtls	sa-mak	incremental load	false	US	
+{
+  "environment": "prod",
+  "op_cmpny_cd": "sa-mak",
+  "databasename": "sa_mdse_dl_secure",
+  "tablename": "mak_gap_scan_hdr_dtls",
+  "data-classification": "sensitive",
+  "zone": "catalog",
+  "applicationname": "b4561502a9fa2ef9b35e67613d7e070d57b0e244f664713aff4d070253728e",
+  "gbm_user": "vn59a0h"
+}
+svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com	svc-dl-sa-afaas-se@wmt-intl-dl-sa-se-prod.iam.gserviceaccount.com | gcp-intl-cons-bq-sa-se-read	prod	-	dca logic
