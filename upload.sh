@@ -1,6 +1,6 @@
 #!/bin/bash
 
-SOURCE_DIR="output/Final_Output"
+SOURCE_DIR="output-prod/Final_Output"
 GCS_BUCKET="gs://bfdaf-dags-intldlsadev-catalog/"
 
 # Upload all .py files from source directory to GCS bucket
