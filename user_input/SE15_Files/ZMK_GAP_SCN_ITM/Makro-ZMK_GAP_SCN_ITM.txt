@@ -1,0 +1,29 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	ZMK_GAP_SCN_ITM	Gap Scan Item Details
+	MANDT	A	Client	Z001	SAP	24.08.1995	TRANSP	     1		MANDT	MANDT	X	*						CLNT	     3	      3				Cl.	Client	Client	Client
+	UNIQ_ID	A	Unique ID	Z001	S0A054Q	27.02.2026	TRANSP	     2		ZD_UNIQ_ID	CHAR10	X							CHAR	    10	     10				Unique ID	Unique ID	Unique ID	Unique ID
+	GTIN	A	Global Trade Item Number (GTIN)	Z001	SAP	09.11.1998	TRANSP	     3		EAN11	EAN11	X			X	EAN			CHAR	    18	     18				GTIN	GTIN	GTIN	GTIN
+	ARTICLE_NUMBER	A	Article Number	Z001	SGREENW	10.12.2014	TRANSP	     4		MATNR	MATNR	X	*		X	MAT			CHAR	    18	     18				Article	Article	Article	Article
+	UOM	A	Unit of Measure for Display	Z001	SAP	18.02.1998	TRANSP	     5		MEINH	MEINS	X	*						UNIT	     3	      3				UM	Unit	Unit of Measure	Display Unit/Measure
+	ARTICLE_DESC	A	Material Description	Z001	TMASHAB	10.11.2022	TRANSP	     6		MAKTX	TEXT40				X				CHAR	    40	     40	X			Article Description	Descr.	Description	Article Description
+	BMC_NO	A	Merchandise Category	Z001	SAP	19.11.2001	TRANSP	     7		MATKL	MATKL		*		X	MKL			CHAR	     9	      9				Mdse Cat.	Mdse Cat.	Mdse Catgry	Merchandise Category
+	BMC_DESC	A	Character field of length 40	Z001	SAP	05.11.1998	TRANSP	     8		CHAR40	CHAR40								CHAR	    40	     40				Char	Char	Char	Char
+	SCANNED_BY	A	User Name	Z001	SAP	27.07.2014	TRANSP	     9		UNAME	UNAME								CHAR	    12	     12				User Name	User	User Name	User Name
+	SCANNED_BY_NAME	A	Full Name of Person	Z001	SAP	27.07.2014	TRANSP	    10		NAME_TEXT	TEXT80								CHAR	    80	     80	X			Full Name	Long name	Complete name	Complete name
+	SCANNED_DATE	A	Date	Z001	SAP	06.05.1997	TRANSP	    11		DATUM	DATUM								DATS	     8	     10					Date	Date	Date
+	SCANNED_TIME	A	Time	Z001	SAP	04.06.1992	TRANSP	    12		UZEIT	UZEIT								TIMS	     6	      8				Time	Time	Time	Time
+	SCANNED_TYPE	A	Scanned type for Associate	Z001	S0A054Q	27.02.2026	TRANSP	    13		ZD_SCANNED_TYPE	CHAR15								CHAR	    15	     15				Scanned Type	Scnd Type	Scanned Type	Scanned Type
+	REPLESH_REQ	A	Replenishment Required	Z001	S0A054Q	27.02.2026	TRANSP	    14		ZD_REP_REQ	CHAR1								CHAR	     1	      1				Replenishment Required	ReRequired	ReplenishmentRequird	Replenishment Required
+	REMARKS	A	Character field of length 40	Z001	SAP	05.11.1998	TRANSP	    15		CHAR40	CHAR40								CHAR	    40	     40				Char	Char	Char	Char
+	SOH	A	Stock on Hand	Z001	S0A054Q	27.02.2026	TRANSP	    16		ZD_SOH	CHAR5								CHAR	     5	      5				Stock on Hand	SOH	Stock on Hand	Stock on Hand
+	LAST_GOODS_REC	A	Last Goods Received Date	Z001	S0A054Q	27.02.2026	TRANSP	    17		ZD_GOODS_REC	DATUM								DATS	     8	     10				Last Goods Received Date	Last Goods	Last Goods Received	Last Goods Received Date
+	LAST_GOODS_QTY	A	Last Goods Received Qty	Z001	S0A054Q	27.02.2026	TRANSP	    18		ZD_GOODS_QTY	CHAR10								CHAR	    10	     10				Last Goods Received Qty	Goods qty	Last Goods Rec Qty	Last Goods Received Qty
+	LAS_GOODS_QTY_UOM	A	Unit of Measure for Display	Z001	SAP	18.02.1998	TRANSP	    19		MEINH	MEINS		*						UNIT	     3	      3				UM	Unit	Unit of Measure	Display Unit/Measure
+	AVG_SALES	A	Average Sales	Z001	S0A054Q	27.02.2026	TRANSP	    20		ZD_AVG_SALES	CHAR10								CHAR	    10	     10				Average Sales	Avg Sales	Average Sales	Average Sales
+	AVG_SALES_CURR	A	Currency Key	Z001	SAP	18.02.1998	TRANSP	    21		WAERS	WAERS		*		X	FWS			CUKY	     5	      5				Crcy	Currency	Currency	Currency
+	LAST_CHANGED_BY	A	User Name	Z001	SAP	27.07.2014	TRANSP	    22		UNAME	UNAME								CHAR	    12	     12				User Name	User	User Name	User Name
+	LAST_CHANGED_ON	A	Date	Z001	SAP	06.05.1997	TRANSP	    23		DATUM	DATUM								DATS	     8	     10					Date	Date	Date
+	LAST_CHANGED_AT	A	Time	Z001	SAP	04.06.1992	TRANSP	    24		UZEIT	UZEIT								TIMS	     6	      8				Time	Time	Time	Time

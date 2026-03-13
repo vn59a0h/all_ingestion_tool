@@ -1,0 +1,26 @@
+
+	Table Name	Short Description
+	Table field	Ac	Short Description	Package	Author	Date	Tab.cat.	TabPos	Name of include	Data element	Domain name	Key	Check table	Defaults	Chg	Set/Get parameter ID	Reference table	Ref. field	Data Type	Length	OutLeng	Lowercase	Dec.Places	Sn	Heading	Short	Medium Field Label	Long field label	L
+
+	ZMK_GAP_SCN_HDR	Gap Scan Header Details
+	MANDT	A	Client	Z001	SAP	24.08.1995	TRANSP	     1		MANDT	MANDT	X	*						CLNT	     3	      3				Cl.	Client	Client	Client
+	SITE	A	Site	Z001	SAP	19.11.2001	TRANSP	     2		WERKS_D	WERKS	X	*		X	WRK			CHAR	     4	      4				Site	Site	Site	Site
+	UNIQ_ID	A	Unique ID	Z001	S0A054Q	27.02.2026	TRANSP	     3		ZD_UNIQ_ID	CHAR10	X							CHAR	    10	     10				Unique ID	Unique ID	Unique ID	Unique ID
+	GAP_TYPE	A	GAP Scan Type	Z001	S0A054Q	27.02.2026	TRANSP	     4		ZD_GAP_TYPE	CHAR10								CHAR	    10	     10				GAP Scan Type	GAP Type	GAP Scan Type	GAP Scan Type
+	CREATED_BY	A	User Name	Z001	SAP	27.07.2014	TRANSP	     5		UNAME	UNAME								CHAR	    12	     12				User Name	User	User Name	User Name
+	CREATED_ON	A	Date	Z001	SAP	06.05.1997	TRANSP	     6		DATUM	DATUM								DATS	     8	     10					Date	Date	Date
+	CREATE_AT	A	Time	Z001	SAP	04.06.1992	TRANSP	     7		UZEIT	UZEIT								TIMS	     6	      8				Time	Time	Time	Time
+	STATUS	A	GAP Scan Status	Z001	S0A054Q	27.02.2026	TRANSP	     8		ZD_GAP_STATUS	CHAR20								CHAR	    20	     20				GAP Scan Status	Status	GAP Scan Status	GAP Scan Status
+	BLIND_CNT_TEXT	A	Text details for Blind Count	Z001	S0A054Q	27.02.2026	TRANSP	     9		ZD_BLIND_TEXT	CHAR40								CHAR	    40	     40				Blind count text details	Blind Txt	Blind Text details	Blind count text details
+	BMC_NO	A	Character field of length 40	Z001	SAP	05.11.1998	TRANSP	    10		CHAR40	CHAR40								CHAR	    40	     40				Char	Char	Char	Char
+	BMC_DESCRIPTION	A		Z001	P0J020K	27.02.2026	TRANSP	    11											STRING
+	BMC_ARTL_COUNT	A	Total BMC Article Count	Z001	P0J020K	27.02.2026	TRANSP	    12		ZD_BMC_ARTL_CUNT	INT4								INT4	    10	     10			X	Total BMC Article Count	BMC count	Total BMC count	Total BMC Article Count
+	STORE_USER_ASSIGNED	A	User Name	Z001	SAP	27.07.2014	TRANSP	    13		UNAME	UNAME								CHAR	    12	     12				User Name	User	User Name	User Name
+	STORE_USER_NAME	A	Full Name of Person	Z001	SAP	27.07.2014	TRANSP	    14		NAME_TEXT	TEXT80								CHAR	    80	     80	X			Full Name	Long name	Complete name	Complete name
+	GAP_SCAN_COUNT	A	Total Scanned Count	Z001	P0J020K	27.02.2026	TRANSP	    15		ZD_SCAN_COUNT	INT4								INT4	    10	     10			X	Total Scanned Count	Scand Cnt	Scanned Count	Total Scanned Count
+	REPLENISHMENT_COUNT	A	Total Replenishment Count	Z001	P0J020K	27.02.2026	TRANSP	    16		ZD_REP_COUNT	INT4								INT4	    10	     10			X	Total Replenishment Count	Rep Count	Rep Count	Total Replenishment Count
+	AUDIT_COUNT	A	Total Audit Count	Z001	P0J020K	27.02.2026	TRANSP	    17		ZD_AUDIT_COUNT	INT4								INT4	    10	     10			X	Total Audit Count	Audit Cnt	Audit Count	Total Audit Count
+	SCANNED_PER	A	Scanned Percentage	Z001	P0J020K	27.02.2026	TRANSP	    18		ZD_SCANNED_PER	INT4								INT4	    10	     10			X	Scanned Percentage	Percentage	Scanned Percentage	Scanned Percentage
+	LAST_CHANGED_BY	A	User Name	Z001	SAP	27.07.2014	TRANSP	    19		UNAME	UNAME								CHAR	    12	     12				User Name	User	User Name	User Name
+	LAST_CHANGED_ON	A	Date	Z001	SAP	06.05.1997	TRANSP	    20		DATUM	DATUM								DATS	     8	     10					Date	Date	Date
+	LAST_CHANGED_AT	A	Time	Z001	SAP	04.06.1992	TRANSP	    21		UZEIT	UZEIT								TIMS	     6	      8				Time	Time	Time	Time
