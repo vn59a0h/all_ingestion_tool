@@ -44,3 +44,5 @@
 "WRF6","Game","Incremental","Merchandise (mdse)","ECC","50 7 * * *","NS"
 "WRF6","Makro","Incremental","Merchandise (mdse)","ECC","50 7 * * *","NS"
 "WRF6","Builders","Incremental","Merchandise (mdse)","ECC","50 7 * * *","NS"
+"ZMK_GAP_SCN_ITM","Makro","Incremental","Merchandise (mdse)","ECC","50 7 * * *","SE"
+"ZMK_GAP_SCN_HDR","Makro","Incremental","Merchandise (mdse)","ECC","50 7 * * *","SE"
