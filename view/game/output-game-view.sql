@@ -126,6 +126,8 @@ SELECT [MANDT]
       ,[SKTOF]
       ,[KZABS]
       ,[MWSKZ]
+      ,[TXDAT_FROM]
+      ,[TAX_COUNTRY]
       ,[BWTAR]
       ,[EBONU]
       ,[EVERS]
@@ -152,6 +154,17 @@ SELECT [MANDT]
       ,[INCOV]
       ,[INCO2_L]
       ,[INCO3_L]
+      ,[INCO2_KEY]
+      ,[INCO3_KEY]
+      ,[INCO4_KEY]
+      ,[AUT_SOURCE]
+      ,[DUMMY_EINE_INCL_EEW_PS]
+      ,[ISEOPBLOCKED]
+      ,[FSH_DCI_CORR]
+      ,[FSH_RLT]
+      ,[FSH_MLT]
+      ,[FSH_PLT]
+      ,[FSH_TLT]
       ,[MRPIND]
       ,[SGT_SSREL]
       ,[TRANSPORT_CHAIN]
@@ -206,6 +219,13 @@ SELECT [MANDT]
       ,[BUY_PRQVAL_MIN]
       ,[BUY_PRQCUR]
       ,[SYNCH_TO_PROMO]
+      ,[ZZPOS_BBYSIGN1]
+      ,[ZZPOS_BBYSIGN2]
+      ,[ZZPOS_BBYSIGN3]
+      ,[ZZPOS_BBYCELLD]
+      ,[ZZHYB_BBREL]
+      ,[ZZPOS_ST]
+      ,[ZZPOS_ET]
   ,CAST(CONCAT(
 	  SUBSTRING( cast([SLTTIME] as varchar(255)),1,4),'-',
 	  SUBSTRING( cast([SLTTIME] as varchar(255)),5,2),'-',
@@ -286,7 +306,6 @@ SELECT [MANDT]
       ,[KOTABNR]
       ,[KAPPL]
       ,[KSCHL]
-      ,[VAKEY]
       ,[LSTANR]
       ,[BBYNR]
       ,[BBYTYPE]
@@ -421,6 +440,7 @@ SELECT [MANDT]
       ,[AEDAT]
       ,[AENAM]
       ,[CSLTY]
+      ,[MATERIAL_BOM_KEY]
   ,CAST(CONCAT(
 	  SUBSTRING( cast([SLTTIME] as varchar(255)),1,4),'-',
 	  SUBSTRING( cast([SLTTIME] as varchar(255)),5,2),'-',
@@ -571,7 +591,30 @@ SELECT [MANDT]
       ,[VALID_TO_RKEY]
       ,[ECN_TO]
       ,[ECN_TO_RKEY]
+      ,[ABLAD]
+      ,[WEMPF]
+      ,[STVKN_VERSN]
+      ,[LASTCHANGEDATETIME]
+      ,[PRELIMINARY_MATERIAL]
+      ,[SFWIND]
+      ,[DUMMY_STPO_INCL_EEW_PS]
+      ,[CUFACTOR]
+      ,[/SAPMP/MET_LRCH]
+      ,[/SAPMP/MAX_FERTL]
+      ,[/SAPMP/FIX_AS_J]
+      ,[/SAPMP/FIX_AS_E]
+      ,[/SAPMP/FIX_AS_L]
+      ,[/SAPMP/ABL_ZAHL]
+      ,[/SAPMP/RUND_FAKT]
+      ,[FSH_VMKZ]
+      ,[FSH_PGQR]
+      ,[FSH_PGQRRF]
+      ,[FSH_CRITICAL_COMP]
+      ,[FSH_CRITICAL_LEVEL]
       ,[FUNCID]
+      ,[SERVICEDURATION]
+      ,[SERVICEDURATIONUNIT]
+      ,[PRODUCTTYPE]
   ,CAST(CONCAT(
 	  SUBSTRING( cast([SLTTIME] as varchar(255)),1,4),'-',
 	  SUBSTRING( cast([SLTTIME] as varchar(255)),5,2),'-',
@@ -694,6 +737,10 @@ SELECT [MANDT]
       ,[ERDOCN]
       ,[HIER_ID]
       ,[BPROF]
+      ,[ZTIMES]
+      ,[ZTIMEE]
+      ,[ZPAGE]
+      ,[ZPRNTHOUSE]
   ,CAST(CONCAT(
 	  SUBSTRING( cast([SLTTIME] as varchar(255)),1,4),'-',
 	  SUBSTRING( cast([SLTTIME] as varchar(255)),5,2),'-',
@@ -801,11 +848,14 @@ SELECT [MANDT]
       ,[PABBM_OFFER_PRC]
       ,[PABBM_OFFER_DSC]
       ,[ASTRA_VAR]
-      ,[ZZSP]
-      ,[ZZPS]
-      ,[ZZIMG]
-      ,[ZZPG]
-      ,[ZZTEXT]
+      ,[ZPAGEN]
+      ,[ZPAGET]
+      ,[ZATTR]
+      ,[ZFEATURE]
+      ,[ZCOMMENT]
+      ,[ZUPLIFTQTY]
+      ,[ZPOSITION]
+      ,[ZIMAGEST]
   ,CAST(CONCAT(
 	  SUBSTRING( cast([SLTTIME] as varchar(255)),1,4),'-',
 	  SUBSTRING( cast([SLTTIME] as varchar(255)),5,2),'-',
@@ -816,6 +866,33 @@ SELECT [MANDT]
 	  ) AS VARCHAR(255)) DS_LOAD_START_TS
 
   FROM [game.ecc].[dbo].[WAKP]
+GO
+
+-----------********** WRF_BRANDS - Game ***********---------------------
+
+USE [game]
+GO
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+IF OBJECT_ID('[ecc].[WRF_BRANDS_VW]', 'V') IS NOT NULL
+    DROP VIEW [ecc].[WRF_BRANDS_VW]
+GO
+create view [ecc].[WRF_BRANDS_VW] AS
+SELECT [MANDT]
+      ,[BRAND_ID]
+      ,[BRAND_TYPE]
+  ,CAST(CONCAT(
+	  SUBSTRING( cast([SLTTIME] as varchar(255)),1,4),'-',
+	  SUBSTRING( cast([SLTTIME] as varchar(255)),5,2),'-',
+	  SUBSTRING( cast([SLTTIME] as varchar(255)),7,2),' ',
+	  SUBSTRING( cast([SLTTIME] as varchar(255)),9,2),':',
+	  SUBSTRING( cast([SLTTIME] as varchar(255)),11,2),':',
+	  SUBSTRING( cast([SLTTIME] as varchar(255)),13,2)
+	  ) AS VARCHAR(255)) DS_LOAD_START_TS
+
+  FROM [game.ecc].[dbo].[WRF_BRANDS]
 GO
 
 -----------********** WRF6 - Game ***********---------------------
