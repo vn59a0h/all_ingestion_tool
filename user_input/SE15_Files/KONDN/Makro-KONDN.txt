@@ -1,0 +1,48 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Makro	KONDN	Conditions: Free goods - Data section	.INCLU--AP	A		RDM_BBY_KONBBY_KONDN_APP	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	KONDN	Conditions: Free goods - Data section	.INCLUDE	A		KONBBY_KONDN	 	 	 	 	 	 	 	 	 	000000	000000	000000				
+Makro	KONDN	Conditions: Free goods - Data section	BBYCUR	A	Currency of bonus buy condition	 	BBYCUR	WAERS	 	TCURC	 	 	 	 	CUKY	000005	000005	000000	BbCur	Bonus curr	Bonus buy crncy	Bonus buy currency
+Makro	KONDN	Conditions: Free goods - Data section	BBYCUSCARD	A	Bonus buy requirement: customer card	 	BBYCUSCARD	CHAR25	 	 	 	 	 	 	CHAR	000025	000025	000000	Customer card	Cust.card	Customer card	Customer card
+Makro	KONDN	Conditions: Free goods - Data section	BBYNR	A	Bonus buy	 	BBYNR	BBYNR	 	KONBBYH	 	 	 	 	CHAR	000012	000012	000000	Bonus buy	Bonus buy	Bonus buy	Bonus buy
+Makro	KONDN	Conditions: Free goods - Data section	BBYPER	A	Bonus buy condition value (percentage)	 	BBYPER	DEC3_3	 	 	 	 	 	 	DEC	000006	000006	000003	Condition value	Cond.value	Condition value	Condition value
+Makro	KONDN	Conditions: Free goods - Data section	BBYREQNR	A	Requirement number	 	REQNR	BEDNG	 	 	 	 	 	 	NUMC	000003	000003	000000	Reqt	Requiremnt	Requirement	Requirement
+Makro	KONDN	Conditions: Free goods - Data section	BBYRQCUR	A	Bonus Buy Currency	 	BBYCUR2	WAERS	 	*	 	 	 	 	CUKY	000005	000005	000000	BbCur	Bonus Crcy	Bonus Buy Crcy	Bonus Buy Currency
+Makro	KONDN	Conditions: Free goods - Data section	BBYRQMAX	A	Bonus buy requirement: maximum value	 	BBYRQMAX	WERT8	 	 	 	 	KONDN	BBYRQCUR	CURR	000015	000015	000002	Req. maximum value	Rqmt max.	Req. max. value	Req. maximum value
+Makro	KONDN	Conditions: Free goods - Data section	BBYRQMIN	A	Bonus buy requirement: miminum value	 	BBYRQMIN	WERT8	 	 	 	 	KONDN	BBYRQCUR	CURR	000015	000015	000002	Req. minimum value	Rqmt min.	Req. min. value	Req. minimum value
+Makro	KONDN	Conditions: Free goods - Data section	BBYSCALETYPE	A	Scale basis indicator	 	KZBZG	KZBZG	 	 	 	 	 	 	CHAR	000001	000001	000000	ScBas	ScaleBasis	Scale basis	Scale basis
+Makro	KONDN	Conditions: Free goods - Data section	BBYTYPE	A	Bonus buy type	 	BBYTYPE	BBYTYPE	 	 	 	 	 	 	CHAR	000001	000001	000000	BT	BBuy type	Bonus buy type	Bonus buy type
+Makro	KONDN	Conditions: Free goods - Data section	BBYVAL	A	Bonus buy condition value (fixed)	 	BBYVAL	WERT8	 	 	 	 	KONDN	BBYCUR	CURR	000015	000015	000002	Condition value	Cond.value	Condition value	Condition value
+Makro	KONDN	Conditions: Free goods - Data section	BGINT	A	Internal Class Number	 	CLINT	CLINT	 	*	 	 	 	 	NUMC	000010	000010	000000	IntClassNo	IntClassNo	Int class no.	Internal class no.
+Makro	KONDN	Conditions: Free goods - Data section	FILGR	A	Class number	 	KLASSE_D	KLASSE	 	 	 	 	 	 	CHAR	000018	000018	000000	Class	Class	Class	Class
+Makro	KONDN	Conditions: Free goods - Data section	GRPNR	A	Article grouping	 	GRPGNR	GRPGNR	 	 	 	 	 	 	CHAR	000012	000012	000000	Article grouping	Artl grpg	ArtlGrouping	Article grouping
+Makro	KONDN	Conditions: Free goods - Data section	KAPPL	A	Application	 	KAPPL	KAPPL	 	T681A	 	 	 	 	CHAR	000002	000002	000000	App	Applicat.	Application	Application
+Makro	KONDN	Conditions: Free goods - Data section	KMEIN	A	Condition unit	 	KMEIN	MEINS	 	*	 	 	 	 	UNIT	000003	000003	000000	UoM	Unit	Unit of measure	Unit of measure
+Makro	KONDN	Conditions: Free goods - Data section	KNRDD	A	Free goods category	 	KNRDD	KNRDD	 	 	 	 	 	 	CHAR	000001	000001	000000	T	FreeGoods	FreeGoodsCat.	Free goods category
+Makro	KONDN	Conditions: Free goods - Data section	KNREZ	A	Quantity unit for free goods additional quantity	 	KNREZ	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	AQU	AddQtyUnit	Add. qty unit	Add. qty unit
+Makro	KONDN	Conditions: Free goods - Data section	KNRMAT	A	Additional article for free goods	 	KNRMAT	MATNR	 	MARA	 	 	 	 	CHAR	000018	000018	000000	Add. article	AddArtFG	AddArt FrGd	Add. art. free goods
+Makro	KONDN	Conditions: Free goods - Data section	KNRME	A	Quantity unit for minimum quantity and free goods quantity	 	KNRME	MEINS	 	T006	 	 	 	 	UNIT	000003	000003	000000	FGQ	UnitFG	UnitFG	QuantityUnit FG
+Makro	KONDN	Conditions: Free goods - Data section	KNRMM	A	Minimum quantity	 	KNRMM	MENG13	 	 	 	 	KONDN	KNRME	QUAN	000013	000013	000003	Minimum qty	Min. qty	Minimum qty	Minimum quantity
+Makro	KONDN	Conditions: Free goods - Data section	KNRNM	A	Free goods quantity	 	KNRNM	MENG13	 	 	 	 	KONDN	KNRME	QUAN	000013	000013	000003	Free goods qty	FrGdsQty	FreeGdsQty	Free goods qty
+Makro	KONDN	Conditions: Free goods - Data section	KNRRR	A	Calculation type for determining free goods quantity	 	KNRRR	KOFRM	 	 	 	 	 	 	NUMC	000003	000003	000000	Cal	Calc.Rule	CalculType	CaculTypeFreeGoods
+Makro	KONDN	Conditions: Free goods - Data section	KNRZM	A	Additional quantity for free goods	 	KNRZM	MENG13	 	 	 	 	KONDN	KNREZ	QUAN	000013	000013	000003	Addit. qty	AdQtyFGds	Add. quantity	Add. qty free goods
+Makro	KONDN	Conditions: Free goods - Data section	KNR_AG	A	Sales deal	 	KNUMA_AG	KNUMA	 	KONA	 	 	 	 	CHAR	000010	000010	000000	Sales deal	Sales deal	Sales deal	Sales deal
+Makro	KONDN	Conditions: Free goods - Data section	KNR_AK	A	Promotion	 	WAKTION	WAKTION	 	WAKH	 	 	 	 	CHAR	000010	000010	000000	Promotion	Promotion	Promotion	Promotion
+Makro	KONDN	Conditions: Free goods - Data section	KNR_PI	A	Promotion	 	KNUMA_PI	KNUMA	 	KONA	 	 	 	 	CHAR	000010	000010	000000	Promotion	Promotion	Promotion	Promotion
+Makro	KONDN	Conditions: Free goods - Data section	KNR_SQ	A	Sales quote	 	KNUMA_SQ	KNUMA	 	KONA	 	 	 	 	CHAR	000010	000010	000000	SalesQuote	SalesQuote	Sales quote	Sales quote
+Makro	KONDN	Conditions: Free goods - Data section	KNUMH	A	Condition record number	 	KNUMH	KNUMB	X	 	X	 	 	 	CHAR	000010	000010	000000	CondRecNo.	CondRecNo.	Cond.record no.	Condition record no.
+Makro	KONDN	Conditions: Free goods - Data section	KOTABNR	A	Condition table	 	KOTABNR	KOTABNR	 	T681	 	 	 	 	CHAR	000003	000003	000000	Tab	Table	Table	Table
+Makro	KONDN	Conditions: Free goods - Data section	KPEIN	A	Condition pricing unit	 	KPEIN	KPEIN	 	 	 	 	 	 	DEC	000005	000005	000000	per	Unit	Pricing unit	Pricing unit
+Makro	KONDN	Conditions: Free goods - Data section	KSCHL	A	Discount type	 	KSCHN	KSCHL	 	T685	 	 	 	 	CHAR	000004	000004	000000	Discount type	Disc. type	Discount type	Discount type
+Makro	KONDN	Conditions: Free goods - Data section	KVEWE	A	Usage of the condition table	 	KVEWE	KVEWE	 	T681V	 	 	 	 	CHAR	000001	000001	000000	U	Usage	Usage	Usage
+Makro	KONDN	Conditions: Free goods - Data section	LSTANR	A	Free goods delivery control	 	LSTANR	STATVNR	 	 	 	 	 	 	CHAR	000001	000001	000000	D	FGDelyCont	FreeGoods DelyContrl	Free goods delivery control
+Makro	KONDN	Conditions: Free goods - Data section	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Makro	KONDN	Conditions: Free goods - Data section	MQUAN	A	Article Quantity	 	MATQUAN	MENG10	 	 	 	 	KONDN	VRKME	QUAN	000010	000010	000003	Qty	Quantity	Quantity	Quantity
+Makro	KONDN	Conditions: Free goods - Data section	REWREF	A	Bonus Buy - Condition Reference	 	RDM_BBY_REWREF	RDM_BBY_REWREF	 	 	 	 	 	 	CHAR	000001	000001	000000	CondRef	CondRef	Condition Ref.	Condition Reference
+Makro	KONDN	Conditions: Free goods - Data section	STFKZ	A	Scale Type line item bonus buy	 	RDM_BBY_STFKZ	RDM_BBY_STFKZ	 	 	 	 	 	 	CHAR	000001	000001	000000	Scale Type	Scale Type	Scale Type	Scale Type
+Makro	KONDN	Conditions: Free goods - Data section	STGRP	A	Status Article Grouping within Bonus Buy	 	RDM_BBY_MATGRP_STATUS	RDM_BBY_MATGRP_STATUS	 	 	 	 	 	 	CHAR	000001	000001	000000	Status	Status	MerCat.Status	Mdse Catgy. Status
+Makro	KONDN	Conditions: Free goods - Data section	STPLGR	A	Status of Site Group within Bonus Buy	 	RDM_BBY_STPLGR	RDM_BBY_STPLGR	 	 	 	 	 	 	CHAR	000001	000001	000000	Status	Status	Site Group Status	Site Group Status
+Makro	KONDN	Conditions: Free goods - Data section	SUMFLAG	A	Indicates number as total	 	SUMFLAG	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	To	Total	Total	No. as total
+Makro	KONDN	Conditions: Free goods - Data section	VAKEY	A	Variable key 100 bytes	 	VAKEY	VAKEY	 	 	 	 	 	 	CHAR	000100	000100	000000	VarKey	VarKey	VarKey	Variable key
+Makro	KONDN	Conditions: Free goods - Data section	VKORG	A	Sales Organization	 	VKORG	VKORG	 	 	 	 	 	 	CHAR	000004	000004	000000	SOrg.	Sales org.	Sales Org.	Sales Organization
+Makro	KONDN	Conditions: Free goods - Data section	VRKME	A	Sales Unit	 	VRKME	MEINS	 	*	 	 	 	 	UNIT	000003	000003	000000	SU	Sales Unit	Sales Unit	Sales Unit
+Makro	KONDN	Conditions: Free goods - Data section	VTWEG	A	Distribution Channel	 	VTWEG	VTWEG	 	 	 	 	 	 	CHAR	000002	000002	000000	DChl	Distr. Chl	Distr. Channel	Distribution Channel

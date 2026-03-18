@@ -58,7 +58,11 @@ def generate_support_handover(df: pd.DataFrame, output_dir: str = 'output/suppor
             source_connection = f"ICDS MS SQL - ICDS({str(banner_val).title()}) : (Walmart)"
             target_details = f"{dl_schema_name}.{dl_table_name}"
             tags = f"Massmart-eComm, P2, Ephemeral, SA, {data_sensitivity}, {str(banner_val).upper()}, {dl_table_name.upper()}, {source_system}, Supply Chain, SLT"
-            target_bucket = "<REPLACE_BUCKET>"
+            bucket_name = row.get('bucket_name') if pd.notna(row.get('bucket_name')) else None
+            if bucket_name:
+                target_bucket = f"gs://{bucket_name}/{dl_table_name}"
+            else:
+                target_bucket = "<REPLACE_BUCKET>"
 
             handover_row = {
                 'dag_id': dag_name if pd.notna(dag_name) else f"sa_{str(banner_norm)}_{str(sap_table).lower()}",

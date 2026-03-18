@@ -1,0 +1,14 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Builders	MAST	Article to BOM Link	AEDAT	A	Changed On	 	AEDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Chngd on	Chngd	Changed on	Changed on
+Builders	MAST	Article to BOM Link	AENAM	A	Name of Person Who Changed Object	 	AENAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Changed by	By	Changed by	Changed by
+Builders	MAST	Article to BOM Link	ANDAT	A	Date record created on	 	ANDAT	DATUM	 	 	 	 	 	 	DATS	000008	000008	000000	Created	Created on	Created on	Created on
+Builders	MAST	Article to BOM Link	ANNAM	A	User who created record	 	ANNAM	USNAM	 	 	 	 	 	 	CHAR	000012	000012	000000	Created by	By	Created by	Created by
+Builders	MAST	Article to BOM Link	CSLTY	A	Indicator: configured article (article variant)	 	CSLTY	XFELD	 	 	 	 	 	 	CHAR	000001	000001	000000	Cfg.art	Conf. artl	Configured artl	Configured article
+Builders	MAST	Article to BOM Link	LOSBS	A	To Lot Size	 	LOSBS	MENG13	 	 	 	 	STKO	BMEIN	QUAN	000013	000013	000003	To Lot Size	To	To Lot Size	To Lot Size
+Builders	MAST	Article to BOM Link	LOSVN	A	From Lot Size	 	LOSVN	MENG13	 	 	 	 	STKO	BMEIN	QUAN	000013	000013	000003	From Lot Size	Frm Lot Sz	From Lot Size	From Lot Size
+Builders	MAST	Article to BOM Link	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Builders	MAST	Article to BOM Link	MATNR	A	Article Number	 	MATNR	MATNR	X	MARA	X	 	 	 	CHAR	000018	000018	000000	Article	Article	Article	Article
+Builders	MAST	Article to BOM Link	STLAL	A	Alternative BOM	 	STALT	ALTNR	X	 	X	 	 	 	CHAR	000002	000002	000000	AltBOM	Alt. BOM	Alternative	Alternative BOM
+Builders	MAST	Article to BOM Link	STLAN	A	BOM Usage	 	STLAN	STLAN	X	T416	X	 	 	 	CHAR	000001	000001	000000	BOM Usg	BOM Usage	Usage	BOM Usage
+Builders	MAST	Article to BOM Link	STLNR	A	Bill of material	 	STNUM	STNUM	X	 	X	 	 	 	CHAR	000008	000008	000000	BOM	BOM	BOM	Bill of material
+Builders	MAST	Article to BOM Link	WERKS	A	Site	 	WERKS_D	WERKS	X	T001W	X	 	 	 	CHAR	000004	000004	000000	Site	Site	Site	Site

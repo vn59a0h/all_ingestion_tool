@@ -52,11 +52,11 @@ echo ""
 echo "2) Upload that CSV to the portal:"
 echo "   https://concord.prod.walmart.com/#/org/gdo/project/dfs-utils/repository"
 echo ""
-echo "3) Download the result as FinalBucketInfo.csv and place it here:"
-if compgen -G "output/Final_Output/bucket/**/FinalBucketInfo.csv" > /dev/null; then
-    find output/Final_Output/bucket -name "FinalBucketInfo.csv" -print | sed 's/^/   /'
+echo "3) Download the result and place it here (named <env>-<sensitivity>-output.csv):"
+if compgen -G "output/Final_Output/bucket/**/*-output.csv" > /dev/null; then
+    find output/Final_Output/bucket -name "*-output.csv" -print | sed 's/^/   /'
 else
-    echo "   output/Final_Output/bucket/wmt-intl-dl-sa-<sensitivity>-$ENVIRONMENT/FinalBucketInfo.csv"
+    echo "   output/Final_Output/bucket/wmt-intl-dl-sa-<sensitivity>-$ENVIRONMENT/$ENVIRONMENT-<sensitivity>-output.csv"
 fi
 echo ""
 echo "4) Re-run ./run.sh with the same environment to update bucket IDs in:"

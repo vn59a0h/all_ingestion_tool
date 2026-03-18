@@ -1,0 +1,18 @@
+Banner	Table_Name	Table_Short_Description	Table_field	Ac	Field_Short_Description	Name_of_include	Data_element	Domain_name	Key	Check_table	Defaults	Chg	Reference_table	Ref_field	Data_Type	Length	OutLeng	Dec_Places	Heading	Short	Medium_Field_Label	Long_Field_Label
+Makro	WRF6	Site / merchandise category	ABTNR	A		 	ABTNR	ABTNR	 	TSAB	 	 	 	 	CHAR	000004	000004	000000				
+Makro	WRF6	Site / merchandise category	DISPR	A	Article: RP profile	 	DISPR	DISPR	 	MDIP	 	 	 	 	CHAR	000004	000004	000000	RPpr	RP prof.	RP profile	RP profile
+Makro	WRF6	Site / merchandise category	FBPRO	A	"Store procurement profile for store order, replenishment"	 	FBEINTPROF	POSINTPROF	 	TWPIS	 	 	 	 	CHAR	000004	000004	000000	SPPr	StProcProf	StorProcProfile	"Store procurem.profile store order, repl"
+Makro	WRF6	Site / merchandise category	LOCNR	A	Customer Number	 	KUNNR	KUNNR	X	KNA1	X	 	 	 	CHAR	000010	000010	000000	Customer	Customer	Customer	Customer
+Makro	WRF6	Site / merchandise category	MANDT	A	Client	 	MANDT	MANDT	X	T000	X	 	 	 	CLNT	000003	000003	000000	Cl.	Client	Client	Client
+Makro	WRF6	Site / merchandise category	MATKL	A	Merchandise Category	 	MATKL	MATKL	X	T023	X	 	 	 	CHAR	000009	000009	000000	Mdse Cat.	Mdse Cat.	Mdse Catgry	Merchandise Category
+Makro	WRF6	Site / merchandise category	MGINT	A	Internal class number of competitor group	 	MGINT	CLINT	 	KLAH	 	 	 	 	NUMC	000010	000010	000000	IntClassNo	IntClassNo	Int class no.	Internal class no.
+Makro	WRF6	Site / merchandise category	PLTYP_P	A	Price determination: Item-based price list type	 	PLTYP_P	PLTYP	 	T189	 	 	 	 	CHAR	000002	000002	000000	PL	PrListItem	Price list/item	Price list/item
+Makro	WRF6	Site / merchandise category	PRIMW	A	Price including sales tax	 	PRIMW	FLAG	 	 	 	 	 	 	CHAR	000001	000001	000000	i	Pr.inclTax	Pr. incl. tax	Price incl. tax
+Makro	WRF6	Site / merchandise category	PRIOT	A	Assortment Priority	 	W_PFLKN	PFLKS	 	TWSP	 	 	 	 	CHAR	000001	000001	000000	APr	IntAstPrio	Int.astmt prio.	Int. astmt priority
+Makro	WRF6	Site / merchandise category	PROPR	A	Forecast profile	 	PROPR	PROPR	 	MPRP	 	 	 	 	CHAR	000004	000004	000000	FProf	Forecast	Forecast prof.	Forecast profile
+Makro	WRF6	Site / merchandise category	PSTRA	A	Sales Pricing: Pricing Strategy	 	PSTRA	PSTRA	 	TWPS	 	 	 	 	CHAR	000002	000002	000000	Strtgy	Strategy	Pricing strategy	Pricing strategy
+Makro	WRF6	Site / merchandise category	RQGRP	A	Replenishment: requirement group	 	WRREQGRP	WRREQGRP	 	TWRPP	 	 	 	 	CHAR	000002	000002	000000	Rq	ReqGrp	Req.group	Rqrmnt group
+Makro	WRF6	Site / merchandise category	SORBR	A	Assortment length	 	W_SORBR	VQUOT	 	 	 	 	 	 	NUMC	000013	000013	000000	Astmt length	Asmt lngth	Astmt length	Astmt length
+Makro	WRF6	Site / merchandise category	SSTUF	A	Assortment grade	 	SSTUF	SSTUF	 	TWSS	 	 	 	 	CHAR	000002	000002	000000	AG	Assort.gr.	Assortm. grade	Assortment grade
+Makro	WRF6	Site / merchandise category	UPROF	A	Retail revalution profile	 	UPROF_D	UPROF	 	TWUP	 	 	 	 	CHAR	000004	000004	000000	RevP	RevProf.	Rev.profile	Revaluat. profile
+Makro	WRF6	Site / merchandise category	WDAUS	A	Exclude merchandise category from POS outbound processing	 	WDAUS	XFLAG	 	 	 	 	 	 	CHAR	000001	000001	000000	N	No POS	POS exclusion	No POS outb. proces.

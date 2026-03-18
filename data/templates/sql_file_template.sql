@@ -10,6 +10,9 @@ CREATE EXTERNAL TABLE `__TARGET_FULL_NAME__`(
 __PRIMARY_KEY_COLUMNS__
    -- Business Columns
 __BUSINESS_COLUMNS__
+
+  -- DS Load Time
+  `ds_load_ts` string COMMENT 'DS_LOAD_START_TS | timestamp'
 )
 ROW FORMAT SERDE
   'org.apache.hadoop.hive.ql.io.parquet.serde.ParquetHiveSerDe'

@@ -234,15 +234,11 @@ def initialize_nlp_tools(abbreviations_file='data/word_abbreviations.json'):
             'is', 'are', 'was', 'were', 'be', 'been', 'being', 'have', 'has', 'had', 'do', 'does', 'did',
             
             # Database/SAP generic terms (non-meaningful for naming)
-            'table', 'field', 'column', 'record', 'data', 'info', 'information',
-            'text', 'description', 'name', 'type', 'code', 'indicator', 'flag',
-            'value', 'number', 'id', 'key', 'master', 'detail', 'header',
+            'table',
             
             # Time-related generic terms
-            'date', 'time', 'timestamp', 'period', 'year', 'month', 'day',
+            'date', 'time', 'year', 'month', 'day',
             
-            # Status/State generic terms
-            'status', 'state', 'active', 'inactive', 'deleted', 'valid', 'invalid'
         }
         
         # Combine NLTK stopwords with domain-specific ones
