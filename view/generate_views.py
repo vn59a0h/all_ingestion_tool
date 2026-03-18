@@ -94,6 +94,11 @@ def generate_view_sql(block: dict) -> str:
     lines.append("SET QUOTED_IDENTIFIER ON")
     lines.append("GO")
 
+    # Drop view if it already exists
+    lines.append(f"IF OBJECT_ID('[{schema}].[{table}_VW]', 'V') IS NOT NULL")
+    lines.append(f"    DROP VIEW [{schema}].[{table}_VW]")
+    lines.append("GO")
+
     # View header
     lines.append(f"create view [{schema}].[{table}_VW] AS")
 
@@ -123,36 +128,29 @@ def generate_view_sql(block: dict) -> str:
     # FROM clause
     lines.append("")
     lines.append(f"  FROM {from_full}")
+    lines.append("GO")
 
     return "\n".join(lines)
 
 
-def generate_views(input_path: str, output_path: str = None):
-    """Main entry: read input.sql, write output_vw.sql."""
+def generate_views(input_path: str, output_path: str):
+    """Process a single input file and write the output view file."""
     inp = Path(input_path)
     if not inp.exists():
-        print(f"ERROR: Input file not found: {input_path}")
-        sys.exit(1)
-
-    if output_path is None:
-        output_path = inp.stem + "_vw.sql"
+        return 0, 0  # no input, skip silently
 
     sql_text = inp.read_text(encoding='utf-8')
     blocks, errors = parse_input_queries(sql_text)
 
     if not blocks and not errors:
-        print("ERROR: No SELECT TOP queries found in input file.")
-        sys.exit(1)
+        print(f"  WARNING: No SELECT TOP queries found in {input_path}")
+        return 0, len(errors)
 
-    if blocks:
-        print(f"Found {len(blocks)} valid table(s): {', '.join(b['table_name'] for b in blocks)}")
-
-    if errors:
-        print(f"\n{len(errors)} table(s) skipped due to missing [SLTTIME].", file=sys.stderr)
+    for err in errors:
+        print(f"  {err}", file=sys.stderr)
 
     if not blocks:
-        print("ERROR: No valid tables to process.")
-        sys.exit(1)
+        return 0, len(errors)
 
     # Build one big output file with separators
     views = []
@@ -165,8 +163,41 @@ def generate_views(input_path: str, output_path: str = None):
 
     out = Path(output_path)
     out.write_text(output_text, encoding='utf-8')
-    print(f"Output written to: {out}")
+
+    return len(blocks), len(errors)
+
+
+def process_all_banners():
+    """Scan all subdirectories for input-<banner>-view.sql and generate outputs."""
+    script_dir = Path(__file__).parent
+    total_tables = 0
+    total_errors = 0
+    banners_processed = []
+
+    for folder in sorted(script_dir.iterdir()):
+        if not folder.is_dir():
+            continue
+
+        banner = folder.name
+        input_file = folder / f"input-{banner}-view.sql"
+        output_file = folder / f"output-{banner}-view.sql"
+
+        if not input_file.exists():
+            continue
+
+        print(f"\n[{banner.upper()}] Processing {input_file.name}...")
+        count, errs = generate_views(str(input_file), str(output_file))
+
+        if count > 0:
+            print(f"  Found {count} table(s) -> {output_file.name}")
+            banners_processed.append(banner)
+        total_tables += count
+        total_errors += errs
+
+    print(f"\nDone: {total_tables} view(s) generated across {len(banners_processed)} banner(s).")
+    if total_errors:
+        print(f"{total_errors} table(s) skipped due to errors.", file=sys.stderr)
 
 
 if __name__ == '__main__':
-    generate_views('input.sql', 'output_vw.sql')
+    process_all_banners()
