@@ -233,7 +233,7 @@ def update_ccm_bucket_ids(df: pd.DataFrame, ccm_base_dir: str = 'output/ccm_conf
 
         try:
             ccm = json.loads(ccm_path.read_text())
-            ccm['targetCatalogBucket'] = f"gs://{bucket_name}/{dl_table_name}"
+            ccm['targetCatalogBucket'] = f"gs://{bucket_name}/{dl_table_name}/"
             ccm_path.write_text(json.dumps(ccm, indent=4, ensure_ascii=False))
             results[(sap_table, banner)] = 'Updated ✅'
         except Exception as e:
